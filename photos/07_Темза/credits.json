@@ -1,0 +1,26 @@
+{
+  "waterbody": "Темза",
+  "credits": [
+    {
+      "file": "photo_600.jpg",
+      "bytes": 220819,
+      "source": "https://commons.wikimedia.org/wiki/File:London_Thames_Sunset_panorama_-_Feb_2008.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Diliff\" title=\"User:Diliff\">Diliff</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_601.jpg",
+      "bytes": 411252,
+      "source": "https://commons.wikimedia.org/wiki/File:Thames_Panorama,_London_-_June_2009.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Diliff\" title=\"User:Diliff\">Diliff</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_602.jpg",
+      "bytes": 527612,
+      "source": "https://commons.wikimedia.org/wiki/File:London_MMB_P6_River_Thames.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Mattbuck\" title=\"User:Mattbuck\"><i>mattbuck</i></a> <small>(<a href=\"//commons.wikimedia.org/wiki/Category:Images_taken_by_mattbuck\" title=\"Category:Images taken by mattbuck\">category</a>)</small>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

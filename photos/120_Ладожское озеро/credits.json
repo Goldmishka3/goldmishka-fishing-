@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ладожское озеро",
+  "credits": [
+    {
+      "file": "photo_11900.jpeg",
+      "bytes": 315400,
+      "source": "https://commons.wikimedia.org/wiki/File:Rainbow_at_Ladoga.jpeg",
+      "author": "",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_11901.jpg",
+      "bytes": 219783,
+      "source": "https://commons.wikimedia.org/wiki/File:Sortavalan_saaristoa.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/fi:User:Yoneh\" class=\"extiw\" title=\"w:fi:User:Yoneh\">Yoneh</a> at <a href=\"https://en.wikipedia.org/wiki/fi:\" class=\"extiw\" title=\"w:fi:\">Finnish Wikipedia</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_11902.jpg",
+      "bytes": 667181,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Ladoga._Valaam._The_skete_of_saint_Nicolas_the_Wonder-Worker_P7202583_2200.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

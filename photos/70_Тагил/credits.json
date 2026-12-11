@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тагил",
+  "credits": [
+    {
+      "file": "photo_6900.png",
+      "bytes": 673456,
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Nizhny_Tagil_(Sverdlovsk_oblast).png",
+      "author": "vector-images.com",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_6901.png",
+      "bytes": 2038730,
+      "source": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Nizhny_Tagil_(Sverdlovsk_oblast).png",
+      "author": "vector-images.com",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_6902.jpg",
+      "bytes": 806070,
+      "source": "https://commons.wikimedia.org/wiki/File:Tagil_River_in_Nizhny_Tagil_-_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Vyacheslav_Bukharov\" title=\"User:Vyacheslav Bukharov\">Vyacheslav Bukharov</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

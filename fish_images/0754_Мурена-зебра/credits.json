@@ -1,0 +1,33 @@
+{
+  "fish": "Мурена-зебра",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 425647,
+      "source": "https://commons.wikimedia.org/wiki/File:Gymnomuraena_zebra_468724433.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1420134\">keesgroenendijk</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 273585,
+      "source": "https://commons.wikimedia.org/wiki/File:Gymnomuraena_zebra_461792528.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1716350\">Alberto Alcalá</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 237035,
+      "source": "https://commons.wikimedia.org/wiki/File:Gymnomuraena_zebra_373713072.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1716350\">Alberto Alcalá</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 206750,
+      "source": "https://commons.wikimedia.org/wiki/File:Gymnomuraena_zebra_334363380.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1716350\">Alberto Alcalá</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

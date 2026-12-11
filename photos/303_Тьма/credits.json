@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тьма",
+  "credits": [
+    {
+      "file": "photo_30200.jpg",
+      "bytes": 794013,
+      "source": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-13_Edit.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q71171454\" class=\"extiw\" title=\"d:Q71171454\"><span title=\"American photographer\">Bill Ingalls</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_30201.jpg",
+      "bytes": 426260,
+      "source": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-16_relocates_from_Zvezda_Service_Module_to_Poisk_module.jpg",
+      "author": "NASA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_30202.jpg",
+      "bytes": 185211,
+      "source": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-16_approaching_ISS.jpg",
+      "author": "Expedition 20 Crew, NASA",
+      "license": "Public domain"
+    }
+  ]
+}

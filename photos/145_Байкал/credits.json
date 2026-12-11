@@ -1,0 +1,26 @@
+{
+  "waterbody": "Байкал",
+  "credits": [
+    {
+      "file": "photo_14400.jpg",
+      "bytes": 609195,
+      "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_lake_Baikal.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Black_Sickle\" title=\"User:Black Sickle\">Sergey Pesterev</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_14401.jpg",
+      "bytes": 667161,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Baikal_in_winter.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Black_Sickle\" title=\"User:Black Sickle\">Sergey Pesterev</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_14402.jpg",
+      "bytes": 446411,
+      "source": "https://commons.wikimedia.org/wiki/File:Baikal_ice_on_sunset.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Black_Sickle\" title=\"User:Black Sickle\">Sergey Pesterev</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Боденское озеро",
+  "credits": [
+    {
+      "file": "photo_10800.jpg",
+      "bytes": 389922,
+      "source": "https://commons.wikimedia.org/wiki/File:Lindau_Harbor_Lake_Constance_MS_Schwaben_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Julian_Herzog\" title=\"User:Julian Herzog\">Julian Herzog</a> (<a rel=\"nofollow\" class=\"external text\" href=\"http://julianherzog.com\">Website</a>)<br>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_10801.jpg",
+      "bytes": 601426,
+      "source": "https://commons.wikimedia.org/wiki/File:New_Lighthouse_Lindau_Harbor_Lake_Constance_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Julian_Herzog\" title=\"User:Julian Herzog\">Julian Herzog</a> (<a rel=\"nofollow\" class=\"external text\" href=\"http://julianherzog.com\">Website</a>)<br>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_10802.jpg",
+      "bytes": 617062,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%B4%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161019192744/http://www.panoramio.com/user/5095787?with_photo_id=61689061\">de_vald</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

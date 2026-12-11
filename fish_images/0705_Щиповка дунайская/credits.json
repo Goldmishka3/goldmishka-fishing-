@@ -1,0 +1,26 @@
+{
+  "fish": "Щиповка дунайская",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 214266,
+      "source": "https://commons.wikimedia.org/wiki/File:Cobitis_elongatoides.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 250457,
+      "source": "https://commons.wikimedia.org/wiki/File:Cobitis_elongatoides_Croatia.jpg",
+      "author": "matej_vucic",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 257766,
+      "source": "https://commons.wikimedia.org/wiki/File:Koza_dunajska_Cobitis_elongatoides.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:WuPe\" title=\"User:WuPe\">WuPe</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

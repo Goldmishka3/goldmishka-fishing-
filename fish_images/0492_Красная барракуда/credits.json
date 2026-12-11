@@ -1,0 +1,33 @@
+{
+  "fish": "Красная барракуда",
+  "credits": [
+    {
+      "file": "photo_1.png",
+      "bytes": 169883,
+      "source": "https://commons.wikimedia.org/wiki/File:Sphyraena_obtusata_Day.png",
+      "author": "Francis Day (1829–1889)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpeg",
+      "bytes": 62879,
+      "source": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.195_-_Sphyraena_pinguis_(Gunther)_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg",
+      "author": "(Günther)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpeg",
+      "bytes": 59892,
+      "source": "https://commons.wikimedia.org/wiki/File:Sphyraena_pinguis.jpeg",
+      "author": "(Günther)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 235222,
+      "source": "https://commons.wikimedia.org/wiki/File:Sphyraena_pinguis_tokai.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

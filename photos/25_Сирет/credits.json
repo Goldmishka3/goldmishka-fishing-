@@ -1,0 +1,26 @@
+{
+  "waterbody": "Сирет",
+  "credits": [
+    {
+      "file": "photo_2400.jpg",
+      "bytes": 441083,
+      "source": "https://commons.wikimedia.org/wiki/File:Siretul_la_Mircesti.jpg",
+      "author": "Cezar Suceveanu",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_2401.jpg",
+      "bytes": 505336,
+      "source": "https://commons.wikimedia.org/wiki/File:Siret_river.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bogdan29roman\" title=\"User:Bogdan29roman\">Bogdan29roman</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_2402.jpg",
+      "bytes": 664080,
+      "source": "https://commons.wikimedia.org/wiki/File:V%C4%83rsarea_Moldovei_%C3%AEn_Siret.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bogdan29roman\" title=\"User:Bogdan29roman\">Bogdan29roman</a>",
+      "license": "CC0"
+    }
+  ]
+}

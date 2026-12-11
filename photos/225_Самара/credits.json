@@ -1,0 +1,26 @@
+{
+  "waterbody": "Самара",
+  "credits": [
+    {
+      "file": "photo_22400.jpg",
+      "bytes": 528789,
+      "source": "https://commons.wikimedia.org/wiki/File:Samara_-_Port_(2008-07-13).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/33193154@N00\">Vlad Volkov</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_22401.jpg",
+      "bytes": 395157,
+      "source": "https://commons.wikimedia.org/wiki/File:Samara-street-russia-august-2015.jpg",
+      "author": "Aleksandr Zykov",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_22402.jpg",
+      "bytes": 588343,
+      "source": "https://commons.wikimedia.org/wiki/File:Samara,_Russia_(21036076649).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/84292292@N00\">Aleksandr Zykov</a> from Russia",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
+}

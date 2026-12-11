@@ -1,0 +1,26 @@
+{
+  "waterbody": "Далэльвен",
+  "credits": [
+    {
+      "file": "photo_3100.jpg",
+      "bytes": 711844,
+      "source": "https://commons.wikimedia.org/wiki/File:Dal%C3%A4lven_-_G%C3%A4vle_ASTER_(2008-07-28).jpg",
+      "author": "NASA + <a href=\"//commons.wikimedia.org/wiki/User:Bourrichon\" title=\"User:Bourrichon\">User:Bourrichon</a> (recadrage, découpage)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3101.jpg",
+      "bytes": 2141731,
+      "source": "https://commons.wikimedia.org/wiki/File:Dal%C3%A4lven_ASTER_(2004-04-03).jpg",
+      "author": "NASA + <a href=\"//commons.wikimedia.org/wiki/User:Bourrichon\" title=\"User:Bourrichon\">User:Bourrichon</a> (recadrage, découpage)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3102.jpg",
+      "bytes": 550158,
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%84lvm%C3%B6tet_fr%C3%A5n_ovan_(4).JPG",
+      "author": "Calle Eklund/<a href=\"//commons.wikimedia.org/wiki/User:V-wolf\" title=\"User:V-wolf\">V-wolf</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

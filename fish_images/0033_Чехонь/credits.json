@@ -1,0 +1,33 @@
+{
+  "fish": "Чехонь",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 95755,
+      "source": "https://commons.wikimedia.org/wiki/File:Pelecus_cultratus1.jpg",
+      "author": "Krüger",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 561131,
+      "source": "https://commons.wikimedia.org/wiki/File:Pelecus_cultratus_208422264.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/628259\">Kudaibergen Amirekul</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 455509,
+      "source": "https://commons.wikimedia.org/wiki/File:Pelecus_cultratus_208422285.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/628259\">Kudaibergen Amirekul</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 604939,
+      "source": "https://commons.wikimedia.org/wiki/File:Pelecus_cultratus_208422307.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/628259\">Kudaibergen Amirekul</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

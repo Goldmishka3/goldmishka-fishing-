@@ -1,0 +1,26 @@
+{
+  "waterbody": "Шингу",
+  "credits": [
+    {
+      "file": "photo_8200.jpg",
+      "bytes": 522378,
+      "source": "https://commons.wikimedia.org/wiki/File:Rio_Xingu,_Vit%C3%B3ria_do_Xingu_-_Par%C3%A1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Fred_Almeida2016&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Fred Almeida2016 (page does not exist)\">Fred Almeida2016</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_8201.jpg",
+      "bytes": 793661,
+      "source": "https://commons.wikimedia.org/wiki/File:Xingu-Skizze.jpg",
+      "author": "Debes, Ernst ; Wagner, Heinrich",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_8202.jpg",
+      "bytes": 354766,
+      "source": "https://commons.wikimedia.org/wiki/File:AMAZONIA_REAL_ALDEIA_SAO_FRANCISCO_SOUZEL_PEDROSA_NETO-437_(49594456486).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/135932571@N06\">Amazônia Real</a> from Manaus AM, Brasil",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

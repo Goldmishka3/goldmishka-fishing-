@@ -1,0 +1,26 @@
+{
+  "waterbody": "Оулуйоки",
+  "credits": [
+    {
+      "file": "photo_2700.jpg",
+      "bytes": 790201,
+      "source": "https://commons.wikimedia.org/wiki/File:Oulujoki_Oulu_20200410_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Estormiz\" title=\"User:Estormiz\">Estormiz</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_2701.jpg",
+      "bytes": 282007,
+      "source": "https://commons.wikimedia.org/wiki/File:Oulujoki_Oulu_20210829_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Estormiz\" title=\"User:Estormiz\">Estormiz</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_2702.jpg",
+      "bytes": 578062,
+      "source": "https://commons.wikimedia.org/wiki/File:Oulujoki_Oulu_20250215_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Estormiz\" title=\"User:Estormiz\">Estormiz</a>",
+      "license": "CC0"
+    }
+  ]
+}

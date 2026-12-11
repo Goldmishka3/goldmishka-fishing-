@@ -1,0 +1,26 @@
+{
+  "waterbody": "Катунь",
+  "credits": [
+    {
+      "file": "photo_7900.jpg",
+      "bytes": 862219,
+      "source": "https://commons.wikimedia.org/wiki/File:Katun.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ond%C5%99ej_%C5%BDv%C3%A1%C4%8Dek\" title=\"User:Ondřej Žváček\">Ondřej Žváček</a>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_7901.jpg",
+      "bytes": 948845,
+      "source": "https://commons.wikimedia.org/wiki/File:Katun_SartakpaiGate_014_2590.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ludvig14\" title=\"User:Ludvig14\">Ludvig14</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_7902.jpg",
+      "bytes": 642972,
+      "source": "https://commons.wikimedia.org/wiki/File:Srostki_KatunRiver_0022.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ludvig14\" title=\"User:Ludvig14\">Ludvig14</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

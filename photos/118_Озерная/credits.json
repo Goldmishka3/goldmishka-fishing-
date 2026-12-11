@@ -1,0 +1,26 @@
+{
+  "waterbody": "Озерная",
+  "credits": [
+    {
+      "file": "photo_11700.jpg",
+      "bytes": 335572,
+      "source": "https://commons.wikimedia.org/wiki/File:Black-headed_Gull_-_St_James%27s_Park,_London_-_Nov_2006.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Diliff\" title=\"User:Diliff\">Diliff</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_11701.jpg",
+      "bytes": 370248,
+      "source": "https://commons.wikimedia.org/wiki/File:Chroicocephalus_ridibundus_(summer).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Biopics\" title=\"User:Biopics\">Hans Hillewaert</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_11702.jpg",
+      "bytes": 229723,
+      "source": "https://commons.wikimedia.org/wiki/File:Chroicocephalus_ridibundus_2012a.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:ArildV\" title=\"User:ArildV\">ArildV</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

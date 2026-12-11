@@ -1,0 +1,26 @@
+{
+  "waterbody": "Мста",
+  "credits": [
+    {
+      "file": "photo_4700.jpg",
+      "bytes": 1119596,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%81%D1%82%D0%B0_(%D0%BF%D0%BE%D1%81%D1%91%D0%BB%D0%BE%D0%BA).jpg",
+      "author": "<a href=\"https://ru.wikipedia.org/wiki/%D0%A3:%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D1%871\" class=\"extiw\" title=\"ru:У:Анатолич1\">Анатолич1</a> (<a href=\"https://ru.wikipedia.org/wiki/%D0%9E%D0%A3:%D0%90%D0%BD%D0%B0%D1%82%D0%BE%D0%BB%D0%B8%D1%871\" class=\"extiw\" title=\"ru:ОУ:Анатолич1\">обс.</a>)",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4701.jpg",
+      "bytes": 590957,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%80%D0%BE%D0%BD%D0%BD%D0%B8%D1%86%D0%B0_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9\" title=\"User:Красный\">Красный</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4702.jpg",
+      "bytes": 1204236,
+      "source": "https://commons.wikimedia.org/wiki/File:2S19_Msta-S_PM_MWB_03.jpg",
+      "author": "Zala",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

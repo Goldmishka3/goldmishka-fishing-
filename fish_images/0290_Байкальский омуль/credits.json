@@ -1,0 +1,33 @@
+{
+  "fish": "Байкальский омуль",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 129210,
+      "source": "https://commons.wikimedia.org/wiki/File:Omul_Fish.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jvdc\" title=\"User:Jvdc\">Jan van der Crabben</a>",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 76352,
+      "source": "https://commons.wikimedia.org/wiki/File:Omul_Baikal.jpg",
+      "author": "User <a href=\"https://de.wikipedia.org/wiki/User:Sansculotte\" class=\"extiw\" title=\"de:User:Sansculotte\">Sansculotte</a> on <a class=\"external text\" data-mw-original-href=\"http://de.wikipedia.org\" href=\"https://de.wikipedia.org\">de.wikipedia</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 383297,
+      "source": "https://commons.wikimedia.org/wiki/File:Omul_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Br%C3%BCcke-Osteuropa\" class=\"mw-redirect\" title=\"User:Brücke-Osteuropa\">Brücke-Osteuropa</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 500615,
+      "source": "https://commons.wikimedia.org/wiki/File:Omul_3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Br%C3%BCcke-Osteuropa\" class=\"mw-redirect\" title=\"User:Brücke-Osteuropa\">Brücke-Osteuropa</a>",
+      "license": "Public domain"
+    }
+  ]
+}

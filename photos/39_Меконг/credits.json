@@ -1,0 +1,26 @@
+{
+  "waterbody": "Меконг",
+  "credits": [
+    {
+      "file": "photo_3800.jpg",
+      "bytes": 395753,
+      "source": "https://commons.wikimedia.org/wiki/File:Pirogue_running_on_the_Mekong_at_sunset_with_pink_clouds_in_Don_Det_Laos.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Basile_Morin\" title=\"User:Basile Morin\">Basile Morin</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3801.jpg",
+      "bytes": 593763,
+      "source": "https://commons.wikimedia.org/wiki/File:Mekong_bank_with_stilt_dwellings_and_clouds_at_golden_hour_in_Don_Det_Laos.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Basile_Morin\" title=\"User:Basile Morin\">Basile Morin</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3802.jpg",
+      "bytes": 622597,
+      "source": "https://commons.wikimedia.org/wiki/File:Pirogue_running_from_the_Nam_Khan_river_to_the_Mekong_a_sunny_day_in_Luang_Prabang_Laos.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Basile_Morin\" title=\"User:Basile Morin\">Basile Morin</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Чухломское",
+  "credits": [
+    {
+      "file": "photo_13000.jpg",
+      "bytes": 317468,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%83%D1%85%D0%BB%D0%BE%D0%BC%D1%81%D0%BA%D0%BE%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE_3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Alexej94&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Alexej94 (page does not exist)\">Смирнов Алексей</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_13001.jpg",
+      "bytes": 199048,
+      "source": "https://commons.wikimedia.org/wiki/File:Chukhloma_banner_0800.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ludvig14\" title=\"User:Ludvig14\">Ludvig14</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_13002.jpg",
+      "bytes": 569632,
+      "source": "https://commons.wikimedia.org/wiki/File:Chukhloma_0801.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ludvig14\" title=\"User:Ludvig14\">Ludvig14</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

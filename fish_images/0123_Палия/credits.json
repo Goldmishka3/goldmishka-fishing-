@@ -1,0 +1,33 @@
+{
+  "fish": "Палия",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 196628,
+      "source": "https://commons.wikimedia.org/wiki/File:Salvelinus_fontinalis.jpg",
+      "author": "Engbretson, Eric",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 149053,
+      "source": "https://commons.wikimedia.org/wiki/File:Brook_Trout_Salvelinus_fontinalis_2900px.jpg",
+      "author": "Photo by and (C)2007 Derek Ramsey (<a href=\"https://en.wikipedia.org/wiki/User:Ram-Man\" class=\"extiw\" title=\"en:User:Ram-Man\">Ram-Man</a>)",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 233016,
+      "source": "https://commons.wikimedia.org/wiki/File:Brook_trout_swims_in_native_stream_underwater_fish_image.jpg",
+      "author": "Eric Engbretson, U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 248812,
+      "source": "https://commons.wikimedia.org/wiki/File:Brook_trout_at_New_England_Aquarium_09.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Montanabw\" title=\"User:Montanabw\">Montanabw</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

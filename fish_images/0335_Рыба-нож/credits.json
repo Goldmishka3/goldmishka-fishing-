@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-нож",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 34969,
+      "source": "https://commons.wikimedia.org/wiki/File:Black_Ghost_Knifefish_400.jpg",
+      "author": "Photo by and (c)2005 Derek Ramsey (<a href=\"https://en.wikipedia.org/wiki/User:Ram-Man\" class=\"extiw\" title=\"en:User:Ram-Man\">Ram-Man</a>)",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 223886,
+      "source": "https://commons.wikimedia.org/wiki/File:Xenomystus_nigri_1.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Haplochromis\" title=\"User:Haplochromis\">User:Haplochromis</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 222881,
+      "source": "https://commons.wikimedia.org/wiki/File:Xenomystus_nigri_2.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Haplochromis\" title=\"User:Haplochromis\">User:Haplochromis</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 45662,
+      "source": "https://commons.wikimedia.org/wiki/File:Johann_Natterer_-_Itu%C3%AD-cavalo_(Apteronotus_albifrons).jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Johann_Natterer\" class=\"extiw\" title=\"w:en:Johann Natterer\"><span title=\"Austrian naturalist and explorer (1787-1843)\">Johann Natterer</span></a></bdi>",
+      "license": "Public domain"
+    }
+  ]
+}

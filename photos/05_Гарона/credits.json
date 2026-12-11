@@ -1,0 +1,26 @@
+{
+  "waterbody": "Гарона",
+  "credits": [
+    {
+      "file": "photo_400.jpg",
+      "bytes": 917061,
+      "source": "https://commons.wikimedia.org/wiki/File:Grisolles_(Tarn-et-Garonne).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_401.jpg",
+      "bytes": 957531,
+      "source": "https://commons.wikimedia.org/wiki/File:Pompignan_(Tarn-et-Garonne)_Lavoir.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_402.jpg",
+      "bytes": 604083,
+      "source": "https://commons.wikimedia.org/wiki/File:Varennes_(Tarn-et-Garonne).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

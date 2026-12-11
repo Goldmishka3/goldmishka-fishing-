@@ -1,0 +1,26 @@
+{
+  "waterbody": "Гломма",
+  "credits": [
+    {
+      "file": "photo_3300.jpg",
+      "bytes": 724393,
+      "source": "https://commons.wikimedia.org/wiki/File:Glomma_kj%C3%B8lvann.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%C3%98yvind_Holmstad\" title=\"User:Øyvind Holmstad\">Øyvind Holmstad</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3301.jpg",
+      "bytes": 753446,
+      "source": "https://commons.wikimedia.org/wiki/File:Lama_glama_Laguna_Colorada_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kallerna\" title=\"User:Kallerna\">kallerna</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3302.jpg",
+      "bytes": 653946,
+      "source": "https://commons.wikimedia.org/wiki/File:Os_i_%C3%98sterdalen_(2010.09.25).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Macwhale\" title=\"User:Macwhale\">Geir Hval (www.MacWhale.eu)</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

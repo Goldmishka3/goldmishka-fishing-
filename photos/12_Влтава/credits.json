@@ -1,0 +1,26 @@
+{
+  "waterbody": "Влтава",
+  "credits": [
+    {
+      "file": "photo_1100.jpg",
+      "bytes": 684899,
+      "source": "https://commons.wikimedia.org/wiki/File:2014_Praga,_Ve%C5%82tawa.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jacek_Halicki\" title=\"User:Jacek Halicki\">Jacek Halicki</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_1101.jpg",
+      "bytes": 900552,
+      "source": "https://commons.wikimedia.org/wiki/File:Vltava_river_in_Prague.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dmottl\" title=\"User:Dmottl\">Dmitry A. Mottl</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1102.jpg",
+      "bytes": 647260,
+      "source": "https://commons.wikimedia.org/wiki/File:Prag,_Gitter_an_der_Moldau_--_2019_--_6542.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q34788025\" class=\"extiw\" title=\"d:Q34788025\"><span title=\"German photographer and mathematician\">Dietmar Rabich</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

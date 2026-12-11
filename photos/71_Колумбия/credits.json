@@ -1,0 +1,26 @@
+{
+  "waterbody": "Колумбия",
+  "credits": [
+    {
+      "file": "photo_7000.jpg",
+      "bytes": 685206,
+      "source": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Columbia_launching.jpg",
+      "author": "NASA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_7001.jpg",
+      "bytes": 1036728,
+      "source": "https://commons.wikimedia.org/wiki/File:The_burning_of_Columbia,_South_Carolina,_February_17,_1865.jpg",
+      "author": "William Waud (d. 1878) for Harper's Weekly.",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_7002.jpg",
+      "bytes": 1047192,
+      "source": "https://commons.wikimedia.org/wiki/File:Santuario_de_Las_Lajas,_Ipiales,_Colombia,_2015-07-21,_DD_01.JPG",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

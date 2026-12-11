@@ -1,0 +1,33 @@
+{
+  "fish": "Спинорог",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 296870,
+      "source": "https://commons.wikimedia.org/wiki/File:778_Balistes_capriscus_15.09.2012.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Max_Ryazanov\" title=\"User:Max Ryazanov\">Max Ryazanov</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 336554,
+      "source": "https://commons.wikimedia.org/wiki/File:Pez_ballesta_(Balistes_capriscus),_isla_de_Mouro,_Santander,_Espa%C3%B1a,_2019-08-15,_DD_85.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 231591,
+      "source": "https://commons.wikimedia.org/wiki/File:Pez_ballesta_(Balistes_capriscus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-23,_DD_24.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 239073,
+      "source": "https://commons.wikimedia.org/wiki/File:Pez_ballesta_(Balistes_capriscus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-23,_DD_46.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

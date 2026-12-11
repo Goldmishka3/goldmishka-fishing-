@@ -1,0 +1,26 @@
+{
+  "waterbody": "Висла",
+  "credits": [
+    {
+      "file": "photo_1000.jpg",
+      "bytes": 738341,
+      "source": "https://commons.wikimedia.org/wiki/File:Boat_on_the_Vistula_River_in_Krak%C3%B3w,_Poland.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Tim_Adams\" title=\"User:Tim Adams\">Tim Adams</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_1001.jpg",
+      "bytes": 883602,
+      "source": "https://commons.wikimedia.org/wiki/File:20200529_Widok_ze_Ska%C5%82y_Okr%C4%85%C5%BCek_na_Opactwo_w_Ty%C5%84cu_1735_2128.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jakubhal\" title=\"User:Jakubhal\">Jakub Hałun</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1002.jpg",
+      "bytes": 553603,
+      "source": "https://commons.wikimedia.org/wiki/File:I10_073_Weichsel,_Wawel.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Falk2\" title=\"User:Falk2\">Falk2</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

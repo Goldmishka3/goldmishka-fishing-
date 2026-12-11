@@ -1,0 +1,26 @@
+{
+  "waterbody": "Кан",
+  "credits": [
+    {
+      "file": "photo_28700.jpg",
+      "bytes": 574726,
+      "source": "https://commons.wikimedia.org/wiki/File:Caen_France_(28).JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:DennisPeeters\" title=\"User:DennisPeeters\">DennisPeeters</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:DennisPeeters\" title=\"User talk:DennisPeeters\"><span class=\"signature-talk\">talk</span></a>)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_28701.jpg",
+      "bytes": 508041,
+      "source": "https://commons.wikimedia.org/wiki/File:Clochers_de_Caen.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Roi.dagobert\" title=\"User:Roi.dagobert\">Roi.dagobert</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_28702.jpg",
+      "bytes": 425636,
+      "source": "https://commons.wikimedia.org/wiki/File:Caen_-_Chateau_de_Caen_01.jpg",
+      "author": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

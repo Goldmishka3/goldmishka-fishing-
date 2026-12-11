@@ -1,0 +1,33 @@
+{
+  "fish": "Щука американская",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 191671,
+      "source": "https://commons.wikimedia.org/wiki/File:Esox_americanus_americanus.jpg",
+      "author": "Duane Raver",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 131638,
+      "source": "https://commons.wikimedia.org/wiki/File:Esox_americanus_vermiculatus1.jpg",
+      "author": "United States Fish Commission",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 109168,
+      "source": "https://commons.wikimedia.org/wiki/File:Esox_americanus_UMFS_2014.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Fredlyfish4\" class=\"mw-redirect\" title=\"User:Fredlyfish4\">Fredlyfish4</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 150592,
+      "source": "https://commons.wikimedia.org/wiki/File:Esox_americanus_vermiculatus_juvenile.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Fredlyfish4\" class=\"mw-redirect\" title=\"User:Fredlyfish4\">Fredlyfish4</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

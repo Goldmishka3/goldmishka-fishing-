@@ -1,0 +1,26 @@
+{
+  "waterbody": "Чулым",
+  "credits": [
+    {
+      "file": "photo_8100.jpg",
+      "bytes": 312174,
+      "source": "https://commons.wikimedia.org/wiki/File:Chulym.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Rmoskalenko&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Rmoskalenko (page does not exist)\">Rmoskalenko</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_8101.jpg",
+      "bytes": 390576,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%83%D0%BB%D1%8B%D0%BC.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Gul-79&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Gul-79 (page does not exist)\">Gul-79</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_8102.jpg",
+      "bytes": 917244,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%83%D0%BB%D1%8B%D0%BC_%D0%BF%D0%BE%D0%BD%D1%82%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BC%D0%BE%D1%81%D1%82.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alava\" title=\"User:Alava\">Alava</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

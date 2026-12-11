@@ -1,0 +1,33 @@
+{
+  "fish": "Анчоус перуанский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 104324,
+      "source": "https://commons.wikimedia.org/wiki/File:Engraulis_ringens.jpg",
+      "author": "J. H. Richard",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.png",
+      "bytes": 11227,
+      "source": "https://commons.wikimedia.org/wiki/File:Enrin_u0.png",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.fishbase.org/Collaborators/CollaboratorSummary.cfm?ID=7\">Robbie N. Cada</a>.",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 316174,
+      "source": "https://commons.wikimedia.org/wiki/File:El_Silencio_aves_marinas.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Lamra_Warmi&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Lamra Warmi (page does not exist)\">Zoe PM</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.png",
+      "bytes": 1710064,
+      "source": "https://commons.wikimedia.org/wiki/File:Engraulis_ringens_354487639.png",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/4570373\">ignacio_diaz05</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

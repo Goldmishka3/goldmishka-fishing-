@@ -1,0 +1,26 @@
+{
+  "waterbody": "Эльбузд",
+  "credits": [
+    {
+      "file": "photo_31900.jpg",
+      "bytes": 747648,
+      "source": "https://commons.wikimedia.org/wiki/File:Elbuzd_river_in_Rostov_oblast_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%93%D0%B0%D0%B9%D0%B4%D1%83%D0%BA\" title=\"User:Гайдук\">Гайдук</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_31901.jpg",
+      "bytes": 485541,
+      "source": "https://commons.wikimedia.org/wiki/File:Elbuzd_river_in_Rostov_oblast_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%93%D0%B0%D0%B9%D0%B4%D1%83%D0%BA\" title=\"User:Гайдук\">Гайдук</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_31902.jpg",
+      "bytes": 534686,
+      "source": "https://commons.wikimedia.org/wiki/File:Kagalnik_River_from_bridge_near_Samarskoe.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%93%D0%B0%D0%B9%D0%B4%D1%83%D0%BA\" title=\"User:Гайдук\">Гайдук</a>",
+      "license": "Public domain"
+    }
+  ]
+}

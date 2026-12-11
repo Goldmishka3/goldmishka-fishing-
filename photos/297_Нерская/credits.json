@@ -1,0 +1,26 @@
+{
+  "waterbody": "Нерская",
+  "credits": [
+    {
+      "file": "photo_29600.jpg",
+      "bytes": 790592,
+      "source": "https://commons.wikimedia.org/wiki/File:Nerskay_near_Hoteichi_9068.jpg",
+      "author": "Gastro-en",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_29601.jpg",
+      "bytes": 989312,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%9D%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_(%D0%91%D0%9C%D0%9E,_%D0%9E%D1%80%D0%B5%D1%85%D0%BE%D0%B2%D0%BE-%D0%97%D1%83%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:RU245\" title=\"User:RU245\">Ivan Narmanev</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_29602.jpg",
+      "bytes": 761803,
+      "source": "https://commons.wikimedia.org/wiki/File:Nerskaya_2023-05_1683638247.JPG",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q110446558\" class=\"extiw\" title=\"d:Q110446558\">Artyom Svetlov</a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

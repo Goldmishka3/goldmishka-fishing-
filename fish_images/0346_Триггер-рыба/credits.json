@@ -1,0 +1,33 @@
+{
+  "fish": "Триггер-рыба",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 352865,
+      "source": "https://commons.wikimedia.org/wiki/File:Picasso.triggerfish.arp.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Arpingstone\" title=\"User:Arpingstone\">Arpingstone</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 217468,
+      "source": "https://commons.wikimedia.org/wiki/File:Rhinecanthus_aculeatus_by_Line1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lin%C3%A91\" title=\"User:Liné1\">Liné1</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 482335,
+      "source": "https://commons.wikimedia.org/wiki/File:Rhinecanthus_aculeatus_-_Zoo_Frankfurt.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jutta234\" class=\"mw-redirect\" title=\"User:Jutta234\">Jutta234</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 397541,
+      "source": "https://commons.wikimedia.org/wiki/File:Rhinecanthus_aculeatus_is_attacking_Chelonia_mydas.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://sites.google.com/site/thebrockeninglory/\">Brocken Inaglory</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

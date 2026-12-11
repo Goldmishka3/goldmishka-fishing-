@@ -1,0 +1,33 @@
+{
+  "fish": "Рипус",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 78034,
+      "source": "https://commons.wikimedia.org/wiki/File:Muikku.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Motopark\" title=\"User:Motopark\">Motopark</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 83749,
+      "source": "https://commons.wikimedia.org/wiki/File:Muikku2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Motopark\" title=\"User:Motopark\">Motopark</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 84104,
+      "source": "https://commons.wikimedia.org/wiki/File:Coregonus_albula_(Pieni).jpg",
+      "author": "encyclopedia, \"Pieni Tietosanakirja\"",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 307311,
+      "source": "https://commons.wikimedia.org/wiki/File:Unsere_S%C3%BC%C3%9Fwasserfische_(Tafel_20)_(6103145172).jpg",
+      "author": "Walter, Emil",
+      "license": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Сельдь атлантическая",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 83344,
+      "source": "https://commons.wikimedia.org/wiki/File:Clupea_harengus_Gervais.jpg",
+      "author": "Gervais et Boulart",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 83395,
+      "source": "https://commons.wikimedia.org/wiki/File:Clupea_harengus_Gervais.flipped.jpg",
+      "author": "Gervais et Boulart, 1877",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 112851,
+      "source": "https://commons.wikimedia.org/wiki/File:Larves_de_hareng_(Clupea_harengus)_(Ifremer_00728-83996_-_37115).jpg",
+      "author": "Olivier Dugornay",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 126354,
+      "source": "https://commons.wikimedia.org/wiki/File:Larves_de_hareng_(Clupea_harengus)_(Ifremer_00728-83996_-_37114).jpg",
+      "author": "Olivier Dugornay",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

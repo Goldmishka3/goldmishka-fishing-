@@ -1,0 +1,33 @@
+{
+  "fish": "Вобла",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 156867,
+      "source": "https://commons.wikimedia.org/wiki/File:Rutilus_rutilus_(2902).jpg",
+      "author": "Piet Spaans <a href=\"//commons.wikimedia.org/w/index.php?title=User:Viridiflavus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Viridiflavus (page does not exist)\">Viridiflavus</a>",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 58624,
+      "source": "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_1993-196.jpg",
+      "author": "Post of Azerbaijan",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 245307,
+      "source": "https://commons.wikimedia.org/wiki/File:Rutilus_rutilus_2009_G3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 280929,
+      "source": "https://commons.wikimedia.org/wiki/File:Rutilus_rutilus_by_Algirdas_cropped.jpg",
+      "author": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Scardinius_erythropthalmus1_resize.jpg\" class=\"mw-redirect\" title=\"File:Scardinius erythropthalmus1 resize.jpg\">Scardinius_erythropthalmus1_resize.jpg</a>: Original uploader was <a href=\"https://lt.wikipedia.org/wiki/User:Algirdas\" class=\"extiw\" title=\"lt:User:Algirdas\">Algirdas</a> at <a class=\"external text\" data-mw-original-href=\"http://lt.wikipedia.org\" href=\"https://lt.wikipedia.org\">lt.wikipedia</a></li> <li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\"><span style=\"color:darkgreen;\">George Chernilevsky</span></a> <b><sup><small><span style=\"color:#90F\"><a href=\"//commons.wikimedia.org/wiki/User_talk:George_Chernilevsky\" title=\"User talk:George Chernilevsky\">talk</a></span></small></sup></b></li></ul>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

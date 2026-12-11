@@ -1,0 +1,33 @@
+{
+  "fish": "Хек европейский (мерлуза)",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 464580,
+      "source": "https://commons.wikimedia.org/wiki/File:Merluccius_merluccius.002_-_Aquarium_Finisterrae.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Drow_male\" title=\"User:Drow male\">Fernando Losada Rodríguez</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 440503,
+      "source": "https://commons.wikimedia.org/wiki/File:Merluccius_merluccius_037.JPG",
+      "author": "Assianir",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 413090,
+      "source": "https://commons.wikimedia.org/wiki/File:Merluccius_merluccius_head.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Assianir\" title=\"User:Assianir\">Assianir</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 101056,
+      "source": "https://commons.wikimedia.org/wiki/File:Merluccius_merluccius.jpg",
+      "author": "Gervais et Boulart",
+      "license": "Public domain"
+    }
+  ]
+}

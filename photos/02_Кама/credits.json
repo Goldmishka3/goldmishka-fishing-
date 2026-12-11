@@ -1,0 +1,26 @@
+{
+  "waterbody": "Кама",
+  "credits": [
+    {
+      "file": "photo_100.jpg",
+      "bytes": 1103156,
+      "source": "https://commons.wikimedia.org/wiki/File:Kama_River_in_Tatarstan._Cruise_ship_Kapitan_Pushkaryov_P6210927_2575.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_101.jpg",
+      "bytes": 1116286,
+      "source": "https://commons.wikimedia.org/wiki/File:Kama_River_in_Tatarstan._Cruise_ship_Ak_Bars_P6210946_2575.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_102.jpg",
+      "bytes": 607026,
+      "source": "https://commons.wikimedia.org/wiki/File:Kama_River._Nizhnekamsk_Hydroelectric_Station._Gateway_canal_P6211279_2575.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

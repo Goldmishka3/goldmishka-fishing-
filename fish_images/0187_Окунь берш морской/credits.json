@@ -1,0 +1,33 @@
+{
+  "fish": "Окунь берш морской",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 87859,
+      "source": "https://commons.wikimedia.org/wiki/File:Bersh_01.jpg",
+      "author": "Администрация Волгоградской области",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 292853,
+      "source": "https://commons.wikimedia.org/wiki/File:Unsere_S%C3%BC%C3%9Fwasserfische_(Tafel_7)_(6102596637).jpg",
+      "author": "Walter, Emil",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpeg",
+      "bytes": 110118,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_47983_Lucioperca_volgensis_(Pallas).jpeg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Harry_Seeley\" class=\"extiw\" title=\"w:en:Harry Seeley\"><span title=\"British paleontologist (1839-1909)\">Harry Govier Seeley</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 264726,
+      "source": "https://commons.wikimedia.org/wiki/File:Nouveaux_m%C3%A9moires_de_la_Soci%C3%A9t%C3%A9_imp%C3%A9riale_des_naturalistes_de_Moscou_(1832)_(14767156444).jpg",
+      "author": "Moskovskoe obshchestvo liubitelei prirody",
+      "license": "No restrictions"
+    }
+  ]
+}

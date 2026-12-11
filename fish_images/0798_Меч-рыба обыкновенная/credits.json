@@ -1,0 +1,33 @@
+{
+  "fish": "Меч-рыба обыкновенная",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 192453,
+      "source": "https://commons.wikimedia.org/wiki/File:Xiphias_gladius_2.jpg",
+      "author": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Xiphias_gladius.jpg\" title=\"File:Xiphias gladius.jpg\">Xiphias_gladius.jpg</a>: Derke Snodgrass, NOAA/NMFS/SEFSC/SFD</li> <li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Haplochromis\" title=\"User:Haplochromis\">Haplochromis</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Haplochromis\" title=\"User talk:Haplochromis\"><span class=\"signature-talk\">talk</span></a>)</li></ul>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 111921,
+      "source": "https://commons.wikimedia.org/wiki/File:Xiphias_gladius_stuffed.jpg",
+      "author": "<table style=\"margin: 1.5em auto; width:60%; background-color:#CCCCCC; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td align=\"center\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Dialog-warning.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/120px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"80\" height=\"80\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/250px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"48\" data-file-height=\"48\"></a></span> </td> <td><b>This illustration</b> <b>was made by</b> <i><b><a href=\"//commons.wikimedia.org/wiki/User:Citron\" title=\"User:Citron\"><b>Citron</b></a></b></i> <p>You must credit this : <i>Citron / CC-BY-SA-3.0</i> </p> </td></tr></tbody></table>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 136545,
+      "source": "https://commons.wikimedia.org/wiki/File:Xiphias_gladius2.jpg",
+      "author": "Werner",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 110530,
+      "source": "https://commons.wikimedia.org/wiki/File:Xiphias_gladius_23056964.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1138828\">vtzanatos</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

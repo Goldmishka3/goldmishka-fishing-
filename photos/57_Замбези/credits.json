@@ -1,0 +1,26 @@
+{
+  "waterbody": "Замбези",
+  "credits": [
+    {
+      "file": "photo_5600.jpg",
+      "bytes": 876596,
+      "source": "https://commons.wikimedia.org/wiki/File:2_locals_in_a_canoe_in_the_Zambezi_river.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Someone35\" title=\"User:Someone35\">Someone35</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_5601.jpg",
+      "bytes": 662585,
+      "source": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Zambeze,_Zambia-Zimbabue,_2018-07-27,_DD_25.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_5602.jpg",
+      "bytes": 747329,
+      "source": "https://commons.wikimedia.org/wiki/File:The_African_Queen_on_the_Zambezi_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bgag\" title=\"User:Bgag\">Bernard Gagnon</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

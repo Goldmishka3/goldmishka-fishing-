@@ -1,0 +1,26 @@
+{
+  "waterbody": "Уса",
+  "credits": [
+    {
+      "file": "photo_34800.jpg",
+      "bytes": 980927,
+      "source": "https://commons.wikimedia.org/wiki/File:Belarus-Usa_River-3.jpg",
+      "author": "Alex Zelenko",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_34801.jpg",
+      "bytes": 847746,
+      "source": "https://commons.wikimedia.org/wiki/File:Usseaux_murales_1.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Francofranco56\" title=\"User:Francofranco56\">Francofranco56</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_34802.jpg",
+      "bytes": 657914,
+      "source": "https://commons.wikimedia.org/wiki/File:Usa_City_Hall.JPG",
+      "author": "Waka77",
+      "license": "CC0"
+    }
+  ]
+}

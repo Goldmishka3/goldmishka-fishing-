@@ -1,0 +1,26 @@
+{
+  "waterbody": "Вольта",
+  "credits": [
+    {
+      "file": "photo_5900.jpg",
+      "bytes": 678298,
+      "source": "https://commons.wikimedia.org/wiki/File:Volta_Region_Ghana_View_from_the_Togo_mountains.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/bootsnall/\">C A (John and Clare)</a> <i>(on Flickr)</i>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_5901.png",
+      "bytes": 1286411,
+      "source": "https://commons.wikimedia.org/wiki/File:Districts_of_the_Volta_Region_(2018).png",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Rwhaun&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Rwhaun (page does not exist)\">Rwhaun</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_5902.jpg",
+      "bytes": 595611,
+      "source": "https://commons.wikimedia.org/wiki/File:Exercise_Flintlock_2023_United_States_Africa_Command%E2%80%99s_premier_and_largest_annual_special_operations_exercise_at_Sogakope_Beach_Resort_in_the_Volta_Region_on_14_March_2023_-_10.jpg",
+      "author": "U.S. Embassy Ghana",
+      "license": "Public domain"
+    }
+  ]
+}

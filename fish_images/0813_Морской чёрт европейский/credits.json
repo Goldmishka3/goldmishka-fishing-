@@ -1,0 +1,33 @@
+{
+  "fish": "Морской чёрт европейский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 136864,
+      "source": "https://commons.wikimedia.org/wiki/File:Seeteufel.jpg",
+      "author": "User <a href=\"https://de.wikipedia.org/wiki/User:Meocrisis\" class=\"extiw\" title=\"de:User:Meocrisis\">Meocrisis</a> on <a class=\"external text\" data-mw-original-href=\"http://de.wikipedia.org\" href=\"https://de.wikipedia.org\">de.wikipedia</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 84735,
+      "source": "https://commons.wikimedia.org/wiki/File:Lophius_piscatorius_MHNT.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 341996,
+      "source": "https://commons.wikimedia.org/wiki/File:Lophius_piscatorius_-_Seeteufel.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:5snake5\" title=\"User:5snake5\">5snake5</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 571227,
+      "source": "https://commons.wikimedia.org/wiki/File:Lophius_piscatorius_269401148.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1891727\">Donald Davesne</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

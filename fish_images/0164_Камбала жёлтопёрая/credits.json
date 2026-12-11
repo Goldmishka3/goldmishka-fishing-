@@ -1,0 +1,33 @@
+{
+  "fish": "Камбала жёлтопёрая",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 190646,
+      "source": "https://commons.wikimedia.org/wiki/File:Pleuronectes_platessa.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Biopics\" title=\"User:Biopics\">Hans Hillewaert</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 274027,
+      "source": "https://commons.wikimedia.org/wiki/File:Pleuronectidae_Pleuronectes_platessa_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:NasserHalaweh\" title=\"User:NasserHalaweh\">NasserHalaweh</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 46997,
+      "source": "https://commons.wikimedia.org/wiki/File:Otolithes_de_plie_(Pleuronectes_platessa)_(Ifremer_00784-89644_-_49923).jpg",
+      "author": "Romain (1) Elleboode",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 448523,
+      "source": "https://commons.wikimedia.org/wiki/File:Campagne_IBTS_2010_-_Pr%C3%A9l%C3%A8vement_d%27otolithes_d%27une_plie_(Pleuronectes_platessa)_(Ifremer_00782-89372_-_49413).jpg",
+      "author": "Olivier Dugornay (IFREMER, Pôle Images, Centre Bretagne - ZI de la Pointe du Diable - CS 10070 - 29280 Plouzané, France)",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

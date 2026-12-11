@@ -1,0 +1,26 @@
+{
+  "waterbody": "Миссисипи",
+  "credits": [
+    {
+      "file": "photo_6500.jpg",
+      "bytes": 287443,
+      "source": "https://commons.wikimedia.org/wiki/File:Mississippi_Beach_visit_1991_01.jpg",
+      "author": "Infrogmation of New Orleans",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_6501.jpg",
+      "bytes": 78459,
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Mississippi_(variant).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Keilym2824&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Keilym2824 (page does not exist)\">Keilym2824</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_6502.jpg",
+      "bytes": 862991,
+      "source": "https://commons.wikimedia.org/wiki/File:Rolling_Fork,_Mississippi_tornado_disaster_area_on_April_12,_2023_-_20230412-USDA-RD-MS-LSC-_-_27.jpg",
+      "author": "USDAgov",
+      "license": "Public domain"
+    }
+  ]
+}

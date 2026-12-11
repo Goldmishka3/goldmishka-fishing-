@@ -1,0 +1,26 @@
+{
+  "waterbody": "Озеро Пено",
+  "credits": [
+    {
+      "file": "photo_35200.jpg",
+      "bytes": 327006,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Peno.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bok\" title=\"User:Bok\">Bok</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_35201.jpg",
+      "bytes": 651375,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Peno_01.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bok\" title=\"User:Bok\">User:Bok</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_35202.jpg",
+      "bytes": 485003,
+      "source": "https://commons.wikimedia.org/wiki/File:Peno_Lake_near_Grishino_(Vishnyakov,_1891).jpg",
+      "author": "<a href=\"https://ru.wikipedia.org/wiki/%D0%92%D0%B8%D1%88%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2,_%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%87\" class=\"extiw\" title=\"ru:Вишняков, Евгений Петрович\">Евгений Петрович Вишняков</a>, 1891 г.",
+      "license": "Public domain"
+    }
+  ]
+}

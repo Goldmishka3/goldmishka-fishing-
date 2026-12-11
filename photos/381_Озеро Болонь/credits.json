@@ -1,0 +1,26 @@
+{
+  "waterbody": "Озеро Болонь",
+  "credits": [
+    {
+      "file": "photo_38000.jpg",
+      "bytes": 107500,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%91%D0%BE%D0%BB%D0%BE%D0%BD%D1%8C_%D1%842.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Andshel\" title=\"User:Andshel\">Andshel</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_38001.jpg",
+      "bytes": 108181,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%91%D0%BE%D0%BB%D0%BE%D0%BD%D1%8C_%D1%843.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Andshel\" title=\"User:Andshel\">Andshel</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_38002.jpg",
+      "bytes": 102478,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%91%D0%BE%D0%BB%D0%BE%D0%BD%D1%8C_%D1%844.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Andshel\" title=\"User:Andshel\">Andshel</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

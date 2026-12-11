@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ропер",
+  "credits": [
+    {
+      "file": "photo_9700.jpg",
+      "bytes": 1046219,
+      "source": "https://commons.wikimedia.org/wiki/File:Coiled_rope_03235.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Nevit\" title=\"User:Nevit\">Nevit Dilmen</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_9701.jpg",
+      "bytes": 565708,
+      "source": "https://commons.wikimedia.org/wiki/File:Roper,_North_Carolina.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Indy_beetle\" title=\"User:Indy beetle\">Indy beetle</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_9702.jpg",
+      "bytes": 1882430,
+      "source": "https://commons.wikimedia.org/wiki/File:Traditional_worker_with_coconut_rope_(edited).jpg",
+      "author": "<ul><li><b>Original: </b> <a href=\"//commons.wikimedia.org/wiki/User_talk:Curved.kiwix\" title=\"User talk:Curved.kiwix\">Curved.kiwix</a></li> <li><b>Derivative work: </b> <a href=\"//commons.wikimedia.org/wiki/User:Radomianin\" title=\"User:Radomianin\">Radomianin</a></li></ul>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

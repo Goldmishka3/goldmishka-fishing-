@@ -1,0 +1,26 @@
+{
+  "fish": "Белуга",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 218532,
+      "source": "https://commons.wikimedia.org/wiki/File:Delphinapterus_leucas_head_3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Stan_Shebs\" title=\"User:Stan Shebs\">Stan Shebs</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 456268,
+      "source": "https://commons.wikimedia.org/wiki/File:Delphinapterus_leucas_in_shallows.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Stan_Shebs\" title=\"User:Stan Shebs\">Stan Shebs</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 122975,
+      "source": "https://commons.wikimedia.org/wiki/File:Delphinapterus_leucas_beluga_MNHN.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
+      "license": "CC0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тана",
+  "credits": [
+    {
+      "file": "photo_6400.jpg",
+      "bytes": 268201,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_tana_,Ethiopia_around_tana_kerkos_monastry.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Tilahungashaw&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Tilahungashaw (page does not exist)\">Tilahungashaw</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_6401.jpg",
+      "bytes": 390923,
+      "source": "https://commons.wikimedia.org/wiki/File:ET_Amhara_asv2018-02_img040_Lake_Tana_at_Gorgora.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "FAL"
+    },
+    {
+      "file": "photo_6402.jpg",
+      "bytes": 391739,
+      "source": "https://commons.wikimedia.org/wiki/File:ET_Amhara_asv2018-02_img068_Lake_Tana_at_Bahir_Dar.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "FAL"
+    }
+  ]
+}

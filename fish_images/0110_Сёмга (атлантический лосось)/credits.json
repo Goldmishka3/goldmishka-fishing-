@@ -1,0 +1,33 @@
+{
+  "fish": "Сёмга (атлантический лосось)",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 182457,
+      "source": "https://commons.wikimedia.org/wiki/File:Salmonlarvakils.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Uwe_kils\" title=\"User:Uwe kils\">Uwe Kils</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 190784,
+      "source": "https://commons.wikimedia.org/wiki/File:Salmo_trutta_Trout_Aquarium_Atlanterhavsparken_Norway.jpg",
+      "author": "Hans-Petter Fjeld",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 102989,
+      "source": "https://commons.wikimedia.org/wiki/File:Salmo_salar.jpg",
+      "author": "Knepp, Timothy",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 110617,
+      "source": "https://commons.wikimedia.org/wiki/File:Salmo_salar_(crop).jpg",
+      "author": "Knepp, Timothy",
+      "license": "Public domain"
+    }
+  ]
+}

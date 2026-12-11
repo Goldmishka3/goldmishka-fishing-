@@ -1,0 +1,26 @@
+{
+  "waterbody": "Река Хворостань",
+  "credits": [
+    {
+      "file": "photo_39700.jpg",
+      "bytes": 1155248,
+      "source": "https://commons.wikimedia.org/wiki/File:Alpine_resort_Gazprom_in_Krasnaya_Polyana.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Sergei_Kazantsev\" class=\"mw-redirect\" title=\"User:Sergei Kazantsev\">Sergei Kazantsev</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_39701.jpg",
+      "bytes": 671252,
+      "source": "https://commons.wikimedia.org/wiki/File:Mountains_in_Krasnaya_Polyana.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:SKas\" title=\"User:SKas\">SKas</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_39702.jpg",
+      "bytes": 606646,
+      "source": "https://commons.wikimedia.org/wiki/File:06-2021._Russia,_Elektrostal._Street_Krasnaya._img-073.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Knopik-som\" title=\"User:Knopik-som\">Dmitry Makeev</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

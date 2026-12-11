@@ -1,0 +1,33 @@
+{
+  "fish": "Снук",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 133831,
+      "source": "https://commons.wikimedia.org/wiki/File:Centropomus_parallelus.jpg",
+      "author": "Carla Isobel Elliff",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_2.png",
+      "bytes": 568458,
+      "source": "https://commons.wikimedia.org/wiki/File:Centropomus_undecimalis.png",
+      "author": "Clara Costa D'Elia",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 191793,
+      "source": "https://commons.wikimedia.org/wiki/File:Centropomus_undecimalis_Mexico.jpg",
+      "author": "jose_colorado-dapa",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 852788,
+      "source": "https://commons.wikimedia.org/wiki/File:Sarah_Snook_Saphires_(cropped).jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q37885816\" class=\"extiw\" title=\"d:Q37885816\"><span title=\"Australian photographer\">Eva Rinaldi</span></a></bdi>",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
+}

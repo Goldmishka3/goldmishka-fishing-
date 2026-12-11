@@ -1,0 +1,33 @@
+{
+  "fish": "Кунджа",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 534340,
+      "source": "https://commons.wikimedia.org/wiki/File:Salvelinus_leucomaenis_pluvius,_-14_Aug._2011_a.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Apple2000\" title=\"User:Apple2000\">Apple2000</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 84953,
+      "source": "https://commons.wikimedia.org/wiki/File:Salvelinus_leucomaenis.jpg",
+      "author": "Brevoort, James Carson, 1818-1887",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 139329,
+      "source": "https://commons.wikimedia.org/wiki/File:Japansk_r%C3%B6ding.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Esquilo\" title=\"User:Esquilo\">Esquilo</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 320308,
+      "source": "https://commons.wikimedia.org/wiki/File:Salvelinus_leucomaenis_01.jpg",
+      "author": "<a href=\"https://ja.wikipedia.org/wiki/user:%CE%A364\" class=\"extiw\" title=\"ja:user:Σ64\">Σ64</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

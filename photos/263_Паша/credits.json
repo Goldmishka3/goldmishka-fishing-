@@ -1,0 +1,26 @@
+{
+  "waterbody": "Паша",
+  "credits": [
+    {
+      "file": "photo_26200.jpg",
+      "bytes": 1171197,
+      "source": "https://commons.wikimedia.org/wiki/File:Ferhat-Pasha_mosque_arabesque_(Banja_Luka,_Republika_Srpska).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_26201.jpg",
+      "bytes": 512083,
+      "source": "https://commons.wikimedia.org/wiki/File:Two-tailed_pasha_(Charaxes_jasius_jasius)_Greece.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q54800218\" class=\"extiw\" title=\"d:Q54800218\"><span title=\"Scottish wildlife photographer\">Charles J. Sharp</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_26202.jpg",
+      "bytes": 757743,
+      "source": "https://commons.wikimedia.org/wiki/File:Mallnitz_Tauerntal_20220825.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Uoaei1\" title=\"User:Uoaei1\">Uoaei1</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

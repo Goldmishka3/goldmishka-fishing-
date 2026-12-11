@@ -1,0 +1,26 @@
+{
+  "waterbody": "Дубна",
+  "credits": [
+    {
+      "file": "photo_29700.jpg",
+      "bytes": 700563,
+      "source": "https://commons.wikimedia.org/wiki/File:Dubna.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/ru:User:Slipknot546\" class=\"extiw\" title=\"w:ru:User:Slipknot546\">Slipknot546</a> at <a href=\"https://en.wikipedia.org/wiki/ru:\" class=\"extiw\" title=\"w:ru:\">Russian Wikipedia</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_29701.jpg",
+      "bytes": 781323,
+      "source": "https://commons.wikimedia.org/wiki/File:Dubna_(river)_in_2007.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:High_Contrast\" title=\"User:High Contrast\">High Contrast</a>",
+      "license": "CC BY 3.0 de"
+    },
+    {
+      "file": "photo_29702.jpg",
+      "bytes": 455226,
+      "source": "https://commons.wikimedia.org/wiki/File:Pervomajskaya_crossroad_(Dubna,_Tulskaya_Oblast).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Fastboy&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Fastboy (page does not exist)\">Fastboy</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

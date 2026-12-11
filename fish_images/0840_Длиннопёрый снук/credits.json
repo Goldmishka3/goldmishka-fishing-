@@ -1,0 +1,26 @@
+{
+  "fish": "Длиннопёрый снук",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 133831,
+      "source": "https://commons.wikimedia.org/wiki/File:Centropomus_parallelus.jpg",
+      "author": "Carla Isobel Elliff",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_2.png",
+      "bytes": 568458,
+      "source": "https://commons.wikimedia.org/wiki/File:Centropomus_undecimalis.png",
+      "author": "Clara Costa D'Elia",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 191793,
+      "source": "https://commons.wikimedia.org/wiki/File:Centropomus_undecimalis_Mexico.jpg",
+      "author": "jose_colorado-dapa",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

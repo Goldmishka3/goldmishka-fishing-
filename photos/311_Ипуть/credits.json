@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ипуть",
+  "credits": [
+    {
+      "file": "photo_31000.jpg",
+      "bytes": 1022273,
+      "source": "https://commons.wikimedia.org/wiki/File:Iput_River_at_Duby_Cemetery_in_Dobrush_6_May_2014.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:PjotrMahh1&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:PjotrMahh1 (page does not exist)\">Pjotr Mahhonin</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_31001.jpg",
+      "bytes": 549250,
+      "source": "https://commons.wikimedia.org/wiki/File:The_bank_of_the_river_Iput_at_Dobrush_Belarus_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%92%D0%B2%D0%BB%D0%B0%D1%81%D0%B5%D0%BD%D0%BA%D0%BE\" class=\"mw-redirect\" title=\"User:Ввласенко\">Ввласенко</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_31002.jpg",
+      "bytes": 643763,
+      "source": "https://commons.wikimedia.org/wiki/File:The_bank_of_the_river_Iput_at_Dobrush_Belarus.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%92%D0%B2%D0%BB%D0%B0%D1%81%D0%B5%D0%BD%D0%BA%D0%BE\" class=\"mw-redirect\" title=\"User:Ввласенко\">Ввласенко</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

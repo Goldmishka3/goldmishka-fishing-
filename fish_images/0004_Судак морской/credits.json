@@ -1,0 +1,33 @@
+{
+  "fish": "Судак морской",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 342838,
+      "source": "https://commons.wikimedia.org/wiki/File:Reymerswaele_Calling_of_St._Matthew.jpg",
+      "author": "<bdi>Follower of <a href=\"https://en.wikipedia.org/wiki/en:Marinus_van_Reymerswaele\" class=\"extiw\" title=\"w:en:Marinus van Reymerswaele\"><span title=\"flemish painter (1490-1546)\">Marinus van Reymerswaele</span></a></bdi> / <bdi>Formerly attributed to <a href=\"https://en.wikipedia.org/wiki/en:Jan_Sanders_van_Hemessen\" class=\"extiw\" title=\"w:en:Jan Sanders van Hemessen\"><span title=\"Flemish painter\">Jan Sanders van Hemessen</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 399498,
+      "source": "https://commons.wikimedia.org/wiki/File:Sander_marinus.jpg",
+      "author": "K. Abbasi",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 229251,
+      "source": "https://commons.wikimedia.org/wiki/File:Reymerswaele_Calling_of_St._Matthew_01.jpg",
+      "author": "<bdi>Follower of <a href=\"https://en.wikipedia.org/wiki/en:Marinus_van_Reymerswaele\" class=\"extiw\" title=\"w:en:Marinus van Reymerswaele\"><span title=\"flemish painter (1490-1546)\">Marinus van Reymerswaele</span></a></bdi> / <bdi>Formerly attributed to <a href=\"https://en.wikipedia.org/wiki/en:Jan_Sanders_van_Hemessen\" class=\"extiw\" title=\"w:en:Jan Sanders van Hemessen\"><span title=\"Flemish painter\">Jan Sanders van Hemessen</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 332757,
+      "source": "https://commons.wikimedia.org/wiki/File:Evacuatiepenning_met_%E2%80%9CIk_ben_dakloos_geweest,_en_gij_hebt_Mij_geherbergd%E2%80%9D_en_%E2%80%9CSegt._G.H._Sanders,_Juni_1940_-_Mrt._1941,_Rotterdamsche_Vluchtelingen,_Gouwestraat_13%E2%80%9D,_objectnr_77460(1).JPG",
+      "author": "Koninklijke Begeer B.V. Ateliers voor edelsmeed- en penningkunst / vz: Marinus Kutterink (1907 - 1983) / kz: J.Ph. van Zegveld (1903 - 1992)",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

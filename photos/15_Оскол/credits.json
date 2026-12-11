@@ -1,0 +1,26 @@
+{
+  "waterbody": "Оскол",
+  "credits": [
+    {
+      "file": "photo_1400.jpg",
+      "bytes": 810483,
+      "source": "https://commons.wikimedia.org/wiki/File:Oskol_river.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%A8%D0%B0%D0%BB%D0%B8%D0%BD&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Шалин (page does not exist)\">Шалин</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_1401.jpg",
+      "bytes": 1099037,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9E%D1%81%D0%BA%D0%BE%D0%BB-1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Samokhotkin\" class=\"mw-redirect\" title=\"User:Samokhotkin\">Samokhotkin</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1402.jpg",
+      "bytes": 1053644,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9E%D1%81%D0%BA%D0%BE%D0%BB-3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Samokhotkin\" class=\"mw-redirect\" title=\"User:Samokhotkin\">Samokhotkin</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

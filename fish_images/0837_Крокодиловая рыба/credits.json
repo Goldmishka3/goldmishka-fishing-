@@ -1,0 +1,33 @@
+{
+  "fish": "Крокодиловая рыба",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 228157,
+      "source": "https://commons.wikimedia.org/wiki/File:Antarctic_fishes_of_the_Scottish_National_Antarctic_expedition_(1913)_(19182374899).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/126377022@N07\">Internet Archive Book Images</a>",
+      "license": "No restrictions"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 167265,
+      "source": "https://commons.wikimedia.org/wiki/File:C._aceratus.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ambiederman&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ambiederman (page does not exist)\">Ambiederman</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 98706,
+      "source": "https://commons.wikimedia.org/wiki/File:Trachelobdella_lubrica_01.jpg",
+      "author": "Dianne Pitassy, Smithsonian Museum of Natural History",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 95808,
+      "source": "https://commons.wikimedia.org/wiki/File:Trachelobdella_lubrica_02.jpg",
+      "author": "Dianne Pitassy, Smithsonian Museum of Natural History",
+      "license": "CC0"
+    }
+  ]
+}

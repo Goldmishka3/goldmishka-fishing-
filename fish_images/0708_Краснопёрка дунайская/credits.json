@@ -1,0 +1,33 @@
+{
+  "fish": "Краснопёрка дунайская",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 295082,
+      "source": "https://commons.wikimedia.org/wiki/File:Scardinius_erythrophthalmus_in_aquarium.JPG",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/cs:Wikipedista:Reaperman\" class=\"extiw\" title=\"w:cs:Wikipedista:Reaperman\">Reaperman</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 155062,
+      "source": "https://commons.wikimedia.org/wiki/File:Scardinius_erythropthalmus_2009_G1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 530733,
+      "source": "https://commons.wikimedia.org/wiki/File:Scardinius_erythrophthalmus_and_Perca_fluviatilis.JPG",
+      "author": "Szabi237",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 273259,
+      "source": "https://commons.wikimedia.org/wiki/File:Scardinius_erythrophthalmus_Pforzheim.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:4028mdk09\" title=\"User:4028mdk09\">4028mdk09</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

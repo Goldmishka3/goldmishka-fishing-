@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-попугай",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 91552,
+      "source": "https://commons.wikimedia.org/wiki/File:Bumphead_parrotfish_(Bolbometopon_muricatum)_(49509140173).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/125265709@N08\">Rickard Zerpe</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 314137,
+      "source": "https://commons.wikimedia.org/wiki/File:Bolbometopon_muricatum_435202640.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/2920959\">Justin Philbois</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 254148,
+      "source": "https://commons.wikimedia.org/wiki/File:Bolbometopon_muricatum_378285405.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/7823581\">Ditch Townsend</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 252872,
+      "source": "https://commons.wikimedia.org/wiki/File:Bolbometopon_muricatum_290186802.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/7017570\">Dirk Froebel</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

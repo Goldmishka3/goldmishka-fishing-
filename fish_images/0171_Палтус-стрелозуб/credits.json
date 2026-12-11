@@ -1,0 +1,33 @@
+{
+  "fish": "Палтус-стрелозуб",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 232144,
+      "source": "https://commons.wikimedia.org/wiki/File:Hippoglossus-hippoglossus-idlm2005.jpg",
+      "author": "Matthieu Godbout",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 143813,
+      "source": "https://commons.wikimedia.org/wiki/File:Hippoglossus_hippoglossus_(Pieni).jpg",
+      "author": "encyclopedia, \"Pieni Tietosanakirja\"",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 133268,
+      "source": "https://commons.wikimedia.org/wiki/File:Hippoglossus_hippoglossus1.jpg",
+      "author": "Krüger",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 361300,
+      "source": "https://commons.wikimedia.org/wiki/File:Alaska_2007_071.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/User:NancyHeise\" class=\"extiw\" title=\"en:User:NancyHeise\">NancyHeise</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

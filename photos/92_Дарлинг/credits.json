@@ -1,0 +1,26 @@
+{
+  "waterbody": "Дарлинг",
+  "credits": [
+    {
+      "file": "photo_9100.jpg",
+      "bytes": 519075,
+      "source": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Darling_Harbour_--_2019_--_3193-5.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q34788025\" class=\"extiw\" title=\"d:Q34788025\"><span title=\"German photographer and mathematician\">Dietmar Rabich</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_9101.jpg",
+      "bytes": 535141,
+      "source": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Darling_Harbour_--_2019_--_2064-9.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q34788025\" class=\"extiw\" title=\"d:Q34788025\"><span title=\"German photographer and mathematician\">Dietmar Rabich</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_9102.jpg",
+      "bytes": 1070883,
+      "source": "https://commons.wikimedia.org/wiki/File:Palinyewah_Darling_River_001.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Mattinbgn\" title=\"User:Mattinbgn\">Mattinbgn</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Mattinbgn\" title=\"User talk:Mattinbgn\">talk</a><span style=\"white-space:nowrap\"> <span style=\"font-weight:bold;\">·</span></span> <a href=\"//commons.wikimedia.org/wiki/Special:Contributions/Mattinbgn\" title=\"Special:Contributions/Mattinbgn\">contribs</a>)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

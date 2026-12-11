@@ -1,0 +1,33 @@
+{
+  "fish": "Подкаменщик обыкновенный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 61755,
+      "source": "https://commons.wikimedia.org/wiki/File:Cottus_gobio.jpg",
+      "author": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Groppe\" class=\"extiw\" title=\"de:Benutzer:Groppe\">Groppe</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 304898,
+      "source": "https://commons.wikimedia.org/wiki/File:CottusGobioSpreadingFins.JPG",
+      "author": "Piet Spaans",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 313592,
+      "source": "https://commons.wikimedia.org/wiki/File:Cottus_gobio_(in_situ).jpg",
+      "author": "<div class=\"fn value\"> Hans Hillewaert</div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 218390,
+      "source": "https://commons.wikimedia.org/wiki/File:Hal_-_Cottus_gobio_-_2.jpg",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

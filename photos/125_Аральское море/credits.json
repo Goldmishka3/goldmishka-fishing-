@@ -1,0 +1,26 @@
+{
+  "waterbody": "Аральское море",
+  "credits": [
+    {
+      "file": "photo_12400.jpg",
+      "bytes": 425789,
+      "source": "https://commons.wikimedia.org/wiki/File:Desert_instead_of_Aral_Sea,_Mo%E2%80%98ynoq.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Adam_Harangoz%C3%B3\" title=\"User:Adam Harangozó\">Adam Harangozó</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12401.jpg",
+      "bytes": 491761,
+      "source": "https://commons.wikimedia.org/wiki/File:Historic_Photos_of_the_Aral_Sea,_Mo%E2%80%98ynoq.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Adam_Harangoz%C3%B3\" title=\"User:Adam Harangozó\">Adam Harangozó</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12402.jpg",
+      "bytes": 412202,
+      "source": "https://commons.wikimedia.org/wiki/File:Aral_Sea_Memorial,_Mo%E2%80%98ynoq.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Adam_Harangoz%C3%B3\" title=\"User:Adam Harangozó\">Adam Harangozó</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

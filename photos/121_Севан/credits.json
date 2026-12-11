@@ -1,0 +1,26 @@
+{
+  "waterbody": "Севан",
+  "credits": [
+    {
+      "file": "photo_12000.jpg",
+      "bytes": 551173,
+      "source": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Sevan,_%D5%8E%D4%B1%D5%8D.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D5%8E%D4%B1%D5%8D&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:ՎԱՍ (page does not exist)\">ՎԱՍ</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12001.jpg",
+      "bytes": 486784,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Sevan_012.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dav_Sargsyan\" title=\"User:Dav Sargsyan\">Dav Sargsyan</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12002.jpg",
+      "bytes": 440620,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Sevan_011.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dav_Sargsyan\" title=\"User:Dav Sargsyan\">Dav Sargsyan</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

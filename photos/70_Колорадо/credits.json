@@ -1,0 +1,26 @@
+{
+  "waterbody": "Колорадо",
+  "credits": [
+    {
+      "file": "photo_6900.jpg",
+      "bytes": 1009173,
+      "source": "https://commons.wikimedia.org/wiki/File:Colorado_River_edit.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Adrille\" title=\"User:Adrille\">Adrille</a> (edit by <a href=\"//commons.wikimedia.org/wiki/User:Aqwis\" title=\"User:Aqwis\">Aqwis</a>)",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_6901.jpg",
+      "bytes": 858712,
+      "source": "https://commons.wikimedia.org/wiki/File:CC_COSPRINGS.jpg",
+      "author": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/User:Postoak\" class=\"extiw\" title=\"wikipedia:User:Postoak\">Postoak</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>.",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_6902.jpg",
+      "bytes": 888071,
+      "source": "https://commons.wikimedia.org/wiki/File:Colo_Colo_-_Huachipato,_2018-03-03_-_Formaci%C3%B3n_Colo_Colo_-_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Carlos_yo\" title=\"User:Carlos yo\">Carlos Figueroa</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

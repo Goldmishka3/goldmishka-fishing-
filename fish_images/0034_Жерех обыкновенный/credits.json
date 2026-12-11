@@ -1,0 +1,33 @@
+{
+  "fish": "Жерех обыкновенный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 310535,
+      "source": "https://commons.wikimedia.org/wiki/File:Aspius_aspius.jpg",
+      "author": "Jenny Glans",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 339294,
+      "source": "https://commons.wikimedia.org/wiki/File:Aspius_aspius_by_RpM.JPG",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/cs:Wikipedista:Reaperman\" class=\"extiw\" title=\"w:cs:Wikipedista:Reaperman\">Reaperman</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 267756,
+      "source": "https://commons.wikimedia.org/wiki/File:Aspius_aspius_9503.jpg",
+      "author": "Piet Spaans",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 199220,
+      "source": "https://commons.wikimedia.org/wiki/File:Aspius_aspius_Prague_Vltava_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    }
+  ]
+}

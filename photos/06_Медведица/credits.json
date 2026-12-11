@@ -1,0 +1,26 @@
+{
+  "waterbody": "Медведица",
+  "credits": [
+    {
+      "file": "photo_500.jpg",
+      "bytes": 1023919,
+      "source": "https://commons.wikimedia.org/wiki/File:Medwediza_(Atkarsk).jpg",
+      "author": "Photo by <a href=\"//commons.wikimedia.org/wiki/User:%D0%A1%D0%B4%D0%BE%D0%B1%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2_%D0%90.\" title=\"User:Сдобников А.\">Andrei Sdobnikov</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_501.jpg",
+      "bytes": 374313,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D0%B8%D1%86%D0%B0_%D0%B2%D0%BF%D0%B0%D0%B4%D0%B0%D0%B5%D1%82_%D0%B2_%D0%94%D0%BE%D0%BD.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ddd-www\" title=\"User:Ddd-www\">Ddd-www</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_502.jpg",
+      "bytes": 378990,
+      "source": "https://commons.wikimedia.org/wiki/File:Medveditca13.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ping64&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ping64 (page does not exist)\">Ping64</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

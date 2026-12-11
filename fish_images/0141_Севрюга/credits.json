@@ -1,0 +1,33 @@
+{
+  "fish": "Севрюга",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 86095,
+      "source": "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_2006-728.jpg",
+      "author": "Post of Azerbaijan",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 15010,
+      "source": "https://commons.wikimedia.org/wiki/File:Acipenser_stellatus_s%C5%91regtok.jpg",
+      "author": "Zsoldos Márton",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 860740,
+      "source": "https://commons.wikimedia.org/wiki/File:Sevruga_(Acipenser_Stellatus).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Aurelien8424&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Aurelien8424 (page does not exist)\">Aurelien8424</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 86095,
+      "source": "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_2006-728.jpg",
+      "author": "Post of Azerbaijan",
+      "license": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Угорь речной",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 44409,
+      "source": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:GerardM\" title=\"User:GerardM\">GerardM</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 280344,
+      "source": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_glass_eel_2.jpg",
+      "author": "etrusko25",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 117586,
+      "source": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_head.jpg",
+      "author": "jujurenoult",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 423091,
+      "source": "https://commons.wikimedia.org/wiki/File:Anguilla_anguilla_France.jpg",
+      "author": "jujurenoult",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

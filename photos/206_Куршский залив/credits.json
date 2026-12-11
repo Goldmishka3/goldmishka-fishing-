@@ -1,0 +1,26 @@
+{
+  "waterbody": "Куршский залив",
+  "credits": [
+    {
+      "file": "photo_20500.jpg",
+      "bytes": 1908160,
+      "source": "https://commons.wikimedia.org/wiki/File:Curonian_Lagoon_and_Memel_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161027001254/http://www.panoramio.com/user/1038849?with_photo_id=79309012\">Laima Gūtmane (simka…</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_20501.jpg",
+      "bytes": 250673,
+      "source": "https://commons.wikimedia.org/wiki/File:Curonian_Lagoon_2019-08-20-1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexkom000\" title=\"User:Alexkom000\">Alexey Komarov</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_20502.jpg",
+      "bytes": 201392,
+      "source": "https://commons.wikimedia.org/wiki/File:Curonian_Lagoon_2019-08-20-2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexkom000\" title=\"User:Alexkom000\">Alexey Komarov</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

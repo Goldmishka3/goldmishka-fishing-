@@ -1,0 +1,33 @@
+{
+  "fish": "Окунь малоротый",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 511089,
+      "source": "https://commons.wikimedia.org/wiki/File:Micropterus_dolomieu.jpg",
+      "author": "Eric Engbretson, U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 472806,
+      "source": "https://commons.wikimedia.org/wiki/File:Micropterus_dolomieu2.jpg",
+      "author": "Timothy Knepp, U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.png",
+      "bytes": 431803,
+      "source": "https://commons.wikimedia.org/wiki/File:Smallmouth_bass.png",
+      "author": "<ul><li><a href=\"//commons.wikimedia.org/wiki/User:Ianare\" title=\"User:Ianare\">Ianaré Sévi</a> (for modifications only)</li> <li>Duane Raver, U.S. Fish and Wildlife Service</li></ul>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 530818,
+      "source": "https://commons.wikimedia.org/wiki/File:Micropterus_dolomieu_JPN.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Apple2000\" title=\"User:Apple2000\">Apple2000</a>",
+      "license": "CC0"
+    }
+  ]
+}

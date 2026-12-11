@@ -1,0 +1,33 @@
+{
+  "fish": "Осётр-сиг",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 10595,
+      "source": "https://commons.wikimedia.org/wiki/File:Sturgeon2.jpg",
+      "author": "",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 347961,
+      "source": "https://commons.wikimedia.org/wiki/File:Acipenser_ruthenus_Prague_Vltava_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 241664,
+      "source": "https://commons.wikimedia.org/wiki/File:Acipenser_ruthenus_Prague_Vltava_4.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 6379,
+      "source": "https://commons.wikimedia.org/wiki/File:Japanese_Sturgeon_(Acipenser_schrenckii).jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/User:Javontaevious\" class=\"extiw\" title=\"en:User:Javontaevious\">Javontaevious</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

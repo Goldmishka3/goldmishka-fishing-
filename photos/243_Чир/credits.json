@@ -1,0 +1,26 @@
+{
+  "waterbody": "Чир",
+  "credits": [
+    {
+      "file": "photo_24200.jpg",
+      "bytes": 1678787,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%A7%D0%B8%D1%80_%D0%B2_%D0%BB%D0%B5%D1%82%D0%BD%D0%B5%D0%B5_%D0%B2%D1%80%D0%B5%D0%BC%D1%8F.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Darjonuschka&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Darjonuschka (page does not exist)\">Darjonuschka</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_24201.png",
+      "bytes": 2665357,
+      "source": "https://commons.wikimedia.org/wiki/File:EB1911_-_Pathology_-_Plate_II.png",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_24202.png",
+      "bytes": 3202276,
+      "source": "https://commons.wikimedia.org/wiki/File:EB1911_-_Pathology_-_Plate_III.png",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    }
+  ]
+}

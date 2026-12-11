@@ -1,0 +1,33 @@
+{
+  "fish": "Хариус амурский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 35740,
+      "source": "https://commons.wikimedia.org/wiki/File:Thymallus_thymallus_by_Christian_Maier.jpg",
+      "author": "Original uploader was <a href=\"https://de.wikipedia.org/wiki/User:Saibling\" class=\"extiw\" title=\"de:User:Saibling\">Christian Maier</a> at <a class=\"external text\" data-mw-original-href=\"http://de.wikipedia.org\" href=\"https://de.wikipedia.org\">de.wikipedia</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 402675,
+      "source": "https://commons.wikimedia.org/wiki/File:Harjus.JPG",
+      "author": "Original uploader was <a href=\"https://fi.wikipedia.org/wiki/User:Orjatar\" class=\"extiw\" title=\"fi:User:Orjatar\">Orjatar</a> at <a class=\"external text\" data-mw-original-href=\"http://fi.wikipedia.org\" href=\"https://fi.wikipedia.org\">fi.wikipedia</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 23237,
+      "source": "https://commons.wikimedia.org/wiki/File:Thymallus_thymallus_P%C3%A9nzes_p%C3%A9r.jpg",
+      "author": "Zsoldos Márton",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 230061,
+      "source": "https://commons.wikimedia.org/wiki/File:Thymallus_arcticus_1904.jpg",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    }
+  ]
+}

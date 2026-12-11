@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ангара",
+  "credits": [
+    {
+      "file": "photo_8400.jpg",
+      "bytes": 446911,
+      "source": "https://commons.wikimedia.org/wiki/File:RU_Irkutsk_Taltsy_Angara_River.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:AlexanderKlink\" title=\"User:AlexanderKlink\">Alexander Klink</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_8401.jpg",
+      "bytes": 494955,
+      "source": "https://commons.wikimedia.org/wiki/File:Am_Ufer_der_Angara_bei_Talzy.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:FrankBothe\" title=\"User:FrankBothe\">FrankBothe</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_8402.jpg",
+      "bytes": 695670,
+      "source": "https://commons.wikimedia.org/wiki/File:Irkutsk,_Angara_River_Embankment,_Russia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

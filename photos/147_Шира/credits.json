@@ -1,0 +1,26 @@
+{
+  "waterbody": "Шира",
+  "credits": [
+    {
+      "file": "photo_14600.jpg",
+      "bytes": 675183,
+      "source": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_de_Caminho_de_Ferro_de_Vila_Franca_de_Xira.JPG",
+      "author": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:Juntas\" title=\"User:Juntas\">Juntas</a> assumed (based on copyright claims).",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_14601.jpg",
+      "bytes": 751016,
+      "source": "https://commons.wikimedia.org/wiki/File:Vila_Franca_de_Xira_-_Portugal_(44508317095).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/21446942@N00\">Vitor Oliveira</a> from Torres Vedras, PORTUGAL",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_14602.jpg",
+      "bytes": 153648,
+      "source": "https://commons.wikimedia.org/wiki/File:Vila_Franca_de_Xira_Wikivoyage_Banner.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/30263402@N02\">Tobias Scheck</a> from Chemnitz",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

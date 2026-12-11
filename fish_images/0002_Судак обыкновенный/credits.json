@@ -1,0 +1,33 @@
+{
+  "fish": "Судак обыкновенный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 200065,
+      "source": "https://commons.wikimedia.org/wiki/File:Sander_lucioperca_1.jpg",
+      "author": "eLNuko",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 38365,
+      "source": "https://commons.wikimedia.org/wiki/File:Sander_lucioperca_Hungary.jpg",
+      "author": "Harka, Akos",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 347315,
+      "source": "https://commons.wikimedia.org/wiki/File:Hal_-_Sander_lucioperca_-_1.jpg",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 180558,
+      "source": "https://commons.wikimedia.org/wiki/File:Osteichthyes_-_Sander_lucioperca.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:MAKY.OREL\" title=\"User:MAKY.OREL\">MAKY.OREL</a>",
+      "license": "CC0"
+    }
+  ]
+}

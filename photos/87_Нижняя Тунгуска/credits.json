@@ -1,0 +1,26 @@
+{
+  "waterbody": "Нижняя Тунгуска",
+  "credits": [
+    {
+      "file": "photo_8600.jpg",
+      "bytes": 545836,
+      "source": "https://commons.wikimedia.org/wiki/File:Srednesibirskoe_ploskogorie_vid_s_reki_Tunguska_01.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/jxa/\">jxandreani</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_8601.jpg",
+      "bytes": 502027,
+      "source": "https://commons.wikimedia.org/wiki/File:Severnaya_River_(tributary_of_Nizhnyaya_Tunguska).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/jxa/\">jxandreani</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_8602.jpg",
+      "bytes": 799366,
+      "source": "https://commons.wikimedia.org/wiki/File:Untere_Tunguska.jpg",
+      "author": "A.P. Kurilovich",
+      "license": "Public domain"
+    }
+  ]
+}

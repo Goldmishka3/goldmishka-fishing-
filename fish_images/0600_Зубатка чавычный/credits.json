@@ -1,0 +1,33 @@
+{
+  "fish": "Зубатка чавычный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 170843,
+      "source": "https://commons.wikimedia.org/wiki/File:Anarhichas_minor.jpg",
+      "author": "H. L. Todd",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 339444,
+      "source": "https://commons.wikimedia.org/wiki/File:Anarhichas_lupus_060417w.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Strobilomyces\" title=\"User:Strobilomyces\">User:Strobilomyces</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 184895,
+      "source": "https://commons.wikimedia.org/wiki/File:Anarhichas_minor_upernavik_kujalleq_2007-07-26.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Slaunger\" title=\"User:Slaunger\">Kim Hansen</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 255795,
+      "source": "https://commons.wikimedia.org/wiki/File:Anarhichas_lupus_head.jpg",
+      "author": "Norm Despres (photographer); original uploader was <a href=\"https://en.wikipedia.org/wiki/User:Wapoo\" class=\"extiw\" title=\"en:User:Wapoo\">Wapoo</a> at <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+      "license": "Public domain"
+    }
+  ]
+}

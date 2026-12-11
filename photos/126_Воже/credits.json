@@ -1,0 +1,26 @@
+{
+  "waterbody": "Воже",
+  "credits": [
+    {
+      "file": "photo_12500.jpg",
+      "bytes": 1134729,
+      "source": "https://commons.wikimedia.org/wiki/File:Festival_battle_of_Vozhe._2018.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Andrey_Mironov\" title=\"User:Andrey Mironov\">Andrey Mironov</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12501.jpg",
+      "bytes": 1102954,
+      "source": "https://commons.wikimedia.org/wiki/File:Festival_battle_of_Vozhe.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Andrey_Mironov\" title=\"User:Andrey Mironov\">Andrey Mironov</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12502.jpg",
+      "bytes": 1178412,
+      "source": "https://commons.wikimedia.org/wiki/File:Festival_battle_of_Vozhe._Performance_of_airborne.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Andrey_Mironov\" title=\"User:Andrey Mironov\">Andrey Mironov</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

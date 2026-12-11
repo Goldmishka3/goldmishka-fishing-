@@ -1,0 +1,33 @@
+{
+  "fish": "Хвостокол пятнистый",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 473925,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B0%D1%82_%D0%9F%D1%8F%D1%82%D0%BD%D0%B8%D1%81%D1%82%D1%8B%D0%B9_%D1%85%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%BE%D0%BB.Ray._Blaupunktrochen.Blue-spotted_stingray.DSCF2789%D0%9E%D0%92.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kora27\" title=\"User:Kora27\">Kora27</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 365216,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B0%D1%82_%D0%9F%D1%8F%D1%82%D0%BD%D0%B8%D1%81%D1%82%D1%8B%D0%B9_%D1%85%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%BE%D0%BB.Ray._Blaupunktrochen.Blue-spotted_stingray.DSCF2810%D0%9E%D0%92.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kora27\" title=\"User:Kora27\">Kora27</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 300910,
+      "source": "https://commons.wikimedia.org/wiki/File:Blaupunktrochen._%D0%A1%D0%B8%D0%BD%D0%B5-%D0%BF%D1%8F%D1%82%D0%BD%D0%B8%D1%81%D1%82%D1%8B%D0%B9_%D1%81%D0%BA%D0%B0%D1%82-%D1%85%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%BE%D0%BB_DSCF0714WI.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kora27\" title=\"User:Kora27\">Kora27</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 455579,
+      "source": "https://commons.wikimedia.org/wiki/File:Blaupunktrochen_(Taeniura_lymma)._%D0%A1%D0%B8%D0%BD%D0%B5-%D0%BF%D1%8F%D1%82%D0%BD%D0%B8%D1%81%D1%82%D1%8B%D0%B9_%D1%81%D0%BA%D0%B0%D1%82-%D1%85%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%BE%D0%BB_DSCF4807BE.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kora27\" title=\"User:Kora27\">Kora27</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

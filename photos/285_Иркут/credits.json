@@ -1,0 +1,26 @@
+{
+  "waterbody": "Иркут",
+  "credits": [
+    {
+      "file": "photo_28400.jpg",
+      "bytes": 207479,
+      "source": "https://commons.wikimedia.org/wiki/File:Interpolitex_2012_(482-20).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:VitalyKuzmin\" title=\"User:VitalyKuzmin\">Vitaly V. Kuzmin</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_28401.jpg",
+      "bytes": 250226,
+      "source": "https://commons.wikimedia.org/wiki/File:Integrated_Safety_and_Security_Exhibition_2013_(500-49).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:VitalyKuzmin\" title=\"User:VitalyKuzmin\">Vitaly V. Kuzmin</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_28402.jpg",
+      "bytes": 397149,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%98%D1%80%D0%BA%D1%83%D1%82.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Arthur_Jamson\" class=\"mw-redirect\" title=\"User:Arthur Jamson\">Артём Полоз</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

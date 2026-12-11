@@ -1,0 +1,26 @@
+{
+  "waterbody": "Вычегда-Коми",
+  "credits": [
+    {
+      "file": "photo_27000.jpg",
+      "bytes": 577019,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%92%D1%8B%D1%87%D0%B5%D0%B3%D0%B4%D0%B0_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161103011537/http://www.panoramio.com/user/2271431?with_photo_id=123769078\">msdte</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_27001.jpg",
+      "bytes": 492828,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%92%D1%8B%D1%87%D0%B5%D0%B3%D0%B4%D0%B0_-_panoramio_(2).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161103051605/http://www.panoramio.com/user/2271431?with_photo_id=132228450\">msdte</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_27002.jpg",
+      "bytes": 542394,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%92%D1%8B%D1%87%D0%B5%D0%B3%D0%B4%D0%B0_-_panoramio_(3).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161103092140/http://www.panoramio.com/user/2271431?with_photo_id=132228480\">msdte</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

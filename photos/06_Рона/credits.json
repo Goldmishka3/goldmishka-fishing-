@@ -1,0 +1,26 @@
+{
+  "waterbody": "Рона",
+  "credits": [
+    {
+      "file": "photo_500.jpg",
+      "bytes": 868928,
+      "source": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_pr%C3%A9fecture_du_Rh%C3%B4ne_01.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Nouill\" title=\"User:Nouill\">Nouill</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_501.jpg",
+      "bytes": 481802,
+      "source": "https://commons.wikimedia.org/wiki/File:Saint-benezet_in_southeastern_France.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Chiugoran&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Chiugoran (page does not exist)\">Chiugoran</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_502.jpg",
+      "bytes": 672312,
+      "source": "https://commons.wikimedia.org/wiki/File:Cadenas_d%27amour_sur_le_Rh%C3%B4ne_08.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Celeda\" title=\"User:Celeda\">Celeda</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

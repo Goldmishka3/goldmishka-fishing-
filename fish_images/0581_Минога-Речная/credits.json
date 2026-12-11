@@ -1,0 +1,33 @@
+{
+  "fish": "Минога-Речная",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 212190,
+      "source": "https://commons.wikimedia.org/wiki/File:Lampetra_fluviatilis.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:M.Buschmann\" title=\"User:M.Buschmann\">M.Buschmann</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 114752,
+      "source": "https://commons.wikimedia.org/wiki/File:J%C3%B5esilmud2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Tiithunt\" title=\"User:Tiithunt\">Tiit Hunt</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 349211,
+      "source": "https://commons.wikimedia.org/wiki/File:Lampetra_fluviatilis_26099057.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/18823\">Andre Hosper</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 131116,
+      "source": "https://commons.wikimedia.org/wiki/File:Kolme_paistettua_nahkiaista_valkoisella_taustalla.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Aaaatu&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Aaaatu (page does not exist)\">Aaaatu</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

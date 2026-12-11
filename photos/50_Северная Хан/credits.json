@@ -1,0 +1,26 @@
+{
+  "waterbody": "Северная Хан",
+  "credits": [
+    {
+      "file": "photo_4900.jpg",
+      "bytes": 794343,
+      "source": "https://commons.wikimedia.org/wiki/File:Fu_Rong_2016_Han_Zhao_Lie_Miao.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Morio\" title=\"User:Morio\">Morio</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4901.jpg",
+      "bytes": 757063,
+      "source": "https://commons.wikimedia.org/wiki/File:Ma_Zhong_2016_Han_Zhao_Lie_Miao.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Morio\" title=\"User:Morio\">Morio</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4902.jpg",
+      "bytes": 742854,
+      "source": "https://commons.wikimedia.org/wiki/File:Wang_Ping_2016_Han_Zhao_Lie_Miao.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Morio\" title=\"User:Morio\">Morio</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

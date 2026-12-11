@@ -1,0 +1,33 @@
+{
+  "fish": "Бычок-рыжик",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 209837,
+      "source": "https://commons.wikimedia.org/wiki/File:Ponticola_eurycephalus_-_head.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 217108,
+      "source": "https://commons.wikimedia.org/wiki/File:P_eurycephalus_1.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 125430,
+      "source": "https://commons.wikimedia.org/wiki/File:Ponticola_eurycephalus.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 208100,
+      "source": "https://commons.wikimedia.org/wiki/File:Mushroom_goby_(Ponticola_eurycephalus).jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

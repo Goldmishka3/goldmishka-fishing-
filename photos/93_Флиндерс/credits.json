@@ -1,0 +1,26 @@
+{
+  "waterbody": "Флиндерс",
+  "credits": [
+    {
+      "file": "photo_9200.jpg",
+      "bytes": 571320,
+      "source": "https://commons.wikimedia.org/wiki/File:Flinders_island.jpg",
+      "author": "NASA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_9201.jpg",
+      "bytes": 1686487,
+      "source": "https://commons.wikimedia.org/wiki/File:Flinders_Petrie_painted_by_Ludwig_Bloom.jpg",
+      "author": "Mira Chen, Ludwig Bloom granddaughter",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_9202.jpg",
+      "bytes": 654951,
+      "source": "https://commons.wikimedia.org/wiki/File:Flinders_Petrie_painted_by_ludwig_Blum4.jpg",
+      "author": "Hanay",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

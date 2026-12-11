@@ -1,0 +1,26 @@
+{
+  "waterbody": "Десна-Смоленская",
+  "credits": [
+    {
+      "file": "photo_30800.jpeg",
+      "bytes": 582328,
+      "source": "https://commons.wikimedia.org/wiki/File:Soviet_replenishment_oiler_%22Berezina%22.JPEG",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_30801.jpeg",
+      "bytes": 873661,
+      "source": "https://commons.wikimedia.org/wiki/File:Soviet_replenishment_oiler_%22Berezina%22_in_1988.JPEG",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_30802.jpeg",
+      "bytes": 1233701,
+      "source": "https://commons.wikimedia.org/wiki/File:Soviet_replenishment_oiler_%22Berezina%22_in_1985.JPEG",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    }
+  ]
+}

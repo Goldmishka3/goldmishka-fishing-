@@ -1,0 +1,19 @@
+{
+  "fish": "Вырезуб",
+  "credits": [
+    {
+      "file": "photo_1.gif",
+      "bytes": 11777,
+      "source": "https://commons.wikimedia.org/wiki/File:Kutum.gif",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/mrjahan\" class=\"extiw\" title=\"en:mrjahan\">mrjahan</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 19205,
+      "source": "https://commons.wikimedia.org/wiki/File:Rutilus_frisii_gy%C3%B6ngy%C3%B6s_konc%C3%A9r.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/hu:Zsoldos_M%C3%A1rton\" class=\"extiw\" title=\"w:hu:Zsoldos Márton\">Zsoldos Márton</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

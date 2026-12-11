@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ижма",
+  "credits": [
+    {
+      "file": "photo_5600.jpg",
+      "bytes": 818307,
+      "source": "https://commons.wikimedia.org/wiki/File:Izhma_River_near_Ust-Ukhta_Village.jpg",
+      "author": "Borealis55",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_5601.jpg",
+      "bytes": 704569,
+      "source": "https://commons.wikimedia.org/wiki/File:Church_in_Izhma,_Komi_Republic,_Russia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Johannes_Rohr\" title=\"User:Johannes Rohr\">Johannes Rohr</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_5602.jpg",
+      "bytes": 758651,
+      "source": "https://commons.wikimedia.org/wiki/File:IzhmaPogost_009_0350.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ludvig14\" title=\"User:Ludvig14\">Ludvig14</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Волхов",
+  "credits": [
+    {
+      "file": "photo_3800.jpg",
+      "bytes": 591692,
+      "source": "https://commons.wikimedia.org/wiki/File:Novgorod_-_View_on_Yuriev_Monastery_from_Volkhov_02.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3801.jpg",
+      "bytes": 512832,
+      "source": "https://commons.wikimedia.org/wiki/File:Novgorod_-_Volkhov_beach.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3802.jpg",
+      "bytes": 540795,
+      "source": "https://commons.wikimedia.org/wiki/File:Veliky_Novgorod._Volkhov_river_P7201008_2350.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

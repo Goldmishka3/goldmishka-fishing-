@@ -1,0 +1,33 @@
+{
+  "fish": "Солнечный окунь",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 177067,
+      "source": "https://commons.wikimedia.org/wiki/File:Lepomis_gibbosus_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:TinoStrauss\" title=\"User:TinoStrauss\">Tino Strauss</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 382492,
+      "source": "https://commons.wikimedia.org/wiki/File:PersicoSole(_Lepomis_gibbosus).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Sirtalis&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Sirtalis (page does not exist)\">Sirtalis</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 436139,
+      "source": "https://commons.wikimedia.org/wiki/File:Lepomis-gibbosus-sonnenbarsch.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Holleday\" title=\"User:Holleday\">Holger Krisp</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 521567,
+      "source": "https://commons.wikimedia.org/wiki/File:Lepomis_gibbosus_PAQ.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Cephas\" title=\"User:Cephas\">Cephas</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

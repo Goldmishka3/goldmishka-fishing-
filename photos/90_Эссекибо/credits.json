@@ -1,0 +1,26 @@
+{
+  "waterbody": "Эссекибо",
+  "credits": [
+    {
+      "file": "photo_8900.jpg",
+      "bytes": 669565,
+      "source": "https://commons.wikimedia.org/wiki/File:Essequibo_River_Mouth,_Guiana.jpg",
+      "author": "Coordenação-Geral de Observação da Terra/INPE",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_8901.jpg",
+      "bytes": 650240,
+      "source": "https://commons.wikimedia.org/wiki/File:Essequibo_River.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/9508280@N07\">Dan Lundberg</a>",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_8902.png",
+      "bytes": 332629,
+      "source": "https://commons.wikimedia.org/wiki/File:Guyana_Region_9_-_Upper_Takutu-Upper_Essequibo.png",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:SurinameCentral\" title=\"User:SurinameCentral\">SurinameCentral</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Озеро Полисто",
+  "credits": [
+    {
+      "file": "photo_35800.jpg",
+      "bytes": 733132,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7._%D0%9F%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BE.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pa.kruch&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pa.kruch (page does not exist)\">Pa.kruch</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_35801.jpg",
+      "bytes": 1014840,
+      "source": "https://commons.wikimedia.org/wiki/File:Polisto.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Savoska&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Savoska (page does not exist)\">Igor Kurbesov</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_35802.jpg",
+      "bytes": 452402,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9F%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BE.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Nartin_r&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Nartin r (page does not exist)\">Olga Shuklina</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

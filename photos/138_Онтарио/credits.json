@@ -1,0 +1,26 @@
+{
+  "waterbody": "Онтарио",
+  "credits": [
+    {
+      "file": "photo_13700.jpg",
+      "bytes": 950419,
+      "source": "https://commons.wikimedia.org/wiki/File:Edward_Walsh_-_Queenstown,_Upper_Canada_on_the_Niagara_(a.k.a._Queenston,_Ontario).jpg",
+      "author": "Edward Walsh (1756-1832)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_13701.jpg",
+      "bytes": 180704,
+      "source": "https://commons.wikimedia.org/wiki/File:122_-_Toronto_-_Septembre_2009.jpg",
+      "author": "Martin St-Amant (<a href=\"//commons.wikimedia.org/wiki/User:S23678\" title=\"User:S23678\">S23678</a>)",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_13702.jpg",
+      "bytes": 1161397,
+      "source": "https://commons.wikimedia.org/wiki/File:Canada_Ontario_relief_location_map.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Carport\" title=\"User:Carport\">Carport</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

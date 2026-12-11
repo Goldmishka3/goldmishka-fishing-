@@ -1,0 +1,26 @@
+{
+  "waterbody": "Нигер",
+  "credits": [
+    {
+      "file": "photo_5500.jpg",
+      "bytes": 612963,
+      "source": "https://commons.wikimedia.org/wiki/File:Niger_River_View,_Djenne_(6861797).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/48600082269@N01\">upyernoz</a> from Haverford, USA",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_5501.jpg",
+      "bytes": 1072372,
+      "source": "https://commons.wikimedia.org/wiki/File:Sable_antelope_(Hippotragus_niger)_adult_male.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q54800218\" class=\"extiw\" title=\"d:Q54800218\"><span title=\"Scottish wildlife photographer\">Charles J. Sharp</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_5502.jpg",
+      "bytes": 262465,
+      "source": "https://commons.wikimedia.org/wiki/File:Black_skimmer_(Rynchops_niger)_in_flight.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q54800218\" class=\"extiw\" title=\"d:Q54800218\"><span title=\"Scottish wildlife photographer\">Charles J. Sharp</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

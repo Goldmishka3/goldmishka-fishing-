@@ -1,0 +1,26 @@
+{
+  "waterbody": "Авача",
+  "credits": [
+    {
+      "file": "photo_11500.jpg",
+      "bytes": 707776,
+      "source": "https://commons.wikimedia.org/wiki/File:Avachinsky_Volcano_(23682444539).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/31176607@N05\">kuhnmi</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_11501.jpg",
+      "bytes": 740799,
+      "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Volcano_Avachinsky_and_Koryaksky_(15387030153).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/31176607@N05\">kuhnmi</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_11502.jpg",
+      "bytes": 858333,
+      "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Volcano_Avachinsky_(Kamchatka)_(16084696896).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/31176607@N05\">kuhnmi</a>",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

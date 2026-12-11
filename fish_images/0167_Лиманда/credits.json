@@ -1,0 +1,33 @@
+{
+  "fish": "Лиманда",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 204730,
+      "source": "https://commons.wikimedia.org/wiki/File:Limanda_limanda.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Biopics\" title=\"User:Biopics\">Hans Hillewaert</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 152856,
+      "source": "https://commons.wikimedia.org/wiki/File:Limanda_limanda_(skeletal_deformation).jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Biopics\" title=\"User:Biopics\">Hans Hillewaert</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 156523,
+      "source": "https://commons.wikimedia.org/wiki/File:Stephanostomum_baccatum_on_Limanda_limanda_2.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Biopics\" title=\"User:Biopics\">Hans Hillewaert</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 184647,
+      "source": "https://commons.wikimedia.org/wiki/File:Grote_schar_limanda_limanda_dab.jpg",
+      "author": "Peter van der Sluijs",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

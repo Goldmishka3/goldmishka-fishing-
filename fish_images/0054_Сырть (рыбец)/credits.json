@@ -1,0 +1,33 @@
+{
+  "fish": "Сырть (рыбец)",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 276867,
+      "source": "https://commons.wikimedia.org/wiki/File:Vimba_vimba-080712.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Piker\" title=\"User:Piker\">Piker</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 284856,
+      "source": "https://commons.wikimedia.org/wiki/File:Vimba_vimba_-_Swedish_Museum_of_Natural_History_-_Stockholm,_Sweden_-_DSC00597.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Daderot\" title=\"User:Daderot\">Daderot</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 478090,
+      "source": "https://commons.wikimedia.org/wiki/File:Cypriniformes_-_Vimba_vimba_-_1.jpg",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 343012,
+      "source": "https://commons.wikimedia.org/wiki/File:Cypriniformes_-_Vimba_vimba_-_2.jpg",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Нерль",
+  "credits": [
+    {
+      "file": "photo_3500.jpg",
+      "bytes": 641163,
+      "source": "https://commons.wikimedia.org/wiki/File:Nerl_River_(Volga)_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Berillium\" title=\"User:Berillium\">Berillium</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3501.jpg",
+      "bytes": 682877,
+      "source": "https://commons.wikimedia.org/wiki/File:Russia._Nerl_River._img_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Knopik-som\" title=\"User:Knopik-som\">Dmitry Makeev</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3502.jpg",
+      "bytes": 1816229,
+      "source": "https://commons.wikimedia.org/wiki/File:Russia._Nerl_River._img_05.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Knopik-som\" title=\"User:Knopik-som\">Dmitry Makeev</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

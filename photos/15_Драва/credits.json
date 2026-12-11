@@ -1,0 +1,26 @@
+{
+  "waterbody": "Драва",
+  "credits": [
+    {
+      "file": "photo_1400.jpg",
+      "bytes": 567616,
+      "source": "https://commons.wikimedia.org/wiki/File:Drava,_Donji_Miholjac_04.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Plamen\" title=\"User:Plamen\">Plamen</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1401.jpg",
+      "bytes": 544714,
+      "source": "https://commons.wikimedia.org/wiki/File:Bij_Bad_Jungbrunn,_de_Drau_IMG_1574_2019-08-08_11.08.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Michielverbeek\" title=\"User:Michielverbeek\">Michielverbeek</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1402.jpg",
+      "bytes": 548228,
+      "source": "https://commons.wikimedia.org/wiki/File:Drava,_Osijek,_2025_(1).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Antimuonium\" title=\"User:Antimuonium\">Antimuonium</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Сан-Франсиску",
+  "credits": [
+    {
+      "file": "photo_8700.jpg",
+      "bytes": 367753,
+      "source": "https://commons.wikimedia.org/wiki/File:Praia_de_rio_Rio_S%C3%A3o_Francisco-Januaria-MG-1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Leonardopgentile\" title=\"User:Leonardopgentile\">Leonardo Gentile</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_8701.jpg",
+      "bytes": 500372,
+      "source": "https://commons.wikimedia.org/wiki/File:Praia_de_rio_Rio_S%C3%A3o_Francisco-Januaria-MG-2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Leonardopgentile\" title=\"User:Leonardopgentile\">Leonardo Gentile</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_8702.jpg",
+      "bytes": 455706,
+      "source": "https://commons.wikimedia.org/wiki/File:Praia_de_rio_Rio_S%C3%A3o_Francisco-Januaria-MG-3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Leonardopgentile\" title=\"User:Leonardopgentile\">Leonardo Gentile</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

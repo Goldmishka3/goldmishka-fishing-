@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ловать",
+  "credits": [
+    {
+      "file": "photo_4600.jpg",
+      "bytes": 692490,
+      "source": "https://commons.wikimedia.org/wiki/File:Lovat%27.JPG",
+      "author": "Dmitriy Ivanov",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_4601.jpg",
+      "bytes": 370248,
+      "source": "https://commons.wikimedia.org/wiki/File:Lovat_Parfino_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%94%D0%B0%D1%80_%D0%92%D0%B5%D1%82%D0%B5%D1%80&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Дар Ветер (page does not exist)\">Дар Ветер</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4602.jpg",
+      "bytes": 538014,
+      "source": "https://commons.wikimedia.org/wiki/File:Lovat_Parfino_4.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%94%D0%B0%D1%80_%D0%92%D0%B5%D1%82%D0%B5%D1%80&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Дар Ветер (page does not exist)\">Дар Ветер</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

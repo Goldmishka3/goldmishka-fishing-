@@ -1,0 +1,26 @@
+{
+  "waterbody": "Пис",
+  "credits": [
+    {
+      "file": "photo_7400.jpg",
+      "bytes": 1478330,
+      "source": "https://commons.wikimedia.org/wiki/File:Bruxelles_Manneken_Pis.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Myrabella\" title=\"User:Myrabella\">Myrabella</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_7401.jpg",
+      "bytes": 856920,
+      "source": "https://commons.wikimedia.org/wiki/File:Manneken_Pis_in_street_singer_costume.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Rroemers&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Rroemers (page does not exist)\">rroemers</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_7402.jpg",
+      "bytes": 1752871,
+      "source": "https://commons.wikimedia.org/wiki/File:Manneken_Pis.001_-_Brussel.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Drow_male\" title=\"User:Drow male\">Fernando Losada Rodríguez</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

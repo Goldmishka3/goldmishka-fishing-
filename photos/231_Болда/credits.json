@@ -1,0 +1,26 @@
+{
+  "waterbody": "Болда",
+  "credits": [
+    {
+      "file": "photo_23000.jpg",
+      "bytes": 908234,
+      "source": "https://commons.wikimedia.org/wiki/File:Bolda02.jpg",
+      "author": "Bogdan Ilieş. Original uploader was <a href=\"https://ro.wikipedia.org/wiki/User:Bogdan_salaj\" class=\"extiw\" title=\"ro:User:Bogdan salaj\">Bogdan salaj</a> at <a class=\"external text\" data-mw-original-href=\"http://ro.wikipedia.org\" href=\"https://ro.wikipedia.org\">ro.wikipedia</a>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_23001.jpg",
+      "bytes": 752218,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D0%B4%D0%B0_%D0%BE%D0%BA%D0%BE%D0%BB%D0%BE_%D0%BF%D0%BE%D1%81%D1%91%D0%BB%D0%BA%D0%B0_%D0%AF%D0%BC%D0%B0%D0%BD%D1%86%D1%83%D0%B3,%D0%BF%D0%BE%D0%BB%D0%BE%D0%B8._-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161014233254/http://www.panoramio.com/user/4272868?with_photo_id=35550366\">sergeymarutin</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_23002.jpg",
+      "bytes": 972574,
+      "source": "https://commons.wikimedia.org/wiki/File:Flying_birds_in_Bolda_garden.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:HasiburJnu&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:HasiburJnu (page does not exist)\">HasiburJnu</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

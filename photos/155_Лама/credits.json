@@ -1,0 +1,26 @@
+{
+  "waterbody": "Лама",
+  "credits": [
+    {
+      "file": "photo_15400.jpg",
+      "bytes": 724835,
+      "source": "https://commons.wikimedia.org/wiki/File:Lamas_in_the_sunset_San_Pedro_de_Atacama_Chile_Luca_Galuzzi_2006.jpg",
+      "author": "Luca Galuzzi (<a href=\"//commons.wikimedia.org/wiki/User:Lucag\" title=\"User:Lucag\">Lucag</a>)",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_15401.jpg",
+      "bytes": 882180,
+      "source": "https://commons.wikimedia.org/wiki/File:Lama_3_Luc_Viatour.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lviatour\" title=\"User:Lviatour\">Luc Viatour</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_15402.jpg",
+      "bytes": 541085,
+      "source": "https://commons.wikimedia.org/wiki/File:Lama_1_Luc_Viatour.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lviatour\" title=\"User:Lviatour\">Luc Viatour</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

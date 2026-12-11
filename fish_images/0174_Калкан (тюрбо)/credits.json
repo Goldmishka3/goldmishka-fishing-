@@ -1,0 +1,33 @@
+{
+  "fish": "Калкан (тюрбо)",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 665721,
+      "source": "https://commons.wikimedia.org/wiki/File:Psetta_maxima_Luc_Viatour.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lviatour\" title=\"User:Lviatour\">Luc Viatour</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 462844,
+      "source": "https://commons.wikimedia.org/wiki/File:Scophthalmidae_Scophthalmus_maximus_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:NasserHalaweh\" title=\"User:NasserHalaweh\">NasserHalaweh</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 235012,
+      "source": "https://commons.wikimedia.org/wiki/File:Scophthalmus_maximus.201_-_Aquarium_Finisterrae.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Drow_male\" title=\"User:Drow male\">Fernando Losada Rodríguez</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 251537,
+      "source": "https://commons.wikimedia.org/wiki/File:Scophthalmus_maximus.202_-_Aquarium_Finisterrae.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Drow_male\" title=\"User:Drow male\">Fernando Losada Rodríguez</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

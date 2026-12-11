@@ -1,0 +1,26 @@
+{
+  "waterbody": "Рейн",
+  "credits": [
+    {
+      "file": "photo_100.jpg",
+      "bytes": 178411,
+      "source": "https://commons.wikimedia.org/wiki/File:Pano-bayer-leverkusen.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_101.jpg",
+      "bytes": 275756,
+      "source": "https://commons.wikimedia.org/wiki/File:Rhein_und_Promenade_Koeln-Muelheim.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_102.jpg",
+      "bytes": 533872,
+      "source": "https://commons.wikimedia.org/wiki/File:Basel_-_M%C3%BCnsterpfalz1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Taxiarchos228\" title=\"User:Taxiarchos228\">Taxiarchos228</a>",
+      "license": "FAL"
+    }
+  ]
+}

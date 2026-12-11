@@ -1,0 +1,33 @@
+{
+  "fish": "Тунец пятнистый",
+  "credits": [
+    {
+      "file": "photo_1.png",
+      "bytes": 527955,
+      "source": "https://commons.wikimedia.org/wiki/File:Euthynnus_alletteratus_-_pone.0010676.g185.png",
+      "author": "Williams, J. T.; Carpenter, K. E.; Van Tassell, J. L.; Hoetjes, P.; Toller, W.; Etnoyer, P.; Smith, M.",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 236727,
+      "source": "https://commons.wikimedia.org/wiki/File:Euthynnus_alletteratus_-_Thonine_de_Commerson_-_squelette_mnhn_Paris.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Cedricguppy\" title=\"User:Cedricguppy\">Cedricguppy - Loury Cédric</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 197834,
+      "source": "https://commons.wikimedia.org/wiki/File:Euthynnus_alletteratus_-_(Thynnus_vulgaris)_-_Squelette_mnhn_Paris.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Cedricguppy\" title=\"User:Cedricguppy\">Cedricguppy - Loury Cédric</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 296192,
+      "source": "https://commons.wikimedia.org/wiki/File:Euthynnus_alletteratus_dorsal_fin.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Etrusko25\" title=\"User:Etrusko25\">Etrusko25</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

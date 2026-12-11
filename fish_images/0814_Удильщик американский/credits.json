@@ -1,0 +1,33 @@
+{
+  "fish": "Удильщик американский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 192616,
+      "source": "https://commons.wikimedia.org/wiki/File:Lophius-americanus-aquarium.jpg",
+      "author": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:Stevenj\" title=\"User:Stevenj\">Stevenj</a> assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 600734,
+      "source": "https://commons.wikimedia.org/wiki/File:Baudroie_tete_idlm2006.jpg",
+      "author": "Matthieu Godbout",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 284222,
+      "source": "https://commons.wikimedia.org/wiki/File:Lophius_americanus.jpg",
+      "author": "",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.png",
+      "bytes": 34859,
+      "source": "https://commons.wikimedia.org/wiki/File:Lophius_americanus.png",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    }
+  ]
+}

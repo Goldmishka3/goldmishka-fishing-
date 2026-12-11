@@ -1,0 +1,33 @@
+{
+  "fish": "Форель радужная",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 58692,
+      "source": "https://commons.wikimedia.org/wiki/File:Bachforelle_Zeichnung.jpg",
+      "author": "Duane Raver, U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 556538,
+      "source": "https://commons.wikimedia.org/wiki/File:Salmo_trutta.jpg",
+      "author": "Eric Engbretson for U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 277327,
+      "source": "https://commons.wikimedia.org/wiki/File:Salmo_trutta_trutta_retouched.jpg",
+      "author": "Caught by <a href=\"//commons.wikimedia.org/wiki/User:Soulkeeper\" title=\"User:Soulkeeper\">Lars Olaf Simonsen</a>, photographed by Anne Blindheim, retouched by Lars, consumed by both.",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 550629,
+      "source": "https://commons.wikimedia.org/wiki/File:Salmo_trutta_fario.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Robermix&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Robermix (page does not exist)\">Robermix</a>",
+      "license": "CC0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Синец",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 209800,
+      "source": "https://commons.wikimedia.org/wiki/File:Abramis_ballerus.jpg",
+      "author": "",
+      "license": "Attribution"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 317346,
+      "source": "https://commons.wikimedia.org/wiki/File:Ballerus_ballerus_(Abramis_ballerus)_-_Swedish_Museum_of_Natural_History_-_Stockholm,_Sweden_-_DSC00596.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Daderot\" title=\"User:Daderot\">Daderot</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 329329,
+      "source": "https://commons.wikimedia.org/wiki/File:D._Marcus_Elieser_Bloch%27s,_aus%C3%BCbenden_Arztes_zu_Berlin_%C3%96konomische_Naturgeschichte_der_Fische_Deutschlands_-_mit_sieben_und_dreyssig_Kupfertafeln_nach_Originalen_(1783)_(20990241231).jpg",
+      "author": "<p>Bloch, Marcus Elieser, 1723-1799; Krüger, junior, ill; Schmidt, Ludwig Carl, engraver; Schmidt, Johann Gottlieb, engraver; Schmidt, F. G., engraver; Bodenehr, G., engraver; Darchow, C., engraver; Berger, F. G., engraver; Schmidt, Friedrich Wilhelm, engraver; Schmidt, A. F., engraver; Gursch, C. F., engraver; </p> Baird, Spencer Fullerton, 1823-1887, former owner. DSI",
+      "license": "No restrictions"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 341140,
+      "source": "https://commons.wikimedia.org/wiki/File:Unsere_S%C3%BC%C3%9Fwasserfische_(Tafel_41)_(6103150232).jpg",
+      "author": "Walter, Emil",
+      "license": "Public domain"
+    }
+  ]
+}

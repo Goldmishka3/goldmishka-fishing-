@@ -1,0 +1,33 @@
+{
+  "fish": "Сельдь тихоокеанская",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 132014,
+      "source": "https://commons.wikimedia.org/wiki/File:Clupea_pallasii_pallasii.jpg",
+      "author": "<span lang=\"en\">Anonymous</span><span style=\"display:none\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 498066,
+      "source": "https://commons.wikimedia.org/wiki/File:Clupea_pallasii_flank.jpg",
+      "author": "arheyman01",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 463783,
+      "source": "https://commons.wikimedia.org/wiki/File:Clupea_pallasii_caudal_fin.jpg",
+      "author": "arheyman01",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 332452,
+      "source": "https://commons.wikimedia.org/wiki/File:Clupea_pallasii_mouth.jpg",
+      "author": "arheyman01",
+      "license": "CC0"
+    }
+  ]
+}

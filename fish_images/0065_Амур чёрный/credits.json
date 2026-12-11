@@ -1,0 +1,33 @@
+{
+  "fish": "Амур чёрный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 32261,
+      "source": "https://commons.wikimedia.org/wiki/File:Mylopharyngodon_piceus.jpg",
+      "author": "<p>Leo Nico, (United States Geological Survey) </p> (Original uploader was <a href=\"https://cs.wikipedia.org/wiki/User:Zp\" class=\"extiw\" title=\"cs:User:Zp\">Zp</a> at <a class=\"external text\" data-mw-original-href=\"http://cs.wikipedia.org\" href=\"https://cs.wikipedia.org\">cs.wikipedia</a>)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 127362,
+      "source": "https://commons.wikimedia.org/wiki/File:Juvenile_black_carp.jpg",
+      "author": "Columbia Environmental Research Center",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 104399,
+      "source": "https://commons.wikimedia.org/wiki/File:Schwarzer_Amur_(Mylopharyngodon_piceus),_juvenile.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/eddiesfisheriesfws/\">USFWS Fish and Aquatic Conservation</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Schwarzer_Amur_(Mylopharyngodon_piceus),_juvenile.jpg#P170\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 472833,
+      "source": "https://commons.wikimedia.org/wiki/File:Seasoned_herring_fillet.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Fumikas_Sagisavas\" title=\"User:Fumikas Sagisavas\">Fumikas Sagisavas</a>",
+      "license": "CC0"
+    }
+  ]
+}

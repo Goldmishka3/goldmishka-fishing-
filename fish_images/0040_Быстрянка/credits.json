@@ -1,0 +1,33 @@
+{
+  "fish": "Быстрянка",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 191386,
+      "source": "https://commons.wikimedia.org/wiki/File:DTM_Mercedes_w204_Schneider_amk.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:AngMoKio\" title=\"User:AngMoKio\">user:AngMoKio</a>",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 36509,
+      "source": "https://commons.wikimedia.org/wiki/File:Alburnoides_bipunctatus_sujt%C3%A1sos_k%C3%BCsz.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/hu:Zsoldos_M%C3%A1rton\" class=\"extiw\" title=\"w:hu:Zsoldos Márton\">Zsoldos Márton</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 170043,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B8%D0%B1%D0%B0_%D0%93%D0%BE%D0%BC%D0%BD%D1%83%D1%88%D0%BA%D0%B0.jpg",
+      "author": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/mk:User:Brest\" class=\"extiw\" title=\"w:mk:User:Brest\">Brest</a> at <a href=\"https://en.wikipedia.org/wiki/mk:\" class=\"extiw\" title=\"w:mk:\">Macedonian Wikipedia</a>.",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 259753,
+      "source": "https://commons.wikimedia.org/wiki/File:La_P%C3%AAche_et_les_poissons_(6266706397).jpg",
+      "author": "Duméril, Auguste Henri André; La Blanchère, Henri de; Mesnel, A.",
+      "license": "Public domain"
+    }
+  ]
+}

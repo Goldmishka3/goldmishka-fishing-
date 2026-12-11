@@ -1,0 +1,26 @@
+{
+  "waterbody": "Клязьма",
+  "credits": [
+    {
+      "file": "photo_1900.jpg",
+      "bytes": 432878,
+      "source": "https://commons.wikimedia.org/wiki/File:Klyazma_river_wool_weaving_Factory_in_Noginsk.jpg",
+      "author": "Maksim",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_1901.jpg",
+      "bytes": 1204960,
+      "source": "https://commons.wikimedia.org/wiki/File:Vladimir_the_views_of_the_river_Klyazma_IMG_9848_1725.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_1902.jpg",
+      "bytes": 646957,
+      "source": "https://commons.wikimedia.org/wiki/File:Vyazniki_asv2019-05_img13_Klyazma_River.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "FAL"
+    }
+  ]
+}

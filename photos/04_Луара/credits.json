@@ -1,0 +1,26 @@
+{
+  "waterbody": "Луара",
+  "credits": [
+    {
+      "file": "photo_300.jpg",
+      "bytes": 547076,
+      "source": "https://commons.wikimedia.org/wiki/File:Loire_%C3%A0_Br%C3%A9h%C3%A9mont2.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:LPLT\" title=\"User:LPLT\">LPLT</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_301.jpg",
+      "bytes": 474036,
+      "source": "https://commons.wikimedia.org/wiki/File:Feu_d%27artifice_2016-07-14_Loire_Tours_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ant%C2%B0AM\" title=\"User:Ant°AM\">Antoine Montulé</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_302.jpg",
+      "bytes": 1067890,
+      "source": "https://commons.wikimedia.org/wiki/File:Loire_river_near_Amboise_in_September._France.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%92%D0%B2%D0%BB%D0%B0%D1%81%D0%B5%D0%BD%D0%BA%D0%BE\" class=\"mw-redirect\" title=\"User:Ввласенко\">Ввласенко</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Нара",
+  "credits": [
+    {
+      "file": "photo_29000.jpg",
+      "bytes": 775601,
+      "source": "https://commons.wikimedia.org/wiki/File:Horyu-ji10s3200.jpg",
+      "author": "<a href=\"https://ja.wikipedia.org/wiki/user:663highland\" class=\"extiw\" title=\"ja:user:663highland\">663highland</a>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_29001.jpg",
+      "bytes": 845056,
+      "source": "https://commons.wikimedia.org/wiki/File:Ishibutai-kofun_Asuka_Nara_pref05n4592.jpg",
+      "author": "<a href=\"https://ja.wikipedia.org/wiki/user:663highland\" class=\"extiw\" title=\"ja:user:663highland\">663highland</a>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_29002.jpeg",
+      "bytes": 264163,
+      "source": "https://commons.wikimedia.org/wiki/File:August_2009_Nara_-50478.jpeg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Syced\" title=\"User:Syced\">Syced</a>",
+      "license": "CC0"
+    }
+  ]
+}

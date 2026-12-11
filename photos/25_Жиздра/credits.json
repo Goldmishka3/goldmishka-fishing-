@@ -1,0 +1,26 @@
+{
+  "waterbody": "Жиздра",
+  "credits": [
+    {
+      "file": "photo_2400.jpg",
+      "bytes": 630304,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%96%D0%B8%D0%B7%D0%B4%D1%80%D0%B0_(%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D1%88%D0%B5%D0%BD%D0%BE).JPG",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/ru:User:Excidium\" class=\"extiw\" title=\"w:ru:User:Excidium\">Excidium</a> at <a href=\"https://en.wikipedia.org/wiki/ru:\" class=\"extiw\" title=\"w:ru:\">Russian Wikipedia</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2401.jpg",
+      "bytes": 376128,
+      "source": "https://commons.wikimedia.org/wiki/File:Zhizdra_River_from_the_bridge_near_Dretovo_03.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Sudzuki_Erina&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Sudzuki Erina (page does not exist)\">Sudzuki Erina</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2402.jpg",
+      "bytes": 551447,
+      "source": "https://commons.wikimedia.org/wiki/File:Zhizdra_River_from_the_bridge_near_Dretovo_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Sudzuki_Erina&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Sudzuki Erina (page does not exist)\">Sudzuki Erina</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

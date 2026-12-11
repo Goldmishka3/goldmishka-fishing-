@@ -1,0 +1,26 @@
+{
+  "waterbody": "Бикин",
+  "credits": [
+    {
+      "file": "photo_10800.jpg",
+      "bytes": 929585,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D0%BA%D0%B8%D0%BD,_%D0%B2%D0%B5%D1%80%D1%85%D0%BE%D0%B2%D1%8C%D1%8F.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Russian.dissident&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Russian.dissident (page does not exist)\">Russian.dissident</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_10801.jpg",
+      "bytes": 393125,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%91%D0%B8%D0%BA%D0%B8%D0%BD.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Andshel\" title=\"User:Andshel\">Andshel</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_10802.jpg",
+      "bytes": 463878,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D0%BA%D0%B8%D0%BD,_%D0%B6%D0%B5%D0%BB-%D0%B4%D0%BE%D1%80_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Andshel\" title=\"User:Andshel\">Andshel</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

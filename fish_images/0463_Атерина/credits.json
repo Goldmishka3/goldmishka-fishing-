@@ -1,0 +1,33 @@
+{
+  "fish": "Атерина",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 298293,
+      "source": "https://commons.wikimedia.org/wiki/File:Atherina_hepsetus_Stefano_Guerrieri_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Etrusko25\" title=\"User:Etrusko25\">Etrusko25</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 345666,
+      "source": "https://commons.wikimedia.org/wiki/File:Atherina_boyeri_01_by-dpc.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:David_Perez\" title=\"User:David Perez\">David Perez</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 293971,
+      "source": "https://commons.wikimedia.org/wiki/File:Atherina_boyeri,_Gulf_of_Odessa,_Black_Sea.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 134946,
+      "source": "https://commons.wikimedia.org/wiki/File:Atherina_boyeri_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Etrusko25\" title=\"User:Etrusko25\">Etrusko25</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

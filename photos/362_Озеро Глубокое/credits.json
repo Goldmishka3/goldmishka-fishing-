@@ -1,0 +1,26 @@
+{
+  "waterbody": "Озеро Глубокое",
+  "credits": [
+    {
+      "file": "photo_36100.jpg",
+      "bytes": 616115,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%BE%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Insider\" title=\"User:Insider\">Insider</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_36101.jpg",
+      "bytes": 537764,
+      "source": "https://commons.wikimedia.org/wiki/File:Kazan_Glubokoe_Lake_08-2016.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "FAL"
+    },
+    {
+      "file": "photo_36102.jpg",
+      "bytes": 817154,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%93%D0%BB%D1%83%D0%B1%D0%BE%D0%BA%D0%BE%D0%B5._%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%8C._%D0%AF%D0%BD%D0%B2%D0%B0%D1%80%D1%8C_2014_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161027171131/http://www.panoramio.com/user/2508619?with_photo_id=101602988\">Vadim Indeikin</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

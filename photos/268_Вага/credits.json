@@ -1,0 +1,26 @@
+{
+  "waterbody": "Вага",
+  "credits": [
+    {
+      "file": "photo_26700.jpg",
+      "bytes": 713171,
+      "source": "https://commons.wikimedia.org/wiki/File:Chickens_in_market.jpg",
+      "author": "Tomás Castelazo",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_26701.jpg",
+      "bytes": 587401,
+      "source": "https://commons.wikimedia.org/wiki/File:Vaga_River.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Felitsata\" title=\"User:Felitsata\">Felitsata</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_26702.jpg",
+      "bytes": 475137,
+      "source": "https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9722.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Nikodem_Nijaki\" title=\"User:Nikodem Nijaki\">Nikodem Nijaki</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

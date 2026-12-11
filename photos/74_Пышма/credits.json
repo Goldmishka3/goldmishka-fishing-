@@ -1,0 +1,26 @@
+{
+  "waterbody": "Пышма",
+  "credits": [
+    {
+      "file": "photo_7300.jpg",
+      "bytes": 338072,
+      "source": "https://commons.wikimedia.org/wiki/File:Verkhnyaya_Pyshma_Tank_Museum_2012_0090.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://profiles.google.com/105992722297845902049\">Владимир Саппинен</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_7301.jpg",
+      "bytes": 327834,
+      "source": "https://commons.wikimedia.org/wiki/File:Verkhnyaya_Pyshma_Tank_Museum_2012_0239.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://profiles.google.com/105992722297845902049\">Владимир Саппинен</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_7302.jpg",
+      "bytes": 809383,
+      "source": "https://commons.wikimedia.org/wiki/File:Verkhnyaya_Pyshma_Panorama.jpg",
+      "author": "ООО «Гелио Пресс»",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

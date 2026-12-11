@@ -1,0 +1,26 @@
+{
+  "waterbody": "Кемийоки",
+  "credits": [
+    {
+      "file": "photo_2800.jpg",
+      "bytes": 815752,
+      "source": "https://commons.wikimedia.org/wiki/File:Kemijoki_river_by_Muurola.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Samulili\" title=\"User:Samulili\">Samuli Lintula</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2801.jpg",
+      "bytes": 501079,
+      "source": "https://commons.wikimedia.org/wiki/File:Kemijoki.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Inisheer\" title=\"User:Inisheer\">Fanny Schertzer</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2802.jpg",
+      "bytes": 477652,
+      "source": "https://commons.wikimedia.org/wiki/File:1972_Kemijoki.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Gouwenaar\" title=\"User:Gouwenaar\">Gouwenaar</a>",
+      "license": "CC0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Морская игла",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 37332,
+      "source": "https://commons.wikimedia.org/wiki/File:Syngnathus_acus.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Biopics\" title=\"User:Biopics\">Hans Hillewaert</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 210525,
+      "source": "https://commons.wikimedia.org/wiki/File:Ichthyologie;_ou,_Histoire_naturelle_des_poissons_(Plate_91)_(6918363762).jpg",
+      "author": "Bloch, Marcus Elieser",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 78621,
+      "source": "https://commons.wikimedia.org/wiki/File:Stankelbein_-_Tipuloidea.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Vasmar1\" title=\"User:Vasmar1\">Marius Vassnes</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 110947,
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_syngnathe_(Syngnathus_acus)_(Ifremer_00721-83303).jpg",
+      "author": "Olivier Dugornay",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

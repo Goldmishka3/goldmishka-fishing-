@@ -1,0 +1,26 @@
+{
+  "waterbody": "Туркана",
+  "credits": [
+    {
+      "file": "photo_12900.jpg",
+      "bytes": 750599,
+      "source": "https://commons.wikimedia.org/wiki/File:Turkana_people_dance.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Martick&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Martick (page does not exist)\">Marta Panco</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12901.jpg",
+      "bytes": 1075728,
+      "source": "https://commons.wikimedia.org/wiki/File:Turkana_women_from_Lokichar.jpg",
+      "author": "Jeremy Weate",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_12902.png",
+      "bytes": 5940735,
+      "source": "https://commons.wikimedia.org/wiki/File:Turkana_woman.png",
+      "author": "mathenge eric",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

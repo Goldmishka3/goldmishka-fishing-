@@ -1,0 +1,26 @@
+{
+  "waterbody": "Торнио",
+  "credits": [
+    {
+      "file": "photo_2900.jpg",
+      "bytes": 486740,
+      "source": "https://commons.wikimedia.org/wiki/File:View_from_Suensaari_water_tower_Tornio_20150806_02.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Estormiz\" title=\"User:Estormiz\">Estormiz</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_2901.jpg",
+      "bytes": 723551,
+      "source": "https://commons.wikimedia.org/wiki/File:C1.33_Torne-%C3%A4lv-Br%C3%BCcke,_Fahrbahn.jpg",
+      "author": "<a href=\"https://de.wikipedia.org/wiki/User:Falk2\" class=\"extiw\" title=\"de:User:Falk2\">Falk2</a>",
+      "license": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "photo_2902.jpg",
+      "bytes": 1142340,
+      "source": "https://commons.wikimedia.org/wiki/File:Torne%C3%A5_-_Lennart_Forst%C3%A9n_-_Finland_framst%C3%A4lldt_i_teckningar_-_113.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q5490325\" class=\"extiw\" title=\"d:Q5490325\"><span title=\"Finnish painter (1817-1886)\">Lennart Forsten</span></a></bdi>",
+      "license": "Public domain"
+    }
+  ]
+}

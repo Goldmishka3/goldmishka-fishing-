@@ -1,0 +1,33 @@
+{
+  "fish": "Кета",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 126203,
+      "source": "https://commons.wikimedia.org/wiki/File:Salmon_chum_fish_oncorhynchus_keta.jpg",
+      "author": "Knepp Timothy, U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 388326,
+      "source": "https://commons.wikimedia.org/wiki/File:Hybrid_of_Oncorhynchus_keta_and_Oncorhynchus_gorbuscha.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:A._C._Tatarinov\" title=\"User:A. C. Tatarinov\">A. C. Tatarinov</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 227720,
+      "source": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_keta_336279549.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/5369115\">Focus Saranpat Ouilapan</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 248242,
+      "source": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_keta_336282130.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/5369115\">Focus Saranpat Ouilapan</a>",
+      "license": "CC0"
+    }
+  ]
+}

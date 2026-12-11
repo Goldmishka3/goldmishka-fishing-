@@ -1,0 +1,26 @@
+{
+  "waterbody": "Шексна",
+  "credits": [
+    {
+      "file": "photo_4300.jpg",
+      "bytes": 391351,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B5%D0%BA%D1%81%D0%BD%D0%B0.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Shargin\" title=\"User:Shargin\">Shargin (Творогов А.Е.)</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4301.jpg",
+      "bytes": 861233,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B5%D0%BA%D1%81%D0%BD%D0%B0._%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BA%D0%BE%D0%BD%D1%8B_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%B9_%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Shargin\" title=\"User:Shargin\">Shargin (Творогов А.Е.)</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4302.jpg",
+      "bytes": 1450397,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_(%D0%98%D1%81%D0%BC.%D0%90%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D1%82)_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161015001158/http://www.panoramio.com/user/4479427?with_photo_id=38623469\">Альберт Исмаилов</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

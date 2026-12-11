@@ -1,0 +1,26 @@
+{
+  "waterbody": "Омь",
+  "credits": [
+    {
+      "file": "photo_27800.jpg",
+      "bytes": 986399,
+      "source": "https://commons.wikimedia.org/wiki/File:RiverOm2009.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:DieselCat\" title=\"User:DieselCat\">DieselCat</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_27801.jpg",
+      "bytes": 704425,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BC%D1%8C_01.jpg",
+      "author": "Александр Беляев",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_27802.jpg",
+      "bytes": 703643,
+      "source": "https://commons.wikimedia.org/wiki/File:Valais_Cup_2013_-_OM-FC_Porto_13-07-2013_-_Brice_Samba_en_extension.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Pleclown\" title=\"User:Pleclown\">Clément Bucco-Lechat</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

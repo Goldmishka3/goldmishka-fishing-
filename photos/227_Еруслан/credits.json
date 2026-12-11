@@ -1,0 +1,26 @@
+{
+  "waterbody": "Еруслан",
+  "credits": [
+    {
+      "file": "photo_22600.jpg",
+      "bytes": 863912,
+      "source": "https://commons.wikimedia.org/wiki/File:Krasny_Kut_30.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Sealle\" title=\"User:Sealle\">Sealle</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_22601.jpg",
+      "bytes": 808757,
+      "source": "https://commons.wikimedia.org/wiki/File:Krasny_Kut_31.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Sealle\" title=\"User:Sealle\">Sealle</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_22602.jpg",
+      "bytes": 933001,
+      "source": "https://commons.wikimedia.org/wiki/File:Krasny_Kut_32.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Sealle\" title=\"User:Sealle\">Sealle</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

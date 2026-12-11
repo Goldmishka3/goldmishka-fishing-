@@ -1,0 +1,33 @@
+{
+  "fish": "Голавль дунайский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 242581,
+      "source": "https://commons.wikimedia.org/wiki/File:Squalius_cephalus_Prague_Vltava_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 282125,
+      "source": "https://commons.wikimedia.org/wiki/File:Jelec_tlou%C5%A1%C5%A5_(Squalius_cephalus)_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Pohled_111\" title=\"User:Pohled 111\">Pohled 111</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 311707,
+      "source": "https://commons.wikimedia.org/wiki/File:Squalius_cephalus_-_%C5%A1upiny_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Pohled_111\" title=\"User:Pohled 111\">Pohled 111</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 278919,
+      "source": "https://commons.wikimedia.org/wiki/File:Squalius_cephalus_-_%C5%A1upiny_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Pohled_111\" title=\"User:Pohled 111\">Pohled 111</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Уругвай",
+  "credits": [
+    {
+      "file": "photo_8500.jpg",
+      "bytes": 662736,
+      "source": "https://commons.wikimedia.org/wiki/File:Venado-Campo-UY-Ozotoceros_bezoarticus.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Fedaro\" title=\"User:Fedaro\">Fedaro</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_8501.png",
+      "bytes": 620780,
+      "source": "https://commons.wikimedia.org/wiki/File:Uruguay_Map_with_Capital_-_South_America.png",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:SurinameCentral\" title=\"User:SurinameCentral\">SurinameCentral</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_8502.jpg",
+      "bytes": 420634,
+      "source": "https://commons.wikimedia.org/wiki/File:Marcha_por_la_Diversidad_2024_Montevideo_Uruguay_03.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alejandro_albertti\" title=\"User:Alejandro albertti\">Alejandro albertti</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

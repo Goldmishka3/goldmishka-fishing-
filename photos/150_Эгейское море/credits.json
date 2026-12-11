@@ -1,0 +1,19 @@
+{
+  "waterbody": "Эгейское море",
+  "credits": [
+    {
+      "file": "photo_14900.jpg",
+      "bytes": 473401,
+      "source": "https://commons.wikimedia.org/wiki/File:Santorin_(GR),_Exomytis,_Vlychada_Beach_--_2017_--_2999_(bw).jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q34788025\" class=\"extiw\" title=\"d:Q34788025\"><span title=\"German photographer and mathematician\">Dietmar Rabich</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_14901.jpg",
+      "bytes": 309381,
+      "source": "https://commons.wikimedia.org/wiki/File:Aegean_sea_Kolymbia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:WikipedystaGA&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:WikipedystaGA (page does not exist)\">WikipedystaGA</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

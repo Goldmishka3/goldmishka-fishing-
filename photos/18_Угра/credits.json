@@ -1,0 +1,26 @@
+{
+  "waterbody": "Угра",
+  "credits": [
+    {
+      "file": "photo_1700.jpg",
+      "bytes": 609929,
+      "source": "https://commons.wikimedia.org/wiki/File:Ugra_River.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/ru:User:Laim\" class=\"extiw\" title=\"w:ru:User:Laim\">Laim</a> at <a href=\"https://en.wikipedia.org/wiki/ru:\" class=\"extiw\" title=\"w:ru:\">Russian Wikipedia</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_1701.jpg",
+      "bytes": 359270,
+      "source": "https://commons.wikimedia.org/wiki/File:Ugra_city_from_railway_line_IMG_20190511_174833_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Svetlov_Artem\" title=\"User:Svetlov Artem\">Svetlov Artem</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_1702.jpg",
+      "bytes": 534465,
+      "source": "https://commons.wikimedia.org/wiki/File:RZD_Ugra_IMG_20190511_175106_ShiftN.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Svetlov_Artem\" title=\"User:Svetlov Artem\">Svetlov Artem</a>",
+      "license": "CC0"
+    }
+  ]
+}

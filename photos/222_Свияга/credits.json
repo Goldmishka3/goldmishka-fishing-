@@ -1,0 +1,26 @@
+{
+  "waterbody": "Свияга",
+  "credits": [
+    {
+      "file": "photo_22100.jpg",
+      "bytes": 646285,
+      "source": "https://commons.wikimedia.org/wiki/File:Svijaga.jpg",
+      "author": "A.Sobolev",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_22101.jpg",
+      "bytes": 512605,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D0%B8%D1%8F%D0%B3%D0%B0.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Zhoravel&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Zhoravel (page does not exist)\">Савельев Георгий Владимирович</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_22102.jpg",
+      "bytes": 247581,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D1%8B_%D1%80%D0%B5%D0%BA%D0%B8_%D0%A1%D0%B2%D0%B8%D1%8F%D0%B3%D0%B0.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Artem116&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Artem116 (page does not exist)\">Artem116</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

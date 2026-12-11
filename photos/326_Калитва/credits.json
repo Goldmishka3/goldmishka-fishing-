@@ -1,0 +1,26 @@
+{
+  "waterbody": "Калитва",
+  "credits": [
+    {
+      "file": "photo_32500.png",
+      "bytes": 263037,
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Belaya_Kalitva_(Rostov_oblast).png",
+      "author": "Олег Тесля, Вячеслав Корниенко",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_32501.jpg",
+      "bytes": 557326,
+      "source": "https://commons.wikimedia.org/wiki/File:Belaya_Kalitva-Stela.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:GennadyL\" title=\"User:GennadyL\">GennadyL</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_32502.jpg",
+      "bytes": 970547,
+      "source": "https://commons.wikimedia.org/wiki/File:Belaya_Kalitva-Repression.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:GennadyL\" title=\"User:GennadyL\">GennadyL</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

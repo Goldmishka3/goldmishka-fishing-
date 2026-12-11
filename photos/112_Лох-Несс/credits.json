@@ -1,0 +1,26 @@
+{
+  "waterbody": "Лох-Несс",
+  "credits": [
+    {
+      "file": "photo_11100.jpg",
+      "bytes": 440549,
+      "source": "https://commons.wikimedia.org/wiki/File:The_Loch_Ness_and_Urquhart_castle.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Eusebius\" title=\"User:Eusebius\">Eusebius</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_11101.jpg",
+      "bytes": 427344,
+      "source": "https://commons.wikimedia.org/wiki/File:Loch_Ness_1.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:J_budissin\" title=\"User:J budissin\">Julian Nyča</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_11102.jpg",
+      "bytes": 717769,
+      "source": "https://commons.wikimedia.org/wiki/File:Loch_Ness_-_panoramio_(16).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161101011001/http://www.panoramio.com/user/2900405?with_photo_id=128953569\">Tanya Dedyukhina</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

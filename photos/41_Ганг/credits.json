@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ганг",
+  "credits": [
+    {
+      "file": "photo_4000.jpg",
+      "bytes": 742785,
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Ghats_across_the_Ganges,_Varanasi.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/43943234@N07\">Wedstock 2011</a>",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_4001.jpg",
+      "bytes": 531973,
+      "source": "https://commons.wikimedia.org/wiki/File:Peaches_and_Cream_Gang_Mills_NY.JPG",
+      "author": "User: (WT-shared) Stilfehler at wts wikivoyage",
+      "license": "CC BY-SA 1.0"
+    },
+    {
+      "file": "photo_4002.jpeg",
+      "bytes": 1682349,
+      "source": "https://commons.wikimedia.org/wiki/File:Ganges_Delta_ESA22274217.jpeg",
+      "author": "European Space Agency",
+      "license": "Attribution"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-камень",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 301802,
+      "source": "https://commons.wikimedia.org/wiki/File:Stone_Fish_at_AQWA_SMC2006.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:SeanMack\" title=\"User:SeanMack\">SeanMack</a>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 433684,
+      "source": "https://commons.wikimedia.org/wiki/File:Synanceia_nana.JPG",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/User:Photo2222\" class=\"extiw\" title=\"wikipedia:User:Photo2222\">Photo2222</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 202627,
+      "source": "https://commons.wikimedia.org/wiki/File:Synanceia_verrucosa_02.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bjoertvedt\" title=\"User:Bjoertvedt\">Bjoertvedt</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 603879,
+      "source": "https://commons.wikimedia.org/wiki/File:16_%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C-%D1%80%D1%8B%D0%B1%D0%B0.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:LxAndrew\" title=\"User:LxAndrew\">LxAndrew</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

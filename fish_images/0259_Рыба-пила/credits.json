@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-пила",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 101956,
+      "source": "https://commons.wikimedia.org/wiki/File:Pristis_pristis_-_Georgia_Aquarium_Jan_2006.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Diliff\" title=\"User:Diliff\">Diliff</a>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 558286,
+      "source": "https://commons.wikimedia.org/wiki/File:Sepik_sawfish_mask_Berlin-Dahlem.jpg",
+      "author": "Mask: anonymous, Photo: Andreas Praefcke",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 313733,
+      "source": "https://commons.wikimedia.org/wiki/File:PSM_V11_D546_Hammerhead_shark_and_sawfish.jpg",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 63958,
+      "source": "https://commons.wikimedia.org/wiki/File:Sawfish_U96_gr%C3%BCn.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Tsnreewu&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Tsnreewu (page does not exist)\">Tsnreewu</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

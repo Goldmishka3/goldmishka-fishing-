@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-махи-махи (корифена)",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 154705,
+      "source": "https://commons.wikimedia.org/wiki/File:Coryphaenahippurus.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Citron\" title=\"User:Citron\">Citron</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.png",
+      "bytes": 43196,
+      "source": "https://commons.wikimedia.org/wiki/File:Coryphaena_hippurus.png",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 281526,
+      "source": "https://commons.wikimedia.org/wiki/File:Poissons_volants,_dorades_et_albatros.jpg",
+      "author": "<p>Pierre Lackerbauer (1823-1872) </p> <ul><li>Restoration by <a href=\"//commons.wikimedia.org/wiki/User:Bpierreb\" title=\"User:Bpierreb\">Bachelot Pierre J-P</a></li></ul>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 175928,
+      "source": "https://commons.wikimedia.org/wiki/File:Dolphin_-Dolphinfish,_Coryphaena_hippurus-_(48752142968).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/182826961@N04\">Auckland Museum Collections</a> from Auckland, Aotearoa New Zealand",
+      "license": "Public domain"
+    }
+  ]
+}

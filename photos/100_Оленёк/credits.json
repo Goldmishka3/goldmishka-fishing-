@@ -1,0 +1,19 @@
+{
+  "waterbody": "Оленёк",
+  "credits": [
+    {
+      "file": "photo_9900.png",
+      "bytes": 3524181,
+      "source": "https://commons.wikimedia.org/wiki/File:Landscape_Near_Khatanga_Gulf,_Russia_(49658666768).png",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/158650882@N02\">Sentinel Hub</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_9901.jpg",
+      "bytes": 1301753,
+      "source": "https://commons.wikimedia.org/wiki/File:Olen%C3%ABk_river,_Russia.jpg",
+      "author": "European Union , Copernicus Sentinel-2 imagery",
+      "license": "Attribution"
+    }
+  ]
+}

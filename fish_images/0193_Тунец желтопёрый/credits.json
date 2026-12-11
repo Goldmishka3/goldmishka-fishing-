@@ -1,0 +1,33 @@
+{
+  "fish": "Тунец желтопёрый",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 185035,
+      "source": "https://commons.wikimedia.org/wiki/File:Yellowfin_tuna_nurp.jpg",
+      "author": "OAR/National Undersea Research Program (NURP)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 145654,
+      "source": "https://commons.wikimedia.org/wiki/File:Thunnus_albacares_247699300.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/149526\">steve b</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 294588,
+      "source": "https://commons.wikimedia.org/wiki/File:Marquage_d%27un_thon_albacore_(Thunnus_albacares)_(Ifremer_00540-65191).jpg",
+      "author": "Marc Taquet",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 244668,
+      "source": "https://commons.wikimedia.org/wiki/File:Banc_de_thons_albacores_(Thunnus_albacares)_(Ifremer_00568-68027_-_25201).jpg",
+      "author": "Marc Taquet",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Кижуч охотский",
+  "credits": [
+    {
+      "file": "photo_1.jpeg",
+      "bytes": 64362,
+      "source": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_keta.jpeg",
+      "author": "NOAA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 106407,
+      "source": "https://commons.wikimedia.org/wiki/File:Salmon_coho_fish_oncorhynchus_kisutch.jpg",
+      "author": "Knepp Timothy, U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 429928,
+      "source": "https://commons.wikimedia.org/wiki/File:Coho_Salmon_in_Lower_Multnomah_Creek.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Richardmouser\" class=\"mw-redirect\" title=\"User:Richardmouser\">Richardmouser</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 220062,
+      "source": "https://commons.wikimedia.org/wiki/File:Young_Coho_Salmon_Oncorhynchus_kisutch.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:ImagePerson&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:ImagePerson (page does not exist)\">Paul Harrison</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-лист",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 235067,
+      "source": "https://commons.wikimedia.org/wiki/File:Monocirrhus_polyacanthus_02.jpg",
+      "author": "myself",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 668120,
+      "source": "https://commons.wikimedia.org/wiki/File:Monocirrhus_polyacanthus_03.jpg",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 143957,
+      "source": "https://commons.wikimedia.org/wiki/File:Blattfisch.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Juergen_goevert&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Juergen goevert (page does not exist)\">Juergen goevert</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 200259,
+      "source": "https://commons.wikimedia.org/wiki/File:Ictiofauna_de_afluentes_dos_rios_Urubu_e_Amazonas,_Estado_do_Amazonas,_Brasil.jpg",
+      "author": "Pereira, Rayane da Silva, Silva, Rayanna Graziella Amaral da, Morales, Bruno Ferezim, Souza, Sidney dos Santos, Hinnah, Rafael, Takahashi, Erico Luis Hoshiba, &amp; Ota, Rafaela Priscila.",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

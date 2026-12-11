@@ -1,0 +1,26 @@
+{
+  "waterbody": "Москва-река",
+  "credits": [
+    {
+      "file": "photo_1800.jpg",
+      "bytes": 292660,
+      "source": "https://commons.wikimedia.org/wiki/File:View_to_Moscow_river_from_Bolshoy_Moskvoretsky_Bridge.jpg",
+      "author": "<b>This photo</b> <b>was taken by</b> <i><b><a href=\"//commons.wikimedia.org/wiki/User:Nino_Verde\" title=\"User:Nino Verde\"><b>Anton Zelenov</b></a></b></i>.<br><br> <p><i>Please <b>credit</b> this with : </i><b>Photo : Anton Zelenov</b><i> in the immediate vicinity of the image.</i><br><br> If you use one of my photos, please <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/Nino_Verde\" title=\"Special:EmailUser/Nino Verde\">email me</a> (account needed) or leave me a short message on <a href=\"//commons.wikimedia.org/wiki/User_talk:Nino_Verde\" title=\"User talk:Nino Verde\">my discussion page</a>. It would be greatly appreciated.<br> Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain.<br> </p> If you would like special permission to use, license, or purchase the image please <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/Nino_Verde\" title=\"Special:EmailUser/Nino Verde\">contact me</a> to negotiate terms.",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_1801.jpg",
+      "bytes": 471746,
+      "source": "https://commons.wikimedia.org/wiki/File:Project_1164_Moskva_2012_G2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_1802.jpg",
+      "bytes": 679804,
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_05-2017_img13_Krymsky_Bridge.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "FAL"
+    }
+  ]
+}

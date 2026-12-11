@@ -1,0 +1,26 @@
+{
+  "waterbody": "Чебаркуль",
+  "credits": [
+    {
+      "file": "photo_14100.jpg",
+      "bytes": 473232,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%A7%D0%B5%D0%B1%D0%B0%D1%80%D0%BA%D1%83%D0%BB%D1%8C.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:MaxDesperate&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:MaxDesperate (page does not exist)\">MaxDesperate</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_14101.jpg",
+      "bytes": 434508,
+      "source": "https://commons.wikimedia.org/wiki/File:Chebarkul_Lake_2.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161105073843/http://www.panoramio.com/user/4310990\">Алексей Петров</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Chebarkul_Lake_2.jpg#P170\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_14102.jpg",
+      "bytes": 519214,
+      "source": "https://commons.wikimedia.org/wiki/File:Chebarkul_Lake_3.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161105073843/http://www.panoramio.com/user/4310990\">Алексей Петров</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

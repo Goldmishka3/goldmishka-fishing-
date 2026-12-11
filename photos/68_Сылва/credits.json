@@ -1,0 +1,26 @@
+{
+  "waterbody": "Сылва",
+  "credits": [
+    {
+      "file": "photo_6700.jpg",
+      "bytes": 607948,
+      "source": "https://commons.wikimedia.org/wiki/File:Sylva_River_in_Molyobka.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Const_st\" title=\"User:Const st\">const</a>_<a href=\"//commons.wikimedia.org/wiki/Special:Contributions/Const_st\" title=\"Special:Contributions/Const st\">s</a><a href=\"//commons.wikimedia.org/wiki/User_talk:Const_st\" title=\"User talk:Const st\">t</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_6701.jpg",
+      "bytes": 435781,
+      "source": "https://commons.wikimedia.org/wiki/File:Sylva,_Permskiy_kray,_Russia,_614503_-_panoramio_(2).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161028045009/http://www.panoramio.com/user/7202544?with_photo_id=97987621\">Иван Берестов</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_6702.jpg",
+      "bytes": 417372,
+      "source": "https://commons.wikimedia.org/wiki/File:Sylva,_Permskiy_kray,_Russia,_614503_-_panoramio_(9).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161028233138/http://www.panoramio.com/user/7202544?with_photo_id=97987617\">Иван Берестов</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Инсар",
+  "credits": [
+    {
+      "file": "photo_3400.jpg",
+      "bytes": 577480,
+      "source": "https://commons.wikimedia.org/wiki/File:Saransk_Insar.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Yaroslav_Blanter&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Yaroslav Blanter (page does not exist)\">Yaroslav Blanter</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3401.jpg",
+      "bytes": 486463,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BD%D1%81%D0%B0%D1%80._%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D1%86%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:AAA333\" title=\"User:AAA333\">AAA333</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_3402.jpg",
+      "bytes": 671535,
+      "source": "https://commons.wikimedia.org/wiki/File:Insar_River-1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Vyacheslav_Bukharov\" title=\"User:Vyacheslav Bukharov\">Vyacheslav Bukharov</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Бычок-головач",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 61755,
+      "source": "https://commons.wikimedia.org/wiki/File:Cottus_gobio.jpg",
+      "author": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Groppe\" class=\"extiw\" title=\"de:Benutzer:Groppe\">Groppe</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 304898,
+      "source": "https://commons.wikimedia.org/wiki/File:CottusGobioSpreadingFins.JPG",
+      "author": "Piet Spaans",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 251208,
+      "source": "https://commons.wikimedia.org/wiki/File:NeogobiusKessleriSide_7-9-2009_10-13-45_AM.JPG",
+      "author": "Piet Spaans",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 286298,
+      "source": "https://commons.wikimedia.org/wiki/File:Gorlap_goby_from_the_northern_Caspian_Sea.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

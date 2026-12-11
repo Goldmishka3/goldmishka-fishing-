@@ -1,0 +1,19 @@
+{
+  "waterbody": "Грегори",
+  "credits": [
+    {
+      "file": "photo_9800.jpg",
+      "bytes": 469662,
+      "source": "https://commons.wikimedia.org/wiki/File:Sant-Gregori.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Aracelifoto\" title=\"User:Aracelifoto\">Araceli Merino</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_9801.jpg",
+      "bytes": 376245,
+      "source": "https://commons.wikimedia.org/wiki/File:Gregory,_SD_W_side_Main_St_from_5th_St.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ammodramus\" title=\"User:Ammodramus\">Ammodramus</a>",
+      "license": "CC0"
+    }
+  ]
+}

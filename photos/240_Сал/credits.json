@@ -1,0 +1,26 @@
+{
+  "waterbody": "Сал",
+  "credits": [
+    {
+      "file": "photo_23900.jpg",
+      "bytes": 596195,
+      "source": "https://commons.wikimedia.org/wiki/File:Cape_Verde_Sal_Phoenix_canariensis_Riu.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Cayambe\" title=\"User:Cayambe\">Cayambe</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_23901.jpg",
+      "bytes": 322426,
+      "source": "https://commons.wikimedia.org/wiki/File:Cape_Verde_Sal_kitesurfing.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Cayambe\" title=\"User:Cayambe\">Cayambe</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_23902.jpg",
+      "bytes": 614465,
+      "source": "https://commons.wikimedia.org/wiki/File:Sal_Cape_Verde_C_phelypaea_-_C_alexandrinus.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Cayambe\" title=\"User:Cayambe\">Cayambe</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

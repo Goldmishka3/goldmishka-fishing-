@@ -1,0 +1,26 @@
+{
+  "waterbody": "Лох-Ломонд",
+  "credits": [
+    {
+      "file": "photo_11200.jpg",
+      "bytes": 777580,
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_loch_lomond.JPG",
+      "author": "Abubakr Hussain, Mohammed-Hayat Ashrafi, Maaz Farooq, Farmaan Akhtar, Mohammed Shah",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_11201.jpg",
+      "bytes": 80558,
+      "source": "https://commons.wikimedia.org/wiki/File:Loch_Lomond_banner.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:AlasdairW\" title=\"User:AlasdairW\">AlasdairW</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_11202.jpg",
+      "bytes": 979236,
+      "source": "https://commons.wikimedia.org/wiki/File:Loch_Lomond_(25052553995).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/79440744@N04\">S. Alexander Gilmour</a>",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

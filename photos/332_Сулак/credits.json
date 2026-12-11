@@ -1,0 +1,26 @@
+{
+  "waterbody": "Сулак",
+  "credits": [
+    {
+      "file": "photo_33100.jpg",
+      "bytes": 2293682,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%27%D1%8F%D1%82%D0%BA%D0%B0_%D0%B2_%D0%A1%D1%83%D0%BB%D0%B0%D0%BA%D1%83_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Perohanych\" title=\"User:Perohanych\">Perohanych</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_33101.jpg",
+      "bytes": 759947,
+      "source": "https://commons.wikimedia.org/wiki/File:La_plage_de_Soulac-sur-Mer_embrum%C3%A9e_%C3%A0_l%27horizon.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Touam\" title=\"User:Touam\">Touam (Hervé Agnoux)</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_33102.jpg",
+      "bytes": 838414,
+      "source": "https://commons.wikimedia.org/wiki/File:Nichoir_%C3%A0_livres_au_Jeune-Soulac.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Touam\" title=\"User:Touam\">Touam (Hervé Agnoux)</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

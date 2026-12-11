@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-прилипала",
+  "credits": [
+    {
+      "file": "photo_1.gif",
+      "bytes": 45593,
+      "source": "https://commons.wikimedia.org/wiki/File:Remora_brachyptera_(Spearfish_remora).gif",
+      "author": "Dr Tony Ayling",
+      "license": "CC BY-SA 1.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 132095,
+      "source": "https://commons.wikimedia.org/wiki/File:Echeneis_naucrates.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.rling.com\">Richard ling</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 172025,
+      "source": "https://commons.wikimedia.org/wiki/File:Remora_remora.jpg",
+      "author": "NOAA CCMA Biogeography Team",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 217654,
+      "source": "https://commons.wikimedia.org/wiki/File:Remora_remora_2.jpg",
+      "author": "NOAA CCMA Biogeography Team",
+      "license": "Public domain"
+    }
+  ]
+}

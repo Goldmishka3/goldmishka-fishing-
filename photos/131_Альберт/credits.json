@@ -1,0 +1,26 @@
+{
+  "waterbody": "Альберт",
+  "credits": [
+    {
+      "file": "photo_13000.jpg",
+      "bytes": 504808,
+      "source": "https://commons.wikimedia.org/wiki/File:Solvay_conference_1927_Version2.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q33206336\" class=\"extiw\" title=\"d:Q33206336\"><span title=\"French photographer\">Benjamin Couprie</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_13001.jpg",
+      "bytes": 821628,
+      "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q66480610\" class=\"extiw\" title=\"d:Q66480610\"><span title=\"American photographer (1889–1968)\">Oren Jack Turner</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_13002.jpg",
+      "bytes": 513628,
+      "source": "https://commons.wikimedia.org/wiki/File:Albertsee-Albertnil.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:FatAlbert\" title=\"User:FatAlbert\">Albert Backer</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Аюта",
+  "credits": [
+    {
+      "file": "photo_32100.jpg",
+      "bytes": 900443,
+      "source": "https://commons.wikimedia.org/wiki/File:Ayuta_River.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%93%D0%B0%D0%B9%D0%B4%D1%83%D0%BA\" title=\"User:Гайдук\">Гайдук</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_32101.jpg",
+      "bytes": 428233,
+      "source": "https://commons.wikimedia.org/wiki/File:Ayuta_River_20130325112008.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dmitry89\" title=\"User:Dmitry89\">Dmitry89</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_32102.jpg",
+      "bytes": 456683,
+      "source": "https://commons.wikimedia.org/wiki/File:Ayuta_River_20130325112018.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dmitry89\" title=\"User:Dmitry89\">Dmitry89</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

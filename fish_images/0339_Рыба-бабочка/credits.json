@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-бабочка",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 266803,
+      "source": "https://commons.wikimedia.org/wiki/File:Forcipiger_flavissimus_Yellow_Longnose_Butterflyfish_Papua_New_Guinea_by_Nick_Hobgood.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Nhobgood\" title=\"User:Nhobgood\">Nhobgood</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 245572,
+      "source": "https://commons.wikimedia.org/wiki/File:Chaetodon_ocellatus_NOAA.jpg",
+      "author": "NOAA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 184680,
+      "source": "https://commons.wikimedia.org/wiki/File:Pantodon_buchholzi_K%C3%B6ln_Zoo_31122014_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Vassil\" title=\"User:Vassil\">Vassil</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 167738,
+      "source": "https://commons.wikimedia.org/wiki/File:Chaetodon_ocellatus_Gratwicke.jpg",
+      "author": "Brian Gratwicke",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

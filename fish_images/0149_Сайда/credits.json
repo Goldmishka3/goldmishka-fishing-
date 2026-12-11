@@ -1,0 +1,33 @@
+{
+  "fish": "Сайда",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 140995,
+      "source": "https://commons.wikimedia.org/wiki/File:Pollachius_virens.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q20890047\" class=\"extiw\" title=\"d:Q20890047\"><span title=\"American artist\">H. L. Todd</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 479328,
+      "source": "https://commons.wikimedia.org/wiki/File:Pollachius_virens,_Troms%C3%B8_2007.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Eaglestein\" title=\"User:Eaglestein\">Arnstein Rønning</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 147894,
+      "source": "https://commons.wikimedia.org/wiki/File:Pollachius_virens_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:TinoStrauss\" title=\"User:TinoStrauss\">Tino Strauss</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 87036,
+      "source": "https://commons.wikimedia.org/wiki/File:Pollachius_virens_Gervais.jpg",
+      "author": "Gervais et Boulart",
+      "license": "Public domain"
+    }
+  ]
+}

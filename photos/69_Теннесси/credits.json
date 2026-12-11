@@ -1,0 +1,19 @@
+{
+  "waterbody": "Теннесси",
+  "credits": [
+    {
+      "file": "photo_6800.jpg",
+      "bytes": 491328,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Lindsey_in_David_Crockett_State_Park_(June_2005).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Christopher_Hollis\" title=\"User:Christopher Hollis\">Christopher Hollis</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_6801.jpg",
+      "bytes": 1074444,
+      "source": "https://commons.wikimedia.org/wiki/File:The_Tennessee_State_Capitol_building_in_Nashville.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Hkeely\" title=\"User:Hkeely\">Harrison Keely</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Азовское море (Таганрогский залив)",
+  "credits": [
+    {
+      "file": "photo_19000.jpg",
+      "bytes": 835815,
+      "source": "https://commons.wikimedia.org/wiki/File:Merzhanovo,_Azov_Sea,_Coastline,_Russia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_19001.jpg",
+      "bytes": 844607,
+      "source": "https://commons.wikimedia.org/wiki/File:Merzhanovo,_Sea_of_Azov,_Taganrog_Bay,_Coastline,_Russia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_19002.jpg",
+      "bytes": 666908,
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_on_the_Sea_of_Azov,_Merzhanovo,_Russia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

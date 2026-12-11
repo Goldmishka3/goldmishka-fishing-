@@ -1,0 +1,26 @@
+{
+  "waterbody": "Логен",
+  "credits": [
+    {
+      "file": "photo_3400.jpg",
+      "bytes": 690884,
+      "source": "https://commons.wikimedia.org/wiki/File:Numedalslaagen_Kongsberg.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Mahlum\" title=\"User:Mahlum\">User:Mahlum</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3401.jpg",
+      "bytes": 841075,
+      "source": "https://commons.wikimedia.org/wiki/File:Numedalsl%C3%A5gen.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Sondrekv&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Sondrekv (page does not exist)\">Sondrekv</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3402.jpg",
+      "bytes": 486593,
+      "source": "https://commons.wikimedia.org/wiki/File:Elektro_kraftverk_Numedalsl%C3%A5gen.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Sun%C4%91er&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Sunđer (page does not exist)\">Sunđer</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

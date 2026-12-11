@@ -1,0 +1,19 @@
+{
+  "waterbody": "Нерпичье",
+  "credits": [
+    {
+      "file": "photo_16500.jpg",
+      "bytes": 849005,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Nerpichye_(Sakha_Republic)_2021-07-03_Sentinel-2_L2A_True_color.jpg",
+      "author": "European Space Agency",
+      "license": "Attribution"
+    },
+    {
+      "file": "photo_16501.jpg",
+      "bytes": 1794391,
+      "source": "https://commons.wikimedia.org/wiki/File:Chukochye_and_Nerpichye_Lakes_2021-07-03_Sentinel-2_L2A_Highlight_Optimized_Natural_Color.jpg",
+      "author": "European Space Agency",
+      "license": "Attribution"
+    }
+  ]
+}

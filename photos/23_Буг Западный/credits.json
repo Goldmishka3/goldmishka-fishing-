@@ -1,0 +1,26 @@
+{
+  "waterbody": "Буг Западный",
+  "credits": [
+    {
+      "file": "photo_2200.jpg",
+      "bytes": 913928,
+      "source": "https://commons.wikimedia.org/wiki/File:Bug_w_Krylowie_widok_z_ruin_zamku.JPG",
+      "author": "Original uploader and author was <a href=\"https://pl.wikipedia.org/wiki/User:Dodo80\" class=\"extiw\" title=\"pl:User:Dodo80\">Dodo80</a> (Dominik Warchał) at <a class=\"external text\" data-mw-original-href=\"http://pl.wikipedia.org\" href=\"https://pl.wikipedia.org\">pl.wikipedia</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_2201.jpg",
+      "bytes": 724778,
+      "source": "https://commons.wikimedia.org/wiki/File:Bug_Niemir%C3%B3w.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:J_budissin\" title=\"User:J budissin\">Julian Nyča</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2202.jpg",
+      "bytes": 286784,
+      "source": "https://commons.wikimedia.org/wiki/File:Bug_1991_36.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Smiley.toerist\" title=\"User:Smiley.toerist\">Smiley.toerist</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

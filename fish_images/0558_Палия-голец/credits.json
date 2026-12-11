@@ -1,0 +1,33 @@
+{
+  "fish": "Палия-голец",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 107456,
+      "source": "https://commons.wikimedia.org/wiki/File:R%C3%B6ding,_Iduns_kokbok.jpg",
+      "author": "",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 39411,
+      "source": "https://commons.wikimedia.org/wiki/File:Salvelinusalpinus.jpg",
+      "author": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Saibling\" class=\"extiw\" title=\"de:Benutzer:Saibling\">Saibling</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 291104,
+      "source": "https://commons.wikimedia.org/wiki/File:Salvelinus_alpinus_alpinus.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Zouavman_Le_Zouave\" title=\"User:Zouavman Le Zouave\">Zouavman Le Zouave</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 108278,
+      "source": "https://commons.wikimedia.org/wiki/File:Salvelinus_alpinus_-_MHNT_-_ICHT-1995.268.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:PierreSelim\" title=\"User:PierreSelim\">PierreSelim</a></div>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

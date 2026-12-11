@@ -1,0 +1,26 @@
+{
+  "waterbody": "Таймыр",
+  "credits": [
+    {
+      "file": "photo_15700.jpg",
+      "bytes": 844142,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Taymyr-txu-oclc-6654394-ns-46-48-2nd-ed.jpg",
+      "author": "Army Map Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_15701.jpg",
+      "bytes": 1018752,
+      "source": "https://commons.wikimedia.org/wiki/File:Operational_Navigation_Chart_B-3,_2nd_edition.jpg",
+      "author": "Defense Mapping Agency Aerospace Center, St. Louis Air Force Station, Mo.",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_15702.jpg",
+      "bytes": 1233304,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Taymyr_2017-07-20_Sentinel-2_L2A_Highlight_Optimized_Natural_Color.jpg",
+      "author": "European Space Agency",
+      "license": "Attribution"
+    }
+  ]
+}

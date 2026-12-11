@@ -1,0 +1,33 @@
+{
+  "fish": "Треска тихоокеанская",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 442077,
+      "source": "https://commons.wikimedia.org/wiki/File:Gadus_morhua-idlm2006.jpg",
+      "author": "Matthieu Godbout",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.png",
+      "bytes": 310311,
+      "source": "https://commons.wikimedia.org/wiki/File:Gadus_morhua-Atlantic_cod.png",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Aotearoa\" title=\"User:Aotearoa\">Aotearoa</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 259053,
+      "source": "https://commons.wikimedia.org/wiki/File:Gadus_morhua_Cod-2b-Atlanterhavsparken-Norway.JPG",
+      "author": "<b>Hans-Petter Fjeld</b>",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 271661,
+      "source": "https://commons.wikimedia.org/wiki/File:Gadus_morhua_Gervais.jpg",
+      "author": "Gervais et Boulart",
+      "license": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Акула длиннокрылая",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 670776,
+      "source": "https://commons.wikimedia.org/wiki/File:White_shark.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/User:Pterantula\" class=\"extiw\" title=\"en:User:Pterantula\">Pterantula</a> (Terry Goss) at <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 58784,
+      "source": "https://commons.wikimedia.org/wiki/File:Great_white_shark_south_africa.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/36084059@N08\">Hermanus Backpackers</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 133711,
+      "source": "https://commons.wikimedia.org/wiki/File:Whale_Shark_AdF.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Arturo_de_Frias_Marques\" title=\"User:Arturo de Frias Marques\">Arturo de Frias Marques</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 147238,
+      "source": "https://commons.wikimedia.org/wiki/File:Tibur%C3%B3n_azul_(Prionace_glauca),_canal_Fayal-Pico,_islas_Azores,_Portugal,_2020-07-27,_DD_14.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

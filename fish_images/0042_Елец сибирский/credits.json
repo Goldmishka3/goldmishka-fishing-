@@ -1,0 +1,33 @@
+{
+  "fish": "Елец сибирский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 228604,
+      "source": "https://commons.wikimedia.org/wiki/File:Leuciscus_leuciscus.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Alexander_Suvorov&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Alexander Suvorov (page does not exist)\">Alexander Suvorov</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 279088,
+      "source": "https://commons.wikimedia.org/wiki/File:Leuciscus_oeningensis_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Llez\" title=\"User:Llez\">H. Zell</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 285456,
+      "source": "https://commons.wikimedia.org/wiki/File:Leuciscus_leuciscus_1879.jpg",
+      "author": "A. F. Lydon",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 158801,
+      "source": "https://commons.wikimedia.org/wiki/File:Mladica_kleni%C4%8Da_(Leuciscus_leuciscus).jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/sl:User:Drevoveren\" class=\"extiw\" title=\"w:sl:User:Drevoveren\">Drevoveren</a> at <a href=\"https://en.wikipedia.org/wiki/sl:\" class=\"extiw\" title=\"w:sl:\">Slovenian Wikipedia</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

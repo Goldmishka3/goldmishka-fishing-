@@ -1,0 +1,26 @@
+{
+  "waterbody": "Янцзы",
+  "credits": [
+    {
+      "file": "photo_3600.jpg",
+      "bytes": 449427,
+      "source": "https://commons.wikimedia.org/wiki/File:Qutang_Gorge_on_Changjiang.jpg",
+      "author": "Tan Wei Liang Byorn",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_3601.jpg",
+      "bytes": 124607,
+      "source": "https://commons.wikimedia.org/wiki/File:Qingjiang_intersection_of_Yangtze_River_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Fxqf\" title=\"User:Fxqf\">Fxqf</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3602.jpg",
+      "bytes": 1806535,
+      "source": "https://commons.wikimedia.org/wiki/File:Yangtzee_River_(ASTER).jpg",
+      "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+      "license": "Public domain"
+    }
+  ]
+}

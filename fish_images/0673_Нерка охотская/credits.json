@@ -1,0 +1,33 @@
+{
+  "fish": "Нерка охотская",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 127662,
+      "source": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_nerka.jpg",
+      "author": "Timothy Knepp of the Fish and Wildlife Service.",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 398322,
+      "source": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_nerka_2.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q26235785\" class=\"extiw\" title=\"d:Q26235785\"><span title=\"photographer\">David Menke</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 370739,
+      "source": "https://commons.wikimedia.org/wiki/File:Sockeye_Salmon._Oncorhynchus_nerka_Spawning_-_Flickr_-_gailhampshire.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/43272765@N04\">gailhampshire</a> from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 419662,
+      "source": "https://commons.wikimedia.org/wiki/File:Sockeye_Salmon_._Oncorhynchus_nerka_Spawning_-_Flickr_-_gailhampshire.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/43272765@N04\">gailhampshire</a> from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

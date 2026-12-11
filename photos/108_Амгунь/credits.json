@@ -1,0 +1,19 @@
+{
+  "waterbody": "Амгунь",
+  "credits": [
+    {
+      "file": "photo_10700.jpg",
+      "bytes": 1222813,
+      "source": "https://commons.wikimedia.org/wiki/File:Taiga_of_Far_East_near_Imeni_Poliny_Osipenko_village,_Khabarovsk_Krai.jpg",
+      "author": "borya",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_10701.jpg",
+      "bytes": 816030,
+      "source": "https://commons.wikimedia.org/wiki/File:USSR_map_NM_53-2_Reka_Amgun%27.jpg",
+      "author": "U.S. Army Map Service",
+      "license": "Public domain"
+    }
+  ]
+}

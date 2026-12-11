@@ -1,0 +1,26 @@
+{
+  "waterbody": "Турья",
+  "credits": [
+    {
+      "file": "photo_33900.jpg",
+      "bytes": 648211,
+      "source": "https://commons.wikimedia.org/wiki/File:River_Turya_(inflow_of_the_Sosva).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kostya_Wiki\" title=\"User:Kostya Wiki\">Kostya Wiki</a>",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_33901.jpg",
+      "bytes": 579258,
+      "source": "https://commons.wikimedia.org/wiki/File:River_Turya_(inflow_of_the_Sosva)_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kostya_Wiki\" title=\"User:Kostya Wiki\">Kostya Wiki</a>",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_33902.jpg",
+      "bytes": 686366,
+      "source": "https://commons.wikimedia.org/wiki/File:Turija_river(Ukraine)_1.JPG",
+      "author": "Levchuk Volodymyr (<a href=\"//commons.wikimedia.org/wiki/User:UAWeBeR\" title=\"User:UAWeBeR\">UAWeBeR</a>)",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

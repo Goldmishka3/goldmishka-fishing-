@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тибр",
+  "credits": [
+    {
+      "file": "photo_2000.jpg",
+      "bytes": 454184,
+      "source": "https://commons.wikimedia.org/wiki/File:StAngelo_Bridge_Rome.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:AngMoKio\" title=\"User:AngMoKio\">AngMoKio</a>",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_2001.jpg",
+      "bytes": 1483014,
+      "source": "https://commons.wikimedia.org/wiki/File:Source_of_Tiber_2.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mtjhome&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mtjhome (page does not exist)\">Mike Jones</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2002.jpg",
+      "bytes": 1087276,
+      "source": "https://commons.wikimedia.org/wiki/File:Rom_(Italien),_Tiber_--_2013_--_3487.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q34788025\" class=\"extiw\" title=\"d:Q34788025\"><span title=\"German photographer and mathematician\">Dietmar Rabich</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

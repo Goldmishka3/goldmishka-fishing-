@@ -1,0 +1,33 @@
+{
+  "fish": "Усач обыкновенный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 131006,
+      "source": "https://commons.wikimedia.org/wiki/File:Barbel.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/7391668@N03\">Neil Phillips</a> from uk",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 248244,
+      "source": "https://commons.wikimedia.org/wiki/File:Barbus_Barbus_(juvenile).JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Sven.petersen\" title=\"User:Sven.petersen\">Sven.petersen</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.png",
+      "bytes": 47089,
+      "source": "https://commons.wikimedia.org/wiki/File:Barbus_barbus_map.png",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Etrusko25\" title=\"User:Etrusko25\">Etrusko25</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 204768,
+      "source": "https://commons.wikimedia.org/wiki/File:Barbus_barbus2.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/9082612@N05\">Gilles San Martin</a>",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
+}

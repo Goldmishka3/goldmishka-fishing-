@@ -1,0 +1,33 @@
+{
+  "fish": "Хвостокол американский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 182264,
+      "source": "https://commons.wikimedia.org/wiki/File:Dasyatis_americana_bonaire.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/75525471@N00\">Dan Hershman</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_2.png",
+      "bytes": 117979,
+      "source": "https://commons.wikimedia.org/wiki/File:Dasyatis_americana_rangemap.png",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Yzx\" title=\"User:Yzx\">Yzx</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 224900,
+      "source": "https://commons.wikimedia.org/wiki/File:SStringray.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/User:Wrtiii3644\" class=\"extiw\" title=\"wikipedia:User:Wrtiii3644\">Wrtiii3644</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 371356,
+      "source": "https://commons.wikimedia.org/wiki/File:Southern_stingray_miami.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/26395196@N00\">Matthew Hoelscher</a> from Doral, FL, USA",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Марлин полосатый",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 486718,
+      "source": "https://commons.wikimedia.org/wiki/File:Striped_Marlin.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/94539250@N00\">Robert Engberg</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 261093,
+      "source": "https://commons.wikimedia.org/wiki/File:Stripe_marlin_right_off_the_coast_of_Carrillo.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Jackiemora01&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Jackiemora01 (page does not exist)\">Jackiemora01</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 75633,
+      "source": "https://commons.wikimedia.org/wiki/File:Kajikia_audax_(Philippi,_1887)_(AM_MA28386-4).jpg",
+      "author": "",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 267884,
+      "source": "https://commons.wikimedia.org/wiki/File:Kajikia_audax_(Philippi,_1887)_(AM_MA28386-5).jpg",
+      "author": "",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

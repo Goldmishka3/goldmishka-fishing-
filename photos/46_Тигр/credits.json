@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тигр",
+  "credits": [
+    {
+      "file": "photo_4500.jpg",
+      "bytes": 1446984,
+      "source": "https://commons.wikimedia.org/wiki/File:Amur_Tiger_Panthera_tigris_altaica_Eye_2112px_edit.jpg",
+      "author": "Photo (c)2007 Derek and Julie Ramsey (<a href=\"https://en.wikipedia.org/wiki/User:Ram-Man\" class=\"extiw\" title=\"en:User:Ram-Man\">Ram-Man</a>) edit by <a href=\"//commons.wikimedia.org/wiki/User:Chris_huh\" title=\"User:Chris huh\">Chris_huh</a>.",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4501.jpg",
+      "bytes": 457963,
+      "source": "https://commons.wikimedia.org/wiki/File:Panthera_tigris_altaica_13_-_Buffalo_Zoo.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Davepape\" title=\"User:Davepape\">Dave Pape</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4502.jpg",
+      "bytes": 843753,
+      "source": "https://commons.wikimedia.org/wiki/File:Tiger-2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Hans_Stieglitz\" title=\"User:Hans Stieglitz\">Hans Stieglitz</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

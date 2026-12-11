@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тёша",
+  "credits": [
+    {
+      "file": "photo_3000.jpg",
+      "bytes": 774737,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%A2%D1%91%D1%88%D0%B0_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161014042056/http://www.panoramio.com/user/1863124?with_photo_id=22914633\">Arzy Arzamas</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_3001.jpg",
+      "bytes": 591529,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B5%D1%88%D0%B0_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161020150035/http://www.panoramio.com/user/4346969?with_photo_id=53350595\">Ruslan S</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_3002.jpg",
+      "bytes": 668435,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B5_%D0%B1%D1%83%D0%B3%D1%80%D1%8B_%D0%B8_%D1%80._%D0%A2%D1%91%D1%88%D0%B0_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161013143441/http://www.panoramio.com/user/1863124?with_photo_id=25824695\">Arzy Arzamas</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

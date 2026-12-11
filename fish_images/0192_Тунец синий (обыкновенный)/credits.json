@@ -1,0 +1,26 @@
+{
+  "fish": "Тунец синий (обыкновенный)",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 96262,
+      "source": "https://commons.wikimedia.org/wiki/File:Bluefin-big.jpg",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 12197,
+      "source": "https://commons.wikimedia.org/wiki/File:Thunnus_thynnus_2.jpg",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 522437,
+      "source": "https://commons.wikimedia.org/wiki/File:At%C3%BAn_rojo,_thunnus_thynnus,_pescado_a_jigging_en_Cabo_de_Palos,_Murcia..JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Rafagallut&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Rafagallut (page does not exist)\">Rafa Gallut</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

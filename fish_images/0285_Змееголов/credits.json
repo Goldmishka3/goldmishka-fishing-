@@ -1,0 +1,33 @@
+{
+  "fish": "Змееголов",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 221164,
+      "source": "https://commons.wikimedia.org/wiki/File:Snakehead_-_Channa_argus.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/19731486@N07\">Brian Gratwicke</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 206424,
+      "source": "https://commons.wikimedia.org/wiki/File:Snakehead_-_Channa_argus_2.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/19731486@N07\">Brian Gratwicke</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 173796,
+      "source": "https://commons.wikimedia.org/wiki/File:Channa_argus_2.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Huangdan2060\" title=\"User:Huangdan2060\">Huangdan2060</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 147842,
+      "source": "https://commons.wikimedia.org/wiki/File:Channa_argus_4.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Huangdan2060\" title=\"User:Huangdan2060\">Huangdan2060</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

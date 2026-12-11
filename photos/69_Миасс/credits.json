@@ -1,0 +1,26 @@
+{
+  "waterbody": "Миасс",
+  "credits": [
+    {
+      "file": "photo_6800.jpg",
+      "bytes": 558338,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%9C%D0%B8%D0%B0%D1%81%D1%81,_%D0%B8%D1%8E%D0%BB%D1%8C_2009_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161030162901/http://www.panoramio.com/user/2916965?with_photo_id=24642458\">Сташик</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_6801.jpg",
+      "bytes": 684852,
+      "source": "https://commons.wikimedia.org/wiki/File:Miass,_Chelyabinsk_Oblast,_Russia_-_panoramio_(8).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161017112938/http://www.panoramio.com/user/4310990?with_photo_id=46281888\">Алексей Петров</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_6802.jpg",
+      "bytes": 712077,
+      "source": "https://commons.wikimedia.org/wiki/File:Tsentralnyy_rayon,_Chelyabinsk,_Chelyabinskaya_oblast%27,_Russia_-_panoramio_(80).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161031073953/http://www.panoramio.com/user/3961716?with_photo_id=113661088\">Кое Ктокто</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

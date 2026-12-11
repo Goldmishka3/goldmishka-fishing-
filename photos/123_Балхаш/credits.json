@@ -1,0 +1,26 @@
+{
+  "waterbody": "Балхаш",
+  "credits": [
+    {
+      "file": "photo_12200.jpg",
+      "bytes": 639719,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BB%D1%85%D0%B0%D1%88-1,_CKD6e-2055.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q99741741\" class=\"extiw\" title=\"d:Q99741741\"><span title=\"Wikimedian\">Nikolai Bulykin</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12201.jpg",
+      "bytes": 954471,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BB%D1%85%D0%B0%D1%88-1,_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BA%D0%B0%D1%87%D0%BA%D0%B0_(2).jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q99741741\" class=\"extiw\" title=\"d:Q99741741\"><span title=\"Wikimedian\">Nikolai Bulykin</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12202.jpg",
+      "bytes": 561952,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%BB%D1%85%D0%B0%D1%88-1,_%D0%B2%D0%BE%D0%BA%D0%B7%D0%B0%D0%BB_(3).jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q99741741\" class=\"extiw\" title=\"d:Q99741741\"><span title=\"Wikimedian\">Nikolai Bulykin</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

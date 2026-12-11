@@ -1,0 +1,26 @@
+{
+  "waterbody": "Унжа",
+  "credits": [
+    {
+      "file": "photo_5700.jpg",
+      "bytes": 220843,
+      "source": "https://commons.wikimedia.org/wiki/File:Cicindela_hybrida_Richard_Bartz.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Richard_Bartz\" title=\"User:Richard Bartz\">Richard Bartz</a>, Munich aka <a href=\"//commons.wikimedia.org/wiki/User:Makro_Freak\" title=\"User:Makro Freak\">Makro Freak</a> <span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Makro_Freak_bar.jpg\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/8/8b/Makro_Freak_bar.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"80\" height=\"15\" class=\"mw-file-element\" data-file-width=\"80\" data-file-height=\"15\"></a></span>",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_5701.jpg",
+      "bytes": 117589,
+      "source": "https://commons.wikimedia.org/wiki/File:Cetonia_aurata_take_off_composition_05172009.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Wilder_Kaiser\" class=\"mw-redirect\" title=\"User:Wilder Kaiser\">Bernie</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_5702.jpg",
+      "bytes": 541831,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BD%D0%B6%D0%B0_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161017125414/http://www.panoramio.com/user/1240436?with_photo_id=48038010\">Anton Nikiforov</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

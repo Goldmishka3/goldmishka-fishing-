@@ -1,0 +1,19 @@
+{
+  "fish": "Сельдь-черноспинка",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 63010,
+      "source": "https://commons.wikimedia.org/wiki/File:Stamps_of_Azerbaijan,_1993-198.jpg",
+      "author": "Post of Azerbaijan",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.png",
+      "bytes": 159521,
+      "source": "https://commons.wikimedia.org/wiki/File:Alosakessleri.png",
+      "author": "Mohammad Sadegh Alavi-Yeganeh &amp; Ramin Ghotbi",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

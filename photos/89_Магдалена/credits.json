@@ -1,0 +1,26 @@
+{
+  "waterbody": "Магдалена",
+  "credits": [
+    {
+      "file": "photo_8800.jpg",
+      "bytes": 541896,
+      "source": "https://commons.wikimedia.org/wiki/File:Rio_magdalena_mundung.JPG",
+      "author": "NASA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_8801.jpg",
+      "bytes": 469710,
+      "source": "https://commons.wikimedia.org/wiki/File:Rio_Magdalena,_Colombia_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bgag\" title=\"User:Bgag\">Bernard Gagnon</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_8802.jpg",
+      "bytes": 891673,
+      "source": "https://commons.wikimedia.org/wiki/File:Bootsfahrt_am_Rio_Magdalena_13.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Pimpinellus\" title=\"User:Pimpinellus\">Burkhard Mücke </a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

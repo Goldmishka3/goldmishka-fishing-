@@ -1,0 +1,26 @@
+{
+  "waterbody": "Воря",
+  "credits": [
+    {
+      "file": "photo_29500.jpg",
+      "bytes": 891744,
+      "source": "https://commons.wikimedia.org/wiki/File:Krasnoarmeisk-vorya01.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_29501.jpg",
+      "bytes": 1105723,
+      "source": "https://commons.wikimedia.org/wiki/File:Vorya_River_about_Mednoe-Vlasovo.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Fry-09&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Fry-09 (page does not exist)\">Fry-09</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_29502.jpg",
+      "bytes": 998736,
+      "source": "https://commons.wikimedia.org/wiki/File:VoryaRiver_Gromkovo_003_2326.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ludvig14\" title=\"User:Ludvig14\">Ludvig14</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

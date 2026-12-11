@@ -1,0 +1,26 @@
+{
+  "waterbody": "Юкон",
+  "credits": [
+    {
+      "file": "photo_7100.jpg",
+      "bytes": 595003,
+      "source": "https://commons.wikimedia.org/wiki/File:Yukon_Pennsylvania.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Canadian2006&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Canadian2006 (page does not exist)\">Canadian2006</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_7101.jpg",
+      "bytes": 811815,
+      "source": "https://commons.wikimedia.org/wiki/File:Sheep_Slot_Rapids,_Firth_River,_Ivvavik_National_Park,_YT.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Daniel_Case\" title=\"User:Daniel Case\">Daniel Case</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_7102.jpg",
+      "bytes": 527549,
+      "source": "https://commons.wikimedia.org/wiki/File:Vista_desde_la_Autopista_de_la_Cima_del_Mundo,_Yuk%C3%B3n,_Canada,_2017-08-28,_DD_38.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

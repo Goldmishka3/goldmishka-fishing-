@@ -1,0 +1,26 @@
+{
+  "waterbody": "Руза",
+  "credits": [
+    {
+      "file": "photo_2600.jpg",
+      "bytes": 556136,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%A0%D1%83%D0%B7%D0%B0_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg",
+      "author": "vow",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_2601.jpg",
+      "bytes": 556834,
+      "source": "https://commons.wikimedia.org/wiki/File:Ruza_Solnceva_St_01.JPG",
+      "author": "photo: <a href=\"//commons.wikimedia.org/wiki/User:NVO\" title=\"User:NVO\">NVO</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2602.jpg",
+      "bytes": 627899,
+      "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Sign_in_Komlevo._View_of_the_swollen_River_Ruza_from_the_churchyard._(4198167065).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/12535240@N05\">carlfbagge</a>",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
+}

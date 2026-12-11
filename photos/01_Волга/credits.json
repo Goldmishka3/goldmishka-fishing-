@@ -1,0 +1,26 @@
+{
+  "waterbody": "Волга",
+  "credits": [
+    {
+      "file": "photo_0.jpg",
+      "bytes": 526553,
+      "source": "https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_(1844-1930)_-_Volga_Boatmen_(1870-1873).jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Ilya_Repin\" class=\"extiw\" title=\"w:en:Ilya Repin\"><span title=\"Russian-empire painter of Ukrainian birth (1844-1930)\">Ilya Repin</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_1.jpg",
+      "bytes": 590078,
+      "source": "https://commons.wikimedia.org/wiki/File:Volga_River._River_cruise_ship_Sergey_Kuchkin_P5182101_2200.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 743890,
+      "source": "https://commons.wikimedia.org/wiki/File:Volga_River._Tolga_Monastery_P5212872_2200.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

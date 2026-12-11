@@ -1,0 +1,26 @@
+{
+  "waterbody": "Галичское",
+  "credits": [
+    {
+      "file": "photo_12900.jpg",
+      "bytes": 656651,
+      "source": "https://commons.wikimedia.org/wiki/File:Balchug_hill_in_Galich.jpg",
+      "author": "Florstein",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_12901.jpg",
+      "bytes": 792675,
+      "source": "https://commons.wikimedia.org/wiki/File:Galich_Lake.jpg",
+      "author": "Florstein",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_12902.jpg",
+      "bytes": 1116706,
+      "source": "https://commons.wikimedia.org/wiki/File:View_from_Balchug_hill_in_Galich_2.jpg",
+      "author": "Florstein",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

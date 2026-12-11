@@ -1,0 +1,26 @@
+{
+  "fish": "Сельдь каспийская",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 96031,
+      "source": "https://commons.wikimedia.org/wiki/File:Alosa_fallax.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Biopics\" title=\"User:Biopics\">Hans Hillewaert</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 326862,
+      "source": "https://commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Encyclopedic_Dictionary_b53_432-2.jpg",
+      "author": "painter from Brockhaus and Efron Encyclopedic Dictionary",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 31901,
+      "source": "https://commons.wikimedia.org/wiki/File:Alosa_caspia.jpg",
+      "author": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Brockhaus_and_Efron_Encyclopedic_Dictionary_b53_432-2.jpg\" title=\"File:Brockhaus and Efron Encyclopedic Dictionary b53 432-2.jpg\">Brockhaus_and_Efron_Encyclopedic_Dictionary_b53_432-2.jpg</a>: painter from Brockhaus and Efron Encyclopedic Dictionary</li> <li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Haplochromis\" title=\"User:Haplochromis\">Haplochromis</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Haplochromis\" title=\"User talk:Haplochromis\"><span class=\"signature-talk\">talk</span></a>)</li></ul>",
+      "license": "Public domain"
+    }
+  ]
+}

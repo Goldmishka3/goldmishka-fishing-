@@ -1,0 +1,33 @@
+{
+  "fish": "Лопатонос",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 43114,
+      "source": "https://commons.wikimedia.org/wiki/File:Scaphirhynchus_albus.jpg",
+      "author": "<span lang=\"en\">Anonymous</span><span style=\"display:none\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 286669,
+      "source": "https://commons.wikimedia.org/wiki/File:Paddlefish_Polyodon_spathula.jpg",
+      "author": "Timothy Knepp",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 218486,
+      "source": "https://commons.wikimedia.org/wiki/File:Pallid_Sturgeon_released_1999.jpg",
+      "author": "U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 42476,
+      "source": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fer_Schaufelst%C3%B6r_(Scaphirhynchus_albus)_in_der_Gains_Point_National_Fish_Hatchery.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/eddiesfisheriesfws/\">USFWS Fish and Aquatic Conservation</a> <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Wei%C3%9Fer_Schaufelst%C3%B6r_(Scaphirhynchus_albus)_in_der_Gains_Point_National_Fish_Hatchery.jpg#P170\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+      "license": "Public domain"
+    }
+  ]
+}

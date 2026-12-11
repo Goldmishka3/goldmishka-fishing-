@@ -1,0 +1,26 @@
+{
+  "waterbody": "Юрюзань",
+  "credits": [
+    {
+      "file": "photo_6400.jpg",
+      "bytes": 1141469,
+      "source": "https://commons.wikimedia.org/wiki/File:Ust-Katav,_Russia_-_1.JPG",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/ru:User:Vashot\" class=\"extiw\" title=\"w:ru:User:Vashot\">Vashot</a> at <a href=\"https://en.wikipedia.org/wiki/ru:\" class=\"extiw\" title=\"w:ru:\">Russian Wikipedia</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_6401.jpg",
+      "bytes": 609677,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%AE%D1%80%D1%8E%D0%B7%D0%B0%D0%BD%D1%8C.jpg",
+      "author": "vasla9",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_6402.jpg",
+      "bytes": 549586,
+      "source": "https://commons.wikimedia.org/wiki/File:Yuryuzan_River.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%A1%D0%B0%D0%B3%D0%B0%D0%BD&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Саган (page does not exist)\">Саган</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

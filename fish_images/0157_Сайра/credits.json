@@ -1,0 +1,33 @@
+{
+  "fish": "Сайра",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 83590,
+      "source": "https://commons.wikimedia.org/wiki/File:Sanma01.jpg",
+      "author": "<a href=\"https://ja.wikipedia.org/wiki/User:Miya\" class=\"extiw\" title=\"ja:User:Miya\">Miya</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 1091215,
+      "source": "https://commons.wikimedia.org/wiki/File:Cololabis_saira_skull.jpg",
+      "author": "self",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 363112,
+      "source": "https://commons.wikimedia.org/wiki/File:Pacific_saury_dried_overnight.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Tomomarusan\" title=\"User:Tomomarusan\">Tomomarusan</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 74718,
+      "source": "https://commons.wikimedia.org/wiki/File:Saira_Banu_grace_the_Kresha_Bajaj%27s_store_launch_(7).jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Bollywood_Hungama\" class=\"extiw\" title=\"w:en:Bollywood Hungama\"><span title=\"news provider related to film industry, film reviews and box office reports\">Bollywood Hungama</span></a> </bdi>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

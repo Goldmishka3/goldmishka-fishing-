@@ -1,0 +1,26 @@
+{
+  "waterbody": "Щугор",
+  "credits": [
+    {
+      "file": "photo_34600.jpg",
+      "bytes": 297774,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%A9%D1%83%D0%B3%D0%BE%D1%80_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161027013739/http://www.panoramio.com/user/2304045?with_photo_id=77642451\">Andrey Belyaev</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_34601.jpg",
+      "bytes": 885232,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%9F%D0%9F_%D0%92%D0%B5%D1%80%D1%85%D0%BD%D0%B8%D0%B9_%D0%A9%D1%83%D0%B3%D0%BE%D1%80.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Vsatinet\" title=\"User:Vsatinet\">Vsatinet</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_34602.jpg",
+      "bytes": 940303,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0.%D0%A9%D1%83%D0%B3%D0%BE%D1%80,_%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9_%D0%BF%D0%BE%D1%80%D0%BE%D0%B3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Vsatinet\" title=\"User:Vsatinet\">Vsatinet</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

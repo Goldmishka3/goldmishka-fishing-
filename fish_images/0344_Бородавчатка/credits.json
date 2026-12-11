@@ -1,0 +1,33 @@
+{
+  "fish": "Бородавчатка",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 304521,
+      "source": "https://commons.wikimedia.org/wiki/File:Synanceia_verrucosa.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/rling/\">Richard Ling</a>",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 319736,
+      "source": "https://commons.wikimedia.org/wiki/File:Synanceia_verrucosa_Prague_2011_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 342701,
+      "source": "https://commons.wikimedia.org/wiki/File:Synanceia_verrucosa2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:DanielloFlorenco\" class=\"mw-redirect\" title=\"User:DanielloFlorenco\">DanielloFlorenco</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 332990,
+      "source": "https://commons.wikimedia.org/wiki/File:Synanceiidae_Synanceia_verrucosa_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:NasserHalaweh\" title=\"User:NasserHalaweh\">NasserHalaweh</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

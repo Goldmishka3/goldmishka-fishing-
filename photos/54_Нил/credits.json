@@ -1,0 +1,26 @@
+{
+  "waterbody": "Нил",
+  "credits": [
+    {
+      "file": "photo_5300.jpg",
+      "bytes": 710809,
+      "source": "https://commons.wikimedia.org/wiki/File:Nile_R02.jpg",
+      "author": "Marc Ryckaert (<a href=\"//commons.wikimedia.org/wiki/User:MJJR\" title=\"User:MJJR\">MJJR</a>)",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_5301.jpg",
+      "bytes": 530834,
+      "source": "https://commons.wikimedia.org/wiki/File:ISS035-E-007148_Nile_-_Sinai_-_Dead_Sea_-_Wide_Angle_View.jpg",
+      "author": "<ul><li>Expedition 35 Crew</li> <li>Image courtesy of the NASA Johnson Space Center, Image Science &amp; Analysis Laboratory</li> <li>Derivative work including grading, noise reduction, lens distortion and vignetting correction and dust spot removal: <a href=\"//commons.wikimedia.org/wiki/User:Julian_Herzog\" title=\"User:Julian Herzog\">Julian Herzog</a></li></ul>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_5302.jpg",
+      "bytes": 516081,
+      "source": "https://commons.wikimedia.org/wiki/File:Nile_crocodile_head.jpg",
+      "author": "Leigh Bedford",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

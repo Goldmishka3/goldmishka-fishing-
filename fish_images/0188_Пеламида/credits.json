@@ -1,0 +1,33 @@
+{
+  "fish": "Пеламида",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 14744,
+      "source": "https://commons.wikimedia.org/wiki/File:Sarda_sarda.jpg",
+      "author": "Sherman Foote Denton",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 60666,
+      "source": "https://commons.wikimedia.org/wiki/File:Sarda_sarda_flank_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Etrusko25\" title=\"User:Etrusko25\">Etrusko25</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 42898,
+      "source": "https://commons.wikimedia.org/wiki/File:Sarda_sarda_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Etrusko25\" title=\"User:Etrusko25\">Etrusko25</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 509113,
+      "source": "https://commons.wikimedia.org/wiki/File:Curruca_sarda_sarda_MHNT.ZOO.2010.11.198.18.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Erc%C3%A9\" title=\"User:Ercé\">Roger Culos</a></div>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

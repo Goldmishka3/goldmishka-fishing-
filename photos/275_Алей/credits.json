@@ -1,0 +1,26 @@
+{
+  "waterbody": "Алей",
+  "credits": [
+    {
+      "file": "photo_27400.jpg",
+      "bytes": 450602,
+      "source": "https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lemone\" title=\"User:Lemone\">Lemone</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_27401.jpg",
+      "bytes": 707188,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B5%D0%B9_%D0%B2_%D0%90%D0%BB%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%BC_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5.jpg",
+      "author": "Чуваев Н.А.",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_27402.jpg",
+      "bytes": 295818,
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Oliwa_z_oliwek_Garda_DOP_(1).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jacek_Halicki\" title=\"User:Jacek Halicki\">Jacek Halicki</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Вьюн дунайский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 111367,
+      "source": "https://commons.wikimedia.org/wiki/File:Misgurnus_fossilis.jpg",
+      "author": "Piet Spaans",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 70336,
+      "source": "https://commons.wikimedia.org/wiki/File:Misgurnus_fossilis_2009_G1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 35384,
+      "source": "https://commons.wikimedia.org/wiki/File:Misgurnus_fossilis_Hungary.jpg",
+      "author": "Harka, Akos",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 193024,
+      "source": "https://commons.wikimedia.org/wiki/File:Misgurnus_mohoity.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:A._C._Tatarinov\" title=\"User:A. C. Tatarinov\">A. C. Tatarinov</a>",
+      "license": "CC0"
+    }
+  ]
+}

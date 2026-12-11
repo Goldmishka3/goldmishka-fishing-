@@ -1,0 +1,33 @@
+{
+  "fish": "Пескарь-гольян",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 61755,
+      "source": "https://commons.wikimedia.org/wiki/File:Cottus_gobio.jpg",
+      "author": "<a href=\"https://de.wikipedia.org/wiki/Benutzer:Groppe\" class=\"extiw\" title=\"de:Benutzer:Groppe\">Groppe</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 111391,
+      "source": "https://commons.wikimedia.org/wiki/File:Gobio_gobio.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q58300160\" class=\"extiw\" title=\"d:Q58300160\"><span title=\"Czech malacologist and Wikipedian\">Michal Maňas</span></a></bdi>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 79253,
+      "source": "https://commons.wikimedia.org/wiki/File:Riviergrondel.jpg",
+      "author": "<p><a href=\"https://en.wikipedia.org/wiki/nl:User:Viridiflavus\" class=\"extiw\" title=\"w:nl:User:Viridiflavus\">Viridiflavus</a> at <a href=\"https://en.wikipedia.org/wiki/nl:\" class=\"extiw\" title=\"w:nl:\">Dutch Wikipedia</a><br> </p> (<span lang=\"en\" dir=\"ltr\">Original text: <i><bdi lang=\"\">Piet Spaans</bdi></i></span>)",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 313592,
+      "source": "https://commons.wikimedia.org/wiki/File:Cottus_gobio_(in_situ).jpg",
+      "author": "<div class=\"fn value\"> Hans Hillewaert</div>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

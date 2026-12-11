@@ -1,0 +1,26 @@
+{
+  "waterbody": "Енисей",
+  "credits": [
+    {
+      "file": "photo_8300.jpg",
+      "bytes": 476213,
+      "source": "https://commons.wikimedia.org/wiki/File:Krasnoyarsk,_Kommunalny_Bridge_over_Yenisei_River,_Russia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_8301.jpg",
+      "bytes": 419540,
+      "source": "https://commons.wikimedia.org/wiki/File:Krasnoyarsk_Bridge_over_Yenisei_River,_Russia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_8302.jpg",
+      "bytes": 440955,
+      "source": "https://commons.wikimedia.org/wiki/File:Krasnoyarsk_embankment_at_sunset,_Yenisei_River,_Russia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

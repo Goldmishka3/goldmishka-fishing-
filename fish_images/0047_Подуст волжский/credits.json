@@ -1,0 +1,33 @@
+{
+  "fish": "Подуст волжский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 128846,
+      "source": "https://commons.wikimedia.org/wiki/File:Chondrostoma_nasus_(aka).jpg",
+      "author": "<p>André Karwath aka <a href=\"//commons.wikimedia.org/wiki/User:Aka\" title=\"User:Aka\">Aka</a> </p>",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 128156,
+      "source": "https://commons.wikimedia.org/wiki/File:Flossen_(Chondrostoma_nasus).jpg",
+      "author": "Tino Strauss",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 138587,
+      "source": "https://commons.wikimedia.org/wiki/File:Chondrostoma_(10.3897-zse.97.63691)_Figure_7.jpg",
+      "author": "Küçük F, Çiftçi Y, Güçlü S, Turan D (2021) Chondrostoma smyrnae, a new nase from the Tahtalı reservoir drainage in the Aegean Sea basin (Teleostei, Leuciscidae). Zoosystematics and Evolution 97(1): 235-248. <a rel=\"nofollow\" class=\"external free\" href=\"https://doi.org/10.3897/zse.97.63691\">https://doi.org/10.3897/zse.97.63691</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 98584,
+      "source": "https://commons.wikimedia.org/wiki/File:Chondrostoma_(10.3897-zse.97.63691)_Figure_6.jpg",
+      "author": "Küçük F, Çiftçi Y, Güçlü S, Turan D (2021) Chondrostoma smyrnae, a new nase from the Tahtalı reservoir drainage in the Aegean Sea basin (Teleostei, Leuciscidae). Zoosystematics and Evolution 97(1): 235-248. <a rel=\"nofollow\" class=\"external free\" href=\"https://doi.org/10.3897/zse.97.63691\">https://doi.org/10.3897/zse.97.63691</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

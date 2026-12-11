@@ -1,0 +1,26 @@
+{
+  "waterbody": "Оранжевая река",
+  "credits": [
+    {
+      "file": "photo_5800.jpg",
+      "bytes": 423954,
+      "source": "https://commons.wikimedia.org/wiki/File:Groblershoop_The_Orange_River_seen_from_N8_to_the_south_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ymblanter\" title=\"User:Ymblanter\">Ymblanter</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_5801.jpg",
+      "bytes": 530923,
+      "source": "https://commons.wikimedia.org/wiki/File:Groblershoop_The_Orange_River_seen_from_N8_to_the_south_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ymblanter\" title=\"User:Ymblanter\">Ymblanter</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_5802.jpg",
+      "bytes": 475119,
+      "source": "https://commons.wikimedia.org/wiki/File:Upington_The_Orange_River_seen_from_Park_Street.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ymblanter\" title=\"User:Ymblanter\">Ymblanter</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

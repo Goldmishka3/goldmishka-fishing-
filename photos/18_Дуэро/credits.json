@@ -1,0 +1,26 @@
+{
+  "waterbody": "Дуэро",
+  "credits": [
+    {
+      "file": "photo_1700.jpg",
+      "bytes": 724607,
+      "source": "https://commons.wikimedia.org/wiki/File:Miranda_do_Douro_desde_el_Douro.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Xemenendura\" title=\"User:Xemenendura\">Xemenendura</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_1701.jpg",
+      "bytes": 457866,
+      "source": "https://commons.wikimedia.org/wiki/File:Douro_no_Outono.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:D.carvalho93&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:D.carvalho93 (page does not exist)\">D.carvalho93</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1702.jpeg",
+      "bytes": 336602,
+      "source": "https://commons.wikimedia.org/wiki/File:Douro_From_Marginal_(139184063).jpeg",
+      "author": "<div class=\"fn value\"> <a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/pandinusimperator\">Filipe Ramos</a></div>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

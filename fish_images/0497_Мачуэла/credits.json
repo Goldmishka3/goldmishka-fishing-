@@ -1,0 +1,33 @@
+{
+  "fish": "Мачуэла",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 77657,
+      "source": "https://commons.wikimedia.org/wiki/File:Opisthonema_oglinum_(S0901)_(12596776645).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/117184384@N07\">Smithsonian Environmental Research Center</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 113972,
+      "source": "https://commons.wikimedia.org/wiki/File:Opisthonema_oglinum_RR_090120_0991_(50358043746).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/117184384@N07\">Smithsonian Environmental Research Center</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 193523,
+      "source": "https://commons.wikimedia.org/wiki/File:Opisthonema_oglinum_Operculum_0984_(50358043801).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/117184384@N07\">Smithsonian Environmental Research Center</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 116316,
+      "source": "https://commons.wikimedia.org/wiki/File:Opisthonema_oglinum_Choptank_090220DSC_0001_(50376710368).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/117184384@N07\">Smithsonian Environmental Research Center</a>",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

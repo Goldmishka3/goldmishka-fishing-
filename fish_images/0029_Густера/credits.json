@@ -1,0 +1,33 @@
+{
+  "fish": "Густера",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 245630,
+      "source": "https://commons.wikimedia.org/wiki/File:Blicca_bjoerkna.jpg",
+      "author": "",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 321481,
+      "source": "https://commons.wikimedia.org/wiki/File:Blicca_bjoerkna_close.jpg",
+      "author": "",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 272673,
+      "source": "https://commons.wikimedia.org/wiki/File:SilverBreamBliccaBjoerknaCropped.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Viridiflavus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Viridiflavus (page does not exist)\">Viridiflavus</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.png",
+      "bytes": 773891,
+      "source": "https://commons.wikimedia.org/wiki/File:Blicca_bjoerkna_transparent_bg.png",
+      "author": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Blicca_bjoerkna.jpg\" title=\"File:Blicca bjoerkna.jpg\">Blicca_bjoerkna.jpg</a>: <a href=\"//commons.wikimedia.org/wiki/User:Algirdas\" title=\"User:Algirdas\">Algirdas</a></li> <li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Andreas_Plank\" title=\"User:Andreas Plank\">Andreas Plank</a></li></ul>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

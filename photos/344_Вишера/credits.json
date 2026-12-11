@@ -1,0 +1,26 @@
+{
+  "waterbody": "Вишера",
+  "credits": [
+    {
+      "file": "photo_34300.jpg",
+      "bytes": 463112,
+      "source": "https://commons.wikimedia.org/wiki/File:Malaya_Vishera_station.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:AndyVolykhov&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:AndyVolykhov (page does not exist)\">AndyVolykhov</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_34301.jpg",
+      "bytes": 730621,
+      "source": "https://commons.wikimedia.org/wiki/File:RZD_Malaya_Vishera_station_water_tower_2016-06.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/24415554@N04\">Artem Svetlov</a> from Moscow, Russia",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_34302.jpg",
+      "bytes": 655165,
+      "source": "https://commons.wikimedia.org/wiki/File:Vishera_River,_Perm_Krai.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Niklitov\" title=\"User:Niklitov\">Niklitov</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

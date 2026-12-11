@@ -1,0 +1,33 @@
+{
+  "fish": "Язь обский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 103027,
+      "source": "https://commons.wikimedia.org/wiki/File:Id,_Iduns_kokbok.jpg",
+      "author": "",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 226260,
+      "source": "https://commons.wikimedia.org/wiki/File:LeuciscusIdusWindeIde56cm_21-4-2009_16-46-58.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Viridiflavus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Viridiflavus (page does not exist)\">Viridiflavus</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 132349,
+      "source": "https://commons.wikimedia.org/wiki/File:Leuciscus_idus.jpg",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 271297,
+      "source": "https://commons.wikimedia.org/wiki/File:Leuciscus_idus_-_Swedish_Museum_of_Natural_History_-_Stockholm,_Sweden_-_DSC00595.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Daderot\" title=\"User:Daderot\">Daderot</a>",
+      "license": "CC0"
+    }
+  ]
+}

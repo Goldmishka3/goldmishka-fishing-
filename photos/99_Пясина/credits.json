@@ -1,0 +1,26 @@
+{
+  "waterbody": "Пясина",
+  "credits": [
+    {
+      "file": "photo_9800.jpg",
+      "bytes": 837883,
+      "source": "https://commons.wikimedia.org/wiki/File:Relief_Map_of_Krasnoyarsk_Krai.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_%D0%92\" title=\"User:Виктор В\">Виктор В</a>",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_9801.jpg",
+      "bytes": 588044,
+      "source": "https://commons.wikimedia.org/wiki/File:Admiralty_Chart_No_13_Siberia_Dickson_Harbour_to_Taimuir_Gulf,_Published_1916.jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:United_Kingdom_Hydrographic_Office\" class=\"extiw\" title=\"w:en:United Kingdom Hydrographic Office\"><span title=\"UK government agency concerned with providing hydrographic and marine geospatial data\">United Kingdom Hydrographic Office</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_9802.jpg",
+      "bytes": 912470,
+      "source": "https://commons.wikimedia.org/wiki/File:Ice_block_in_the_Pyasina_river_delta.jpg",
+      "author": "pyjeo",
+      "license": "Attribution"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-ангел королевский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 261623,
+      "source": "https://commons.wikimedia.org/wiki/File:Pygoplites_diacanthus_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Llez\" title=\"User:Llez\">H. Zell</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 305251,
+      "source": "https://commons.wikimedia.org/wiki/File:Pez_%C3%A1ngel_real_(Pygoplites_diacanthus),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-26,_DD_155.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 245446,
+      "source": "https://commons.wikimedia.org/wiki/File:Pez_%C3%A1ngel_real_(Pygoplites_diacanthus),_Anilao,_Filipinas,_2023-08-25,_DD_225.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 586922,
+      "source": "https://commons.wikimedia.org/wiki/File:Pygoplites_diacanthus_360269678.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/495142\">portioid</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Комо",
+  "credits": [
+    {
+      "file": "photo_10900.jpg",
+      "bytes": 293843,
+      "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Como_Lake_(Lago_di_Como),_seen_from_the_mountain_Monte_Grona_-_Plesio_(Como)_2015-10-25.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:M%C3%A6nsard_vokser\" title=\"User:Mænsard vokser\">Mænsard vokser</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_10901.jpg",
+      "bytes": 421106,
+      "source": "https://commons.wikimedia.org/wiki/File:Along_Lake_Como_at_Como,_1999_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Infrogmation\" title=\"User:Infrogmation\">Infrogmation</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_10902.jpg",
+      "bytes": 1142439,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Como_Poetry_Way.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pietro_Berra&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pietro Berra (page does not exist)\">Pietro Berra</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

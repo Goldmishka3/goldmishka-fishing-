@@ -1,0 +1,26 @@
+{
+  "waterbody": "Амур",
+  "credits": [
+    {
+      "file": "photo_10100.jpg",
+      "bytes": 792859,
+      "source": "https://commons.wikimedia.org/wiki/File:Amursk_Amur_River_P7290102_2200.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_10101.jpg",
+      "bytes": 957739,
+      "source": "https://commons.wikimedia.org/wiki/File:Amursk_Amur_River_P8010333_2200.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_10102.jpg",
+      "bytes": 878979,
+      "source": "https://commons.wikimedia.org/wiki/File:Amursk_Amur_River_P8010336_2200.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

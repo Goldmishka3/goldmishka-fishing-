@@ -1,0 +1,26 @@
+{
+  "waterbody": "Плещеево",
+  "credits": [
+    {
+      "file": "photo_12700.jpg",
+      "bytes": 353352,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B5%D1%89%D0%B5%D0%B5%D0%B2%D0%BE_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D1%81_%D0%91%D0%BE%D1%82%D0%B8%D0%BA%D0%B0.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Melikamp\" title=\"User:Melikamp\">Melikamp</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12701.jpg",
+      "bytes": 330763,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9F%D0%BB%D0%B5%D1%89%D0%B5%D0%B5%D0%B2%D0%BE_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161024235953/http://www.panoramio.com/user/1240436?with_photo_id=73151880\">Anton Nikiforov</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_12702.jpg",
+      "bytes": 760822,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B5%D1%89%D0%B5%D0%B5%D0%B2%D0%BE_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%9B%D0%B5%D0%BD%D1%83%D1%81%D1%8F%D0%BD%D1%86&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ленусянц (page does not exist)\">Ленусянц</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

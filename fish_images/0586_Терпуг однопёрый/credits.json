@@ -1,0 +1,26 @@
+{
+  "fish": "Терпуг однопёрый",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 454068,
+      "source": "https://commons.wikimedia.org/wiki/File:Pleurogrammus_azonus_otaru.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:YockeyT\" title=\"User:YockeyT\">YockeyT</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 523395,
+      "source": "https://commons.wikimedia.org/wiki/File:Korean_fishes_Jordan_and_Metz_1913_(Plate_08).jpg",
+      "author": "David Starr Jordan and Charles William Metz",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 749107,
+      "source": "https://commons.wikimedia.org/wiki/File:%E3%83%9B%E3%83%83%E3%82%B1%E9%96%8B%E3%81%8D.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%E4%B8%AD%E5%8E%9F%E3%81%82%E3%82%8A2.45&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:中原あり2.45 (page does not exist)\">中原あり2.45</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

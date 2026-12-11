@@ -1,0 +1,33 @@
+{
+  "fish": "Минтай охотский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 62703,
+      "source": "https://commons.wikimedia.org/wiki/File:Walleye_pollock.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/National_Oceanic_and_Atmospheric_Administration\" title=\"National Oceanic and Atmospheric Administration\">National Oceanic and Atmospheric Administration</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.png",
+      "bytes": 29984,
+      "source": "https://commons.wikimedia.org/wiki/File:Theragra_chalcogramma.png",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 107928,
+      "source": "https://commons.wikimedia.org/wiki/File:Alaska_pollock_2.jpg",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.png",
+      "bytes": 195525,
+      "source": "https://commons.wikimedia.org/wiki/File:Pollachus_chalcogrammus.png",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q20890047\" class=\"extiw\" title=\"d:Q20890047\"><span title=\"American artist\">H. L. Todd</span></a></bdi>",
+      "license": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Бестер",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 328972,
+      "source": "https://commons.wikimedia.org/wiki/File:Cymbidium_Clarisse_Austin_%27Best_Pink%27_Flowers_2000px.JPG",
+      "author": "Photo by and (c)2008 Derek Ramsey (<a href=\"https://en.wikipedia.org/wiki/User:Ram-Man\" class=\"extiw\" title=\"en:User:Ram-Man\">Ram-Man</a>)",
+      "license": "GFDL 1.2"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 172783,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D1%81%D1%82%D0%B5%D1%80_(Huso_huso_%C3%97_Acipenser_ruthenus).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:A._C._Tatarinov\" title=\"User:A. C. Tatarinov\">A. C. Tatarinov</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 542853,
+      "source": "https://commons.wikimedia.org/wiki/File:Tajines_in_a_pottery_shop_in_Morocco.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Eb0la\" title=\"User:Eb0la\">Jafri Ali</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 671984,
+      "source": "https://commons.wikimedia.org/wiki/File:Galaxy_195201.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q131624408\" class=\"extiw\" title=\"d:Q131624408\"><span title=\"American illustrator\">Don Sibley</span></a></bdi>",
+      "license": "Public domain"
+    }
+  ]
+}

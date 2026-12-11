@@ -1,0 +1,26 @@
+{
+  "waterbody": "Фрейзер",
+  "credits": [
+    {
+      "file": "photo_7300.jpg",
+      "bytes": 268637,
+      "source": "https://commons.wikimedia.org/wiki/File:FraserRiverPanorama.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/User:Mimigu\" class=\"extiw\" title=\"wikipedia:User:Mimigu\">Mimigu</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_7301.jpg",
+      "bytes": 1859398,
+      "source": "https://commons.wikimedia.org/wiki/File:Nobel_Laureates_0831_(30679371333).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/97469566@N00\">Bengt Nyman</a> from Vaxholm, Sweden",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_7302.jpg",
+      "bytes": 962117,
+      "source": "https://commons.wikimedia.org/wiki/File:Nobel_Laureates_7327_(30647283454).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/97469566@N00\">Bengt Nyman</a> from Vaxholm, Sweden",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

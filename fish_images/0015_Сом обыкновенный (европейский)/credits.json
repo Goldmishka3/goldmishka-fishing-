@@ -1,0 +1,33 @@
+{
+  "fish": "Сом обыкновенный (европейский)",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 333691,
+      "source": "https://commons.wikimedia.org/wiki/File:Silurus_glanis_white.JPG",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/cs:Wikipedista:Reaperman\" class=\"extiw\" title=\"w:cs:Wikipedista:Reaperman\">Reaperman</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 244760,
+      "source": "https://commons.wikimedia.org/wiki/File:Silurus_glanis_(Wels).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Cymothoa_exigua\" title=\"User:Cymothoa exigua\">Cymothoa exigua</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 186715,
+      "source": "https://commons.wikimedia.org/wiki/File:Silurus_glanis_01.jpg",
+      "author": "Dieter Florian (To contact the author, ask the <a href=\"//commons.wikimedia.org/wiki/User:TinoStrauss\" title=\"User:TinoStrauss\">uploader</a> or take a look at <a rel=\"nofollow\" class=\"external text\" href=\"http://tauchshop-florian.de\">tauchshop-florian.de</a>.)",
+      "license": "CC BY-SA 3.0 de"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 198872,
+      "source": "https://commons.wikimedia.org/wiki/File:Silurus_glanis_02.jpg",
+      "author": "Dieter Florian (To contact the author, ask the <a href=\"//commons.wikimedia.org/wiki/User:TinoStrauss\" title=\"User:TinoStrauss\">uploader</a> or take a look at <a rel=\"nofollow\" class=\"external text\" href=\"https://tauchshop-florian.de\">tauchshop-florian.de</a>.)",
+      "license": "CC BY-SA 3.0 de"
+    }
+  ]
+}

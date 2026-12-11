@@ -1,0 +1,33 @@
+{
+  "fish": "Марлин синий",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 162529,
+      "source": "https://commons.wikimedia.org/wiki/File:Makaira_nigricans_meat.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:ZeWrestler\" title=\"User:ZeWrestler\">ZeWrestler</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 180915,
+      "source": "https://commons.wikimedia.org/wiki/File:Atlantic_blue_marlin.jpg",
+      "author": "NOAA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.png",
+      "bytes": 185038,
+      "source": "https://commons.wikimedia.org/wiki/File:Makaira_nigricans_Range_Map.png",
+      "author": "Connormah",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 299521,
+      "source": "https://commons.wikimedia.org/wiki/File:Hal_-_Makaira_nigricans_-_1.jpg",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

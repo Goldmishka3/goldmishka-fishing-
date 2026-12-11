@@ -1,0 +1,33 @@
+{
+  "fish": "Верховка",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 115930,
+      "source": "https://commons.wikimedia.org/wiki/File:Leucaspius_delineatus_juvenile.jpg",
+      "author": "Piet Spaans",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 300342,
+      "source": "https://commons.wikimedia.org/wiki/File:LeucaspiusDelineatusMale.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Viridiflavus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Viridiflavus (page does not exist)\">Viridiflavus</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 104497,
+      "source": "https://commons.wikimedia.org/wiki/File:Leucaspius_delineatus_Prague_Vltava_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 103675,
+      "source": "https://commons.wikimedia.org/wiki/File:Leucaspius_delineatus_Prague_Vltava_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "fish": "Бычок-мартовик",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 342321,
+      "source": "https://commons.wikimedia.org/wiki/File:Toad_goby_from_Gelendzhik,_Caucasus.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 281922,
+      "source": "https://commons.wikimedia.org/wiki/File:Toad_goby_from_Gelendzhik,_Caucasus_(cropped).jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

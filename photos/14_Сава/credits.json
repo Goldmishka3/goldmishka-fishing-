@@ -1,0 +1,26 @@
+{
+  "waterbody": "Сава",
+  "credits": [
+    {
+      "file": "photo_1300.jpg",
+      "bytes": 539315,
+      "source": "https://commons.wikimedia.org/wiki/File:Piazza_di_sava_completa.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Livioandronico2013\" title=\"User:Livioandronico2013\">Livioandronico2013</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_1301.jpg",
+      "bytes": 431271,
+      "source": "https://commons.wikimedia.org/wiki/File:Ada_Bridge_pylon_(Sava_river,_Belgrade).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1302.jpg",
+      "bytes": 1415998,
+      "source": "https://commons.wikimedia.org/wiki/File:Sava_river_in_Slovenia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Viktar_Palstsiuk\" class=\"mw-redirect\" title=\"User:Viktar Palstsiuk\">Viktar Palstsiuk</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

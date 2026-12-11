@@ -1,0 +1,26 @@
+{
+  "waterbody": "Битюг",
+  "credits": [
+    {
+      "file": "photo_1200.jpg",
+      "bytes": 859488,
+      "source": "https://commons.wikimedia.org/wiki/File:Bityug_u.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Frost_voronezh&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Frost voronezh (page does not exist)\">Frost voronezh</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_1201.jpg",
+      "bytes": 452440,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%94-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%91%D0%B8%D1%82%D1%8E%D0%B3-%D1%8D%D0%BB%D0%B5%D0%B2%D0%B0%D1%82%D0%BE%D1%80.jpg",
+      "author": "Липунов Г.А.",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_1202.jpg",
+      "bytes": 422805,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%94-%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%91%D0%B8%D1%82%D1%8E%D0%B3.jpg",
+      "author": "Липунов Г.А.",
+      "license": "CC0"
+    }
+  ]
+}

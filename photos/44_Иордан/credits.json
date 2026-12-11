@@ -1,0 +1,26 @@
+{
+  "waterbody": "Иордан",
+  "credits": [
+    {
+      "file": "photo_4300.jpg",
+      "bytes": 1964087,
+      "source": "https://commons.wikimedia.org/wiki/File:Piero,_battesimo_di_cristo_04.jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Piero_della_Francesca\" class=\"extiw\" title=\"w:en:Piero della Francesca\"><span title=\"Italian painter and mathematician (c. 1416–1492)\">Piero della Francesca</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4301.jpg",
+      "bytes": 1228847,
+      "source": "https://commons.wikimedia.org/wiki/File:Guido_Reni_-_The_Baptism_of_Christ_-_Google_Art_Project.jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Guido_Reni\" class=\"extiw\" title=\"w:en:Guido Reni\"><span title=\"Bolognese painter (1575–1642)\">Guido Reni</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4302.jpg",
+      "bytes": 808470,
+      "source": "https://commons.wikimedia.org/wiki/File:Jordan_River_(5418351509).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/79366282@N00\">Bill Rice</a> from Flat Rock, MI, USA",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

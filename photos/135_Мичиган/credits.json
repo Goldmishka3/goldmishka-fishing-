@@ -1,0 +1,26 @@
+{
+  "waterbody": "Мичиган",
+  "credits": [
+    {
+      "file": "photo_13400.jpg",
+      "bytes": 317197,
+      "source": "https://commons.wikimedia.org/wiki/File:Gfp-michigan-fort-wilkens-state-park-mess-hall.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.goodfreephotos.com\">Yinan Chen</a>",
+      "license": "Public Domain"
+    },
+    {
+      "file": "photo_13401.jpg",
+      "bytes": 590418,
+      "source": "https://commons.wikimedia.org/wiki/File:Gfp-michigan-twin-lakes-state-park-boat-looking-out-into-the-lake.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"http://www.goodfreephotos.com\">Yinan Chen</a>",
+      "license": "Public Domain"
+    },
+    {
+      "file": "photo_13402.jpg",
+      "bytes": 3014440,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Michigan_in_true_color.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/NASA\" title=\"NASA\">Earth Science and Remote Sensing Unit, NASA Johnson Space Center</a>, ISS Expedition 60",
+      "license": "Public domain"
+    }
+  ]
+}

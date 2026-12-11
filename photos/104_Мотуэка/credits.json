@@ -1,0 +1,26 @@
+{
+  "waterbody": "Мотуэка",
+  "credits": [
+    {
+      "file": "photo_10300.jpg",
+      "bytes": 734876,
+      "source": "https://commons.wikimedia.org/wiki/File:New_Zealand,_Top_of_the_South_Island_(Nelson),_Skydiving.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/34120957@N04\">Alex Proimos</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_10301.jpg",
+      "bytes": 504587,
+      "source": "https://commons.wikimedia.org/wiki/File:St_Pierre_Chanel_church,_Motueka_057.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Schwede66\" title=\"User:Schwede66\">Schwede66</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_10302.jpg",
+      "bytes": 466147,
+      "source": "https://commons.wikimedia.org/wiki/File:Motueka_Island_04.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Tournasol7\" title=\"User:Tournasol7\">Krzysztof Golik</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

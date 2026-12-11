@@ -1,0 +1,26 @@
+{
+  "waterbody": "Эдвард",
+  "credits": [
+    {
+      "file": "photo_13100.jpg",
+      "bytes": 772484,
+      "source": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_1933-2.jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Anders_Beer_Wilse\" class=\"extiw\" title=\"w:en:Anders Beer Wilse\"><span title=\"Norwegian photographer (1865–1949)\">Anders Beer Wilse</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_13101.jpg",
+      "bytes": 2107477,
+      "source": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Madonna_(1894-1895).jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Edvard_Munch\" class=\"extiw\" title=\"w:en:Edvard Munch\"><span title=\"Norwegian painter (1863–1944)\">Edvard Munch</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_13102.jpg",
+      "bytes": 1706270,
+      "source": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Madonna_-_Google_Art_Project.jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Edvard_Munch\" class=\"extiw\" title=\"w:en:Edvard Munch\"><span title=\"Norwegian painter (1863–1944)\">Edvard Munch</span></a></bdi>",
+      "license": "Public domain"
+    }
+  ]
+}

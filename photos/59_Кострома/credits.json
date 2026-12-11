@@ -1,0 +1,26 @@
+{
+  "waterbody": "Кострома",
+  "credits": [
+    {
+      "file": "photo_5800.jpg",
+      "bytes": 453284,
+      "source": "https://commons.wikimedia.org/wiki/File:Ipatiev02.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_5801.jpg",
+      "bytes": 637910,
+      "source": "https://commons.wikimedia.org/wiki/File:Kostroma_Kostroma_River_IMG_0679_1725.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_5802.jpg",
+      "bytes": 557469,
+      "source": "https://commons.wikimedia.org/wiki/File:Kostroma_Kostroma_River_Road_bridge_IMG_0684_1725.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alexxx1979\" title=\"User:Alexxx1979\">Alexxx1979</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

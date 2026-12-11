@@ -1,0 +1,26 @@
+{
+  "waterbody": "Межа",
+  "credits": [
+    {
+      "file": "photo_30300.jpg",
+      "bytes": 464447,
+      "source": "https://commons.wikimedia.org/wiki/File:Finnish_border_sign_Kilpisjarvi.JPG",
+      "author": "Matthew Ross (<a href=\"//commons.wikimedia.org/w/index.php?title=User:Matthewross&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Matthewross (page does not exist)\">Matthewross</a>)",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_30301.jpg",
+      "bytes": 475382,
+      "source": "https://commons.wikimedia.org/wiki/File:Border_Austria-Czech_Republic_(Schrattenberg_-_Valtice).JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Pudelek\" title=\"User:Pudelek\">Pudelek</a> (Marcin Szala)",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_30302.jpg",
+      "bytes": 783060,
+      "source": "https://commons.wikimedia.org/wiki/File:Infinity_Edge_Pool,_Mauritius.JPG",
+      "author": "<bdi>Martin Falbisoner</bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

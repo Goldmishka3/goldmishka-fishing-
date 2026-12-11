@@ -1,0 +1,26 @@
+{
+  "waterbody": "Эльба",
+  "credits": [
+    {
+      "file": "photo_800.jpg",
+      "bytes": 873584,
+      "source": "https://commons.wikimedia.org/wiki/File:Labe_udoli.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Che\" title=\"User:Che\">che</a>",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_801.jpg",
+      "bytes": 764379,
+      "source": "https://commons.wikimedia.org/wiki/File:Elbe_in_Saxon_Switzerland.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Pudelek\" title=\"User:Pudelek\">Pudelek</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_802.jpg",
+      "bytes": 698153,
+      "source": "https://commons.wikimedia.org/wiki/File:Elbe_estuary_(elbe-estuary).jpg",
+      "author": "European Union , Copernicus Sentinel-2 imagery",
+      "license": "Attribution"
+    }
+  ]
+}

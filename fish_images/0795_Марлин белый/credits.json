@@ -1,0 +1,33 @@
+{
+  "fish": "Марлин белый",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 112064,
+      "source": "https://commons.wikimedia.org/wiki/File:Tetrapturus_albidus.jpg",
+      "author": "",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 153054,
+      "source": "https://commons.wikimedia.org/wiki/File:White_Marlin_in_North_Carolina_1394318584.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/9765210@N03\">dominic sherony</a>",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_3.jpeg",
+      "bytes": 128281,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_50976_Spear-Fish.jpeg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:George_Brown_Goode\" class=\"extiw\" title=\"w:en:George Brown Goode\"><span title=\"American ichthyologist (1851-1896)\">George Brown Goode</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 254579,
+      "source": "https://commons.wikimedia.org/wiki/File:White_Marlin_in_North_Carolina_1394318584_cropped.jpg",
+      "author": "Remove \"cropped\" from file name and see original file",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Кимжа",
+  "credits": [
+    {
+      "file": "photo_30400.jpg",
+      "bytes": 286896,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%A0_%D0%9A%D0%B8%D0%BC%D0%B6%D0%B0_%D1%86%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%A4%D0%BE%D1%82%D0%BE_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%A0%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Фото Алексей Романов (page does not exist)\">Фото Алексей Романов</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_30401.jpg",
+      "bytes": 630507,
+      "source": "https://commons.wikimedia.org/wiki/File:Kimzha_river.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Engine9&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Engine9 (page does not exist)\">Engine9</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_30402.jpg",
+      "bytes": 893598,
+      "source": "https://commons.wikimedia.org/wiki/File:The_village_of_Kimzha.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Engine9&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Engine9 (page does not exist)\">Engine9</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

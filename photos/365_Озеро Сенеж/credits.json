@@ -1,0 +1,26 @@
+{
+  "waterbody": "Озеро Сенеж",
+  "credits": [
+    {
+      "file": "photo_36400.jpg",
+      "bytes": 348107,
+      "source": "https://commons.wikimedia.org/wiki/File:Senezh_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161011235846/http://www.panoramio.com/user/462847?with_photo_id=2210343\">Vadim Manuylov</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_36401.jpg",
+      "bytes": 782891,
+      "source": "https://commons.wikimedia.org/wiki/File:At_Senezh_lake_-_%D0%A3_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0_%D0%A1%D0%B5%D0%BD%D0%B5%D0%B6_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161009222633/http://www.panoramio.com/user/462847?with_photo_id=2210364\">Vadim Manuylov</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_36402.jpg",
+      "bytes": 761831,
+      "source": "https://commons.wikimedia.org/wiki/File:Senezh_platform.jpg",
+      "author": "Чудаков А.И.",
+      "license": "GFDL"
+    }
+  ]
+}

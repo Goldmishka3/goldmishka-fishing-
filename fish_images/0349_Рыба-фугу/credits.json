@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-фугу",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 345655,
+      "source": "https://commons.wikimedia.org/wiki/File:Fugu.Tsukiji.CR.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Chris_73\" title=\"User:Chris 73\">Chris 73</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 169468,
+      "source": "https://commons.wikimedia.org/wiki/File:Fugu_sashimi.jpg",
+      "author": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/ja:User:Suguri_F\" class=\"extiw\" title=\"w:ja:User:Suguri F\">Suguri F</a> at <a href=\"https://en.wikipedia.org/wiki/ja:\" class=\"extiw\" title=\"w:ja:\">Japanese Wikipedia</a>.",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 450864,
+      "source": "https://commons.wikimedia.org/wiki/File:Fugu_and_lamb_restaurant.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Syced\" title=\"User:Syced\">Syced</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 433624,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%8B%D0%B1%D0%B0_%D0%A4%D1%83%D0%B3%D1%83_%D0%B2_%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC%D0%B5_%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD%D0%B0%D1%80%D0%B8%D1%83%D0%BC%D0%B0_%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Eraevsky\" title=\"User:Eraevsky\">Eraevsky</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

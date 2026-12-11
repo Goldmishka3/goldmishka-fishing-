@@ -1,0 +1,26 @@
+{
+  "waterbody": "Бердь",
+  "credits": [
+    {
+      "file": "photo_27600.jpg",
+      "bytes": 548805,
+      "source": "https://commons.wikimedia.org/wiki/File:Berd_city.jpg",
+      "author": "12345",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_27601.jpg",
+      "bytes": 889979,
+      "source": "https://commons.wikimedia.org/wiki/File:Lori_Berd,_Armenia,_2016-09-30,_DD_63-65_HDR.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_27602.jpg",
+      "bytes": 952624,
+      "source": "https://commons.wikimedia.org/wiki/File:Lori_Berd,_Armenia,_2016-09-30,_DD_69.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

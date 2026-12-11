@@ -1,0 +1,33 @@
+{
+  "fish": "Пикша",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 163966,
+      "source": "https://commons.wikimedia.org/wiki/File:Melanogrammus_aeglefinus.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q20890047\" class=\"extiw\" title=\"d:Q20890047\"><span title=\"American artist\">H. L. Todd</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 161282,
+      "source": "https://commons.wikimedia.org/wiki/File:Haddock,_Boston_Aquarium.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Stevenj\" title=\"User:Stevenj\">Steven G. Johnson</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.png",
+      "bytes": 43357,
+      "source": "https://commons.wikimedia.org/wiki/File:Melanogrammus_aeglefinus.png",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpeg",
+      "bytes": 565549,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_45882_Haddock_Fishery.jpeg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Henry_Wood_Elliott\" class=\"extiw\" title=\"w:en:Henry Wood Elliott\"><span title=\"American artist (1846-1930)\">Henry Wood Elliott</span></a></bdi>",
+      "license": "Public domain"
+    }
+  ]
+}

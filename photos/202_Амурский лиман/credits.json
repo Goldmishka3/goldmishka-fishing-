@@ -1,0 +1,19 @@
+{
+  "waterbody": "Амурский лиман",
+  "credits": [
+    {
+      "file": "photo_20100.jpg",
+      "bytes": 941081,
+      "source": "https://commons.wikimedia.org/wiki/File:CEM-44-La-Chine-la-Tartarie-Chinoise-et-le-Thibet-1734-Amur-2572.jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jean-Baptiste_Bourguignon_d%27Anville\" class=\"extiw\" title=\"w:en:Jean-Baptiste Bourguignon d'Anville\"><span title=\"French cartographer and geographer (1697–1782)\">Jean Baptiste Bourguignon d'Anville</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_20101.jpg",
+      "bytes": 380156,
+      "source": "https://commons.wikimedia.org/wiki/File:Smoke_and_Sediment_in_Russia%27s_Far_East_(MODIS).jpg",
+      "author": "MODIS Land Rapid Response Team, NASA GSFC",
+      "license": "Public domain"
+    }
+  ]
+}

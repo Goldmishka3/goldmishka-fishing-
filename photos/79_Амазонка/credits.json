@@ -1,0 +1,26 @@
+{
+  "waterbody": "Амазонка",
+  "credits": [
+    {
+      "file": "photo_7800.jpg",
+      "bytes": 594592,
+      "source": "https://commons.wikimedia.org/wiki/File:Turquoise-fronted_amazon_(Amazona_aestiva)_head.JPG",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q54800218\" class=\"extiw\" title=\"d:Q54800218\"><span title=\"Scottish wildlife photographer\">Charles J. Sharp</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_7801.jpg",
+      "bytes": 1170396,
+      "source": "https://commons.wikimedia.org/wiki/File:Day_1_Tower_Seattle_WA_Jan_17.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Adamajreynolds&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Adamajreynolds (page does not exist)\">Adamajreynolds</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_7802.jpg",
+      "bytes": 431398,
+      "source": "https://commons.wikimedia.org/wiki/File:2022.07.04_Coach_carrying_Amazon_employees,_Tomaszow_Mazowiecki,_Poland.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:WrS.tm.pl\" title=\"User:WrS.tm.pl\">WrS.tm.pl</a>",
+      "license": "Public domain"
+    }
+  ]
+}

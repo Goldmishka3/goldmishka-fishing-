@@ -1,0 +1,26 @@
+{
+  "waterbody": "Вилюй",
+  "credits": [
+    {
+      "file": "photo_9200.jpg",
+      "bytes": 534957,
+      "source": "https://commons.wikimedia.org/wiki/File:Vilyuy_River.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Staselnik\" title=\"User:Staselnik\">Staselnik</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_9201.jpg",
+      "bytes": 393224,
+      "source": "https://commons.wikimedia.org/wiki/File:Vilyuy_River..jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Staselnik\" title=\"User:Staselnik\">Staselnik</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_9202.jpg",
+      "bytes": 234584,
+      "source": "https://commons.wikimedia.org/wiki/File:Vilyuy_Hydroelectric_Stations_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Staselnik\" title=\"User:Staselnik\">Staselnik</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

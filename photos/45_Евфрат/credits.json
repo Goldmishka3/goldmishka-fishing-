@@ -1,0 +1,19 @@
+{
+  "waterbody": "Евфрат",
+  "credits": [
+    {
+      "file": "photo_4400.jpg",
+      "bytes": 618705,
+      "source": "https://commons.wikimedia.org/wiki/File:Boat_on_Euphrates.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Christiaan\" title=\"User:Christiaan\">Christiaan Briggs</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4401.jpg",
+      "bytes": 755881,
+      "source": "https://commons.wikimedia.org/wiki/File:F%C4%B1rat_River_Gaziantep.IMG_1474.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:YG01&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:YG01 (page does not exist)\">YG01</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

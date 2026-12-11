@@ -1,0 +1,26 @@
+{
+  "waterbody": "Дунай",
+  "credits": [
+    {
+      "file": "photo_0.jpg",
+      "bytes": 273129,
+      "source": "https://commons.wikimedia.org/wiki/File:Danube_in_Ritopek,_Serbia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lo%C5%A1mi\" title=\"User:Lošmi\">Lošmi</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_1.jpg",
+      "bytes": 527168,
+      "source": "https://commons.wikimedia.org/wiki/File:D%C3%BCrnstein_Panorama_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Uoaei1\" title=\"User:Uoaei1\">Uoaei1</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 689125,
+      "source": "https://commons.wikimedia.org/wiki/File:Ruine_Aggstein_20180527.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Uoaei1\" title=\"User:Uoaei1\">Uoaei1</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

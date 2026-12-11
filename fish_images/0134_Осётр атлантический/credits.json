@@ -1,0 +1,33 @@
+{
+  "fish": "Осётр атлантический",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 267901,
+      "source": "https://commons.wikimedia.org/wiki/File:St%C3%B6r_-_Sturgeon.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/25733107@N04\">Aah-Yeah</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 239745,
+      "source": "https://commons.wikimedia.org/wiki/File:Acipenser_sturio_1879.jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alexander_Francis_Lydon\" class=\"extiw\" title=\"w:en:Alexander Francis Lydon\"><span title=\"British artist (1836-1917)\">Alexander Francis Lydon</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpeg",
+      "bytes": 417069,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_37876_Acipenser_sturio_Ventral_view_of_female.jpeg",
+      "author": "John A. Ryder",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.png",
+      "bytes": 404770,
+      "source": "https://commons.wikimedia.org/wiki/File:Acipenser_sturio_tags_added.png",
+      "author": "Krüger",
+      "license": "Public domain"
+    }
+  ]
+}

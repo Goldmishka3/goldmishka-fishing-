@@ -1,0 +1,26 @@
+{
+  "waterbody": "Сатис",
+  "credits": [
+    {
+      "file": "photo_3100.jpg",
+      "bytes": 410494,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D1%80%D0%B5%D0%B3_%D1%80%D0%B5%D0%BA%D0%B8_%D0%A1%D0%B0%D1%82%D0%B8%D1%81_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161013202030/http://www.panoramio.com/user/3575881?with_photo_id=25948659\">Николай Распопов</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_3101.jpg",
+      "bytes": 556290,
+      "source": "https://commons.wikimedia.org/wiki/File:Satis_River_geese.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:KPA32&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:KPA32 (page does not exist)\">KPA32</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3102.jpg",
+      "bytes": 820321,
+      "source": "https://commons.wikimedia.org/wiki/File:Reka-Satis-v-Sarove.jpg",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

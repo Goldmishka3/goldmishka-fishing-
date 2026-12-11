@@ -1,0 +1,26 @@
+{
+  "waterbody": "Финский залив",
+  "credits": [
+    {
+      "file": "photo_19300.png",
+      "bytes": 2992455,
+      "source": "https://commons.wikimedia.org/wiki/File:Gulf_of_Finland_NLT_Landsat7.png",
+      "author": "NASA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_19301.jpg",
+      "bytes": 617851,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BB%D0%B8%D0%B2.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ljubimaja_Muza&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ljubimaja Muza (page does not exist)\">Ljubimaja Muza</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_19302.jpg",
+      "bytes": 557963,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BB%D0%B8%D0%B2_-_The_Gulf_of_Finland_-_Suomenlahti_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161014034031/http://www.panoramio.com/user/2095069?with_photo_id=28797729\">Andrew Zorin</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

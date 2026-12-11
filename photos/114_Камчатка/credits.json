@@ -1,0 +1,26 @@
+{
+  "waterbody": "Камчатка",
+  "credits": [
+    {
+      "file": "photo_11300.jpg",
+      "bytes": 1132533,
+      "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Peninsula.jpg",
+      "author": "Jeff Schmaltz",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_11301.jpg",
+      "bytes": 836150,
+      "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Rftblr\" title=\"User:Rftblr\">Robert F. Tobler</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_11302.png",
+      "bytes": 1005080,
+      "source": "https://commons.wikimedia.org/wiki/File:Tolbachik_volcano_1975_cone_pano_Kamchatka_on_2015-07-28.png",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Rftblr\" title=\"User:Rftblr\">Robert F. Tobler</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

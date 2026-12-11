@@ -1,0 +1,33 @@
+{
+  "fish": "Тунец длиннопёрый",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 80620,
+      "source": "https://commons.wikimedia.org/wiki/File:Thunnus_alalunga.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Pvmoutside\" title=\"User:Pvmoutside\">User:Pvmoutside</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 112598,
+      "source": "https://commons.wikimedia.org/wiki/File:Thunnus_alalunga_Ford.jpg",
+      "author": "G. H. Ford",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.png",
+      "bytes": 39065,
+      "source": "https://commons.wikimedia.org/wiki/File:Thunnus_alalunga.png",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 54418,
+      "source": "https://commons.wikimedia.org/wiki/File:Thunnus_alalunga_Turkey.JPG",
+      "author": "Thunnus alalunga",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

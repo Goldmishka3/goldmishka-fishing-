@@ -1,0 +1,33 @@
+{
+  "fish": "Камбала-ёрш",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 236576,
+      "source": "https://commons.wikimedia.org/wiki/File:Gymnocephalus_cernuus_P%C3%A4rnu_River_Estonia_2010-01-06.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Tiithunt\" title=\"User:Tiithunt\">Tiit Hunt</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 662195,
+      "source": "https://commons.wikimedia.org/wiki/File:Fresco_with_CoA_of_Pope_Pius_VII.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Livioandronico2013\" title=\"User:Livioandronico2013\">Livioandronico2013</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpeg",
+      "bytes": 102872,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_36069_Acerina_Vulgaris_(the_Ruffle).jpeg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Sir_William_Jardine,_7th_Baronet\" class=\"extiw\" title=\"w:en:Sir William Jardine, 7th Baronet\"><span title=\"Scottish ornithologist and naturalist (1800–1874)\">Sir William Jardine, 7th Baronet</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 332732,
+      "source": "https://commons.wikimedia.org/wiki/File:Unsere_S%C3%BC%C3%9Fwasserfische_(Tafel_8)_(6103142132).jpg",
+      "author": "Walter, Emil",
+      "license": "Public domain"
+    }
+  ]
+}

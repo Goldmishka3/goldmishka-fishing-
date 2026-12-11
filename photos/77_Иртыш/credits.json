@@ -1,0 +1,26 @@
+{
+  "waterbody": "Иртыш",
+  "credits": [
+    {
+      "file": "photo_7600.jpg",
+      "bytes": 660332,
+      "source": "https://commons.wikimedia.org/wiki/File:Irtish_v_Omsk.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_7601.jpg",
+      "bytes": 504328,
+      "source": "https://commons.wikimedia.org/wiki/File:FC_Irtysh_beats_Ordabasi,_2009_at_Tsentralny_stadium.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Zac_allan\" class=\"mw-redirect\" title=\"User:Zac allan\">Zac allan</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Zac_allan\" class=\"mw-redirect\" title=\"User talk:Zac allan\"><span class=\"signature-talk\">talk</span></a>)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_7602.jpg",
+      "bytes": 469649,
+      "source": "https://commons.wikimedia.org/wiki/File:Salix_alba_forest_at_the_sunset_by_Ertis_river_in_Semey_Ormany.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ruslan_Kastani\" title=\"User:Ruslan Kastani\">Ruslan Kastani</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Налим обский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 30713,
+      "source": "https://commons.wikimedia.org/wiki/File:Lota_lota_Hungary.jpg",
+      "author": "Harka, Akos",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 276101,
+      "source": "https://commons.wikimedia.org/wiki/File:Lota_Puerto.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Pabloheo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Pabloheo (page does not exist)\">Pablo Hernández Ormeño</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 251059,
+      "source": "https://commons.wikimedia.org/wiki/File:Stamp_of_Ukraine_s1792_Lota_lota.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Roysma\" title=\"User:Roysma\">Roysma</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 97225,
+      "source": "https://commons.wikimedia.org/wiki/File:Burbot_(Lota_lota)_(52880431837).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/51986662@N05\">USFWS Mountain-Prairie</a>",
+      "license": "Public domain"
+    }
+  ]
+}

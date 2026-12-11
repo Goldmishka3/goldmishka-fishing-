@@ -1,0 +1,33 @@
+{
+  "fish": "Толстолобик белый",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 164489,
+      "source": "https://commons.wikimedia.org/wiki/File:Image-Hypophthalmichthys_molitrix_03.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:TinoStrauss\" title=\"User:TinoStrauss\">Tino Strauss</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 103825,
+      "source": "https://commons.wikimedia.org/wiki/File:Hypophthalmichthys_molitrix_adult.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Tdk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Tdk (page does not exist)\">user:Tdk</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 297394,
+      "source": "https://commons.wikimedia.org/wiki/File:Hypophthalmichthys_molitrix_(2).jpg",
+      "author": "<a href=\"https://cs.wikipedia.org/wiki/User:Dezidor\" class=\"extiw\" title=\"cs:User:Dezidor\">Dezidor</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 84352,
+      "source": "https://commons.wikimedia.org/wiki/File:Hypophthalmichthys_molitrix_Hungary.jpg",
+      "author": "Harka Akos",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Сом пирарара",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 165194,
+      "source": "https://commons.wikimedia.org/wiki/File:Phractocephalus_hemioliopterus_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Stan_Shebs\" title=\"User:Stan Shebs\">Stan Shebs</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 239400,
+      "source": "https://commons.wikimedia.org/wiki/File:Phractocephalus_hemioliopterus-Dixi.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Dixi&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Dixi (page does not exist)\">Monika Betley</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 230582,
+      "source": "https://commons.wikimedia.org/wiki/File:Phractocephalus_hemioliopterus.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/amerune/\">Maureen (amerune)</a> from Buffalo, USA",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 296343,
+      "source": "https://commons.wikimedia.org/wiki/File:Phractocephalus_hemioliopterus_(Tiergarten_Schonbrunn).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bwag\" title=\"User:Bwag\">C.Stadler/Bwag</a>",
+      "license": "CC BY-SA 3.0 at"
+    }
+  ]
+}

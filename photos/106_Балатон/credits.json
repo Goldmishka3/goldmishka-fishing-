@@ -1,0 +1,26 @@
+{
+  "waterbody": "Балатон",
+  "credits": [
+    {
+      "file": "photo_10500.jpg",
+      "bytes": 164211,
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Lake_Balaton_from_Si%C3%B3fok._2009.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Gothika\" title=\"User:Gothika\">Gothika</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_10501.jpg",
+      "bytes": 233392,
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Lake_Balaton_from_Si%C3%B3fok_2010.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Gothika\" title=\"User:Gothika\">Gothika</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_10502.jpg",
+      "bytes": 283024,
+      "source": "https://commons.wikimedia.org/wiki/File:Balaton_with_moon.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Cherfolio&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Cherfolio (page does not exist)\">Cherfolio</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

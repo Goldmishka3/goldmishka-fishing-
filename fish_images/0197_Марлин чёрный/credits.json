@@ -1,0 +1,33 @@
+{
+  "fish": "Марлин чёрный",
+  "credits": [
+    {
+      "file": "photo_1.gif",
+      "bytes": 12614,
+      "source": "https://commons.wikimedia.org/wiki/File:Maind_u0.gif",
+      "author": "",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 214810,
+      "source": "https://commons.wikimedia.org/wiki/File:Istiompax_indica_(Cuvier,_1832)_(AM_MA36484-33).jpg",
+      "author": "<div class=\"fn value\"> Tom Trnski</div>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 128629,
+      "source": "https://commons.wikimedia.org/wiki/File:Taxidermied_Black_marlin_(Istiompax_indica),_Lee_Kong_Chian_Natural_History_Museum_(103710).jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28709819\" class=\"extiw\" title=\"d:Q28709819\"><span title=\"Bangladeshi graphic artist and writer\">Moheen Reeyad</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 804642,
+      "source": "https://commons.wikimedia.org/wiki/File:Istiompax_indica.jpg",
+      "author": "jamesh111",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

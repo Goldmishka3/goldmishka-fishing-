@@ -1,0 +1,33 @@
+{
+  "fish": "Кузовок",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 408471,
+      "source": "https://commons.wikimedia.org/wiki/File:Ostracion_cubicus.JPG",
+      "author": "J. Petersen",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 186833,
+      "source": "https://commons.wikimedia.org/wiki/File:Kofferfisch_(Ostracion_cubicus)_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Norbert_Potensky&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Norbert Potensky (page does not exist)\">Norbert Potensky</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 379569,
+      "source": "https://commons.wikimedia.org/wiki/File:Kofferfisch,_Ostracion_cubicus,%D1%80%D1%8B%D0%B1%D0%B0-%D0%BA%D1%83%D0%B7%D0%BE%D0%B2%D0%BE%D0%BA.DSCF0905OB.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kora27\" title=\"User:Kora27\">Kora27</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 274975,
+      "source": "https://commons.wikimedia.org/wiki/File:Kofferfisch,_Ostracion_cubicus,%D1%80%D1%8B%D0%B1%D0%B0-%D0%BA%D1%83%D0%B7%D0%BE%D0%B2%D0%BE%D0%BA.DSCF0913%D0%92%D0%95.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kora27\" title=\"User:Kora27\">Kora27</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

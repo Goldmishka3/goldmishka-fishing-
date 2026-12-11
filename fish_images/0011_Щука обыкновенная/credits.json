@@ -1,0 +1,26 @@
+{
+  "fish": "Щука обыкновенная",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 275263,
+      "source": "https://commons.wikimedia.org/wiki/File:Hecht.jpg",
+      "author": "",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 255160,
+      "source": "https://commons.wikimedia.org/wiki/File:Esox_Lucius.JPG",
+      "author": "Georg Mittenecker",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 100851,
+      "source": "https://commons.wikimedia.org/wiki/File:Pike_on_a_Spoon.JPG",
+      "author": "Ken Clattenburg",
+      "license": "Public domain"
+    }
+  ]
+}

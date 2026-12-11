@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ильмень",
+  "credits": [
+    {
+      "file": "photo_12300.jpg",
+      "bytes": 602702,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E._%D0%98%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8C_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Miss_milashka&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Miss milashka (page does not exist)\">Miss milashka</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12301.jpg",
+      "bytes": 834707,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E._%D0%98%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8C_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Miss_milashka&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Miss milashka (page does not exist)\">Miss milashka</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12302.jpg",
+      "bytes": 649326,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8C_%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161011041241/http://www.panoramio.com/user/437272?with_photo_id=5297912\">Drainmaster*</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

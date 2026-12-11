@@ -1,0 +1,12 @@
+{
+  "fish": "Рыба-наполеон",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 224758,
+      "source": "https://commons.wikimedia.org/wiki/File:Cheilinus_undulatus_in_Great_Barrier_Reef,_Cairns,_Australia.jpg",
+      "author": "Leonard Low",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

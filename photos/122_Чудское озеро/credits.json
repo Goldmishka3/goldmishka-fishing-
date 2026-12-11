@@ -1,0 +1,26 @@
+{
+  "waterbody": "Чудское озеро",
+  "credits": [
+    {
+      "file": "photo_12100.jpg",
+      "bytes": 655551,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%83%D0%B4%D1%81%D0%BA%D0%BE%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE.jpg",
+      "author": "Витольд Муратов",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_12101.jpg",
+      "bytes": 972137,
+      "source": "https://commons.wikimedia.org/wiki/File:Peipsi_lake_at_Nina_-_%D0%A7%D1%83%D0%B4%D1%81%D0%BA%D0%BE%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161025174429/http://www.panoramio.com/user/1038849?with_photo_id=71533717\">Laima Gūtmane (simka…</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_12102.jpg",
+      "bytes": 810073,
+      "source": "https://commons.wikimedia.org/wiki/File:Peipsi_lake_at_Kallaste_-_%D0%A7%D1%83%D0%B4%D1%81%D0%BA%D0%BE%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%BE_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161024111318/http://www.panoramio.com/user/1038849?with_photo_id=71533736\">Laima Gūtmane (simka…</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Салуин",
+  "credits": [
+    {
+      "file": "photo_5100.jpg",
+      "bytes": 561401,
+      "source": "https://commons.wikimedia.org/wiki/File:Salween_River,_The_Rope_Station_(5710965271).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/61498590@N03\">Museum of Photographic Arts Collections</a>",
+      "license": "No restrictions"
+    },
+    {
+      "file": "photo_5101.jpg",
+      "bytes": 168114,
+      "source": "https://commons.wikimedia.org/wiki/File:Thanlwin_Bridge_seen_from_Bat_Cave.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kallerna\" title=\"User:Kallerna\">kallerna</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_5102.jpg",
+      "bytes": 1521146,
+      "source": "https://commons.wikimedia.org/wiki/File:Myanmar_script_of_Salween_River_Bridge_at_Takownat.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Saosukham\" title=\"User:Saosukham\">Saosukham</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

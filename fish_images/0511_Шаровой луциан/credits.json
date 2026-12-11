@@ -1,0 +1,33 @@
+{
+  "fish": "Шаровой луциан",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 229115,
+      "source": "https://commons.wikimedia.org/wiki/File:Lutjanus_lutjanus.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jnpet\" title=\"User:Jnpet\">Jens Petersen</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 334191,
+      "source": "https://commons.wikimedia.org/wiki/File:Mangrovejack.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/30674396@N00\">Taro Taylor</a> from Sydney, Australia",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 330278,
+      "source": "https://commons.wikimedia.org/wiki/File:Five-lined_snapper_(Lutjanus_quinquelineatus)_(46863118701).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/125265709@N08\">Rickard Zerpe</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 172852,
+      "source": "https://commons.wikimedia.org/wiki/File:Lutjanus_on_white_background.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Filo_g%C3%A8n%27\" title=\"User:Filo gèn'\">Filo gèn'</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Скат-орляк",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 171011,
+      "source": "https://commons.wikimedia.org/wiki/File:Crepuscular_ray_sunset_from_telstra_tower_edit.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Fir0002\" title=\"User:Fir0002\">Fir0002</a>",
+      "license": "GFDL 1.2"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 367691,
+      "source": "https://commons.wikimedia.org/wiki/File:Atlantic_mobula_lisbon.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/48300695@N07\">Patrik Neckman</a> from Stockholm, Sweden",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 375737,
+      "source": "https://commons.wikimedia.org/wiki/File:Gold_ray_dam.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Finetooth\" title=\"User:Finetooth\">Finetooth</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 115580,
+      "source": "https://commons.wikimedia.org/wiki/File:Okinawa_Aquarium.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:JordyMeow\" title=\"User:JordyMeow\">Jordy Meow</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

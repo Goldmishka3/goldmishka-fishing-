@@ -1,0 +1,26 @@
+{
+  "waterbody": "Маккензи",
+  "credits": [
+    {
+      "file": "photo_7200.jpg",
+      "bytes": 1409403,
+      "source": "https://commons.wikimedia.org/wiki/File:Mackenzie_River_and_Mackenzie_Bay.jpg",
+      "author": "NASA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_7201.jpg",
+      "bytes": 732958,
+      "source": "https://commons.wikimedia.org/wiki/File:GSI_Mariner_beached_on_banks_of_the_Mackenzie_River,_Inuvik,_NT.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Daniel_Case\" title=\"User:Daniel Case\">Daniel Case</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_7202.jpg",
+      "bytes": 389361,
+      "source": "https://commons.wikimedia.org/wiki/File:Mackenzie_River_upstream_from_Deh_Cho_Bridge_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ymblanter\" title=\"User:Ymblanter\">Ymblanter</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

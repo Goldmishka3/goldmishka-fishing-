@@ -1,0 +1,26 @@
+{
+  "waterbody": "Курилка",
+  "credits": [
+    {
+      "file": "photo_11800.jpg",
+      "bytes": 440794,
+      "source": "https://commons.wikimedia.org/wiki/File:Smoking_Area_in_Awaji_Service_Area_%E6%B7%A1%E8%B7%AF%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%A8%E3%83%AA%E3%82%A2%E3%81%AE%E5%96%AB%E7%85%99%E3%82%A8%E3%83%AA%E3%82%A2_DSCF3829.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%E6%9D%BE%E5%B2%A1%E6%98%8E%E8%8A%B3\" title=\"User:松岡明芳\">松岡明芳</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_11801.jpg",
+      "bytes": 269390,
+      "source": "https://commons.wikimedia.org/wiki/File:N700_r_smoking_room_01.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Asacyan\" title=\"User:Asacyan\">Asacyan</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_11802.jpg",
+      "bytes": 1226282,
+      "source": "https://commons.wikimedia.org/wiki/File:N700_z_smoking_room_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Asacyan\" title=\"User:Asacyan\">Asacyan</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

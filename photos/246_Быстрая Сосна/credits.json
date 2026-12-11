@@ -1,0 +1,26 @@
+{
+  "waterbody": "Быстрая Сосна",
+  "credits": [
+    {
+      "file": "photo_24500.jpg",
+      "bytes": 602459,
+      "source": "https://commons.wikimedia.org/wiki/File:The_Sosna_River_Livny_07Jul09_2.JPG",
+      "author": "Игорь Феденко",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_24501.jpg",
+      "bytes": 576149,
+      "source": "https://commons.wikimedia.org/wiki/File:The_Sosna_River_Livny_07Jul09.JPG",
+      "author": "Игорь Феденко",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_24502.jpg",
+      "bytes": 298608,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8B%D1%81%D1%82%D1%80%D0%B0%D1%8F_%D0%A1%D0%BE%D1%81%D0%BD%D0%B0_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161025033548/http://www.panoramio.com/user/7244240?with_photo_id=81460998\">Evgeny Zykin</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

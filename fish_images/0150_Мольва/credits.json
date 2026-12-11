@@ -1,0 +1,33 @@
+{
+  "fish": "Мольва",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 90503,
+      "source": "https://commons.wikimedia.org/wiki/File:Molva_molva.jpg",
+      "author": "",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.png",
+      "bytes": 10216,
+      "source": "https://commons.wikimedia.org/wiki/File:Molva_molva_dis.png",
+      "author": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:Akigka\" title=\"User:Akigka\">Akigka</a> assumed (based on copyright claims).",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.png",
+      "bytes": 529970,
+      "source": "https://commons.wikimedia.org/wiki/File:Molva_molva.png",
+      "author": "Krüger",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 42043,
+      "source": "https://commons.wikimedia.org/wiki/File:Big_Molva_molva.jpg",
+      "author": "Peter van der Sluijs",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

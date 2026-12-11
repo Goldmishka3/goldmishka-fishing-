@@ -1,0 +1,26 @@
+{
+  "waterbody": "Большой Барьерный риф",
+  "credits": [
+    {
+      "file": "photo_15400.jpg",
+      "bytes": 559279,
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Barrier_Reef_9.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Cookaa\" title=\"User:Cookaa\">Cookaa</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_15401.jpg",
+      "bytes": 803826,
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Barrier_Reef_snorkeling_18.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dmitry_Brant\" title=\"User:Dmitry Brant\">Dmitry Brant</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_15402.jpg",
+      "bytes": 521141,
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Barrier_Reef_Queensland_Ank_Kumar.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ank_gsx\" title=\"User:Ank gsx\">Ank Kumar</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

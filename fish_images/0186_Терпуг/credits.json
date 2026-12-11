@@ -1,0 +1,33 @@
+{
+  "fish": "Терпуг",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 183177,
+      "source": "https://commons.wikimedia.org/wiki/File:NeedleFiles.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Graibeard\" title=\"User:Graibeard\">Glenn McKechnie</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 388358,
+      "source": "https://commons.wikimedia.org/wiki/File:Fat_greenling.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/40507965@N03\">RYO SATO</a>",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 201776,
+      "source": "https://commons.wikimedia.org/wiki/File:Hexagrammos_otakii_-_National_Museum_of_Nature_and_Science,_Tokyo_-_DSC06882.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Daderot\" title=\"User:Daderot\">Daderot</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 207160,
+      "source": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%82%A4%E3%83%8A%E3%83%A1_(Hexagrammos_otakii)_(15257759469).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/89279812@N07\">harum.koh</a> from Kobe city, Japan",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
+}

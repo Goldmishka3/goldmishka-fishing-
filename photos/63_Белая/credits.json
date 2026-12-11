@@ -1,0 +1,26 @@
+{
+  "waterbody": "Белая",
+  "credits": [
+    {
+      "file": "photo_6200.jpg",
+      "bytes": 587670,
+      "source": "https://commons.wikimedia.org/wiki/File:Biala_Podlaska_kosciol_na_Brzeskiej.jpg",
+      "author": "User:Marownia",
+      "license": "CC BY-SA 3.0 pl"
+    },
+    {
+      "file": "photo_6201.jpg",
+      "bytes": 582269,
+      "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82a_Podlaska_~21zrxjmj.jpg",
+      "author": "Grzegorz W. Tężycki",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_6202.jpg",
+      "bytes": 404469,
+      "source": "https://commons.wikimedia.org/wiki/File:Bia%C5%82a_Podlaska_~180317~_Cyrk_Korona.jpg",
+      "author": "Grzegorz W. Tężycki",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

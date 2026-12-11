@@ -1,0 +1,26 @@
+{
+  "waterbody": "Гудзон",
+  "credits": [
+    {
+      "file": "photo_7700.jpg",
+      "bytes": 233919,
+      "source": "https://commons.wikimedia.org/wiki/File:Panorama_of_Hudson_River_from_walkway_looking_north.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Juliancolton\" title=\"User:Juliancolton\">Juliancolton</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_7701.jpg",
+      "bytes": 276794,
+      "source": "https://commons.wikimedia.org/wiki/File:Manhattan_from_Weehawken,_NJ.jpg",
+      "author": "Dmitry Avdeev",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_7702.jpg",
+      "bytes": 806379,
+      "source": "https://commons.wikimedia.org/wiki/File:Hudson_River_at_Norrie_State_Park.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Juliancolton\" title=\"User:Juliancolton\">Juliancolton</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

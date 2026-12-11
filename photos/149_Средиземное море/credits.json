@@ -1,0 +1,26 @@
+{
+  "waterbody": "Средиземное море",
+  "credits": [
+    {
+      "file": "photo_14800.jpg",
+      "bytes": 992224,
+      "source": "https://commons.wikimedia.org/wiki/File:Mediterranean_chart_fourteenth_century2.jpg",
+      "author": "anonymous, probably Genoan",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_14801.jpeg",
+      "bytes": 444851,
+      "source": "https://commons.wikimedia.org/wiki/File:Atlantis_seen_over_the_Mediterranean_Sea,_near_the_Algerian_coast.jpeg",
+      "author": "NASA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_14802.jpg",
+      "bytes": 830601,
+      "source": "https://commons.wikimedia.org/wiki/File:Crique_de_l%27Anau,_S%C3%A8te,_H%C3%A9rault_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Christian_Ferrer\" title=\"User:Christian Ferrer\">Christian Ferrer</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

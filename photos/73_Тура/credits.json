@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тура",
+  "credits": [
+    {
+      "file": "photo_7200.jpg",
+      "bytes": 203246,
+      "source": "https://commons.wikimedia.org/wiki/File:Plastic_comb,_2015-06-07.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Crisco_1492\" title=\"User:Crisco 1492\">Crisco 1492</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_7201.jpg",
+      "bytes": 1036794,
+      "source": "https://commons.wikimedia.org/wiki/File:Tura_River_in_Nizhnyaya_Tura-1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Vyacheslav_Bukharov\" title=\"User:Vyacheslav Bukharov\">Vyacheslav Bukharov</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_7202.jpg",
+      "bytes": 778582,
+      "source": "https://commons.wikimedia.org/wiki/File:Tura_River_in_Nizhnyaya_Tura-2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Vyacheslav_Bukharov\" title=\"User:Vyacheslav Bukharov\">Vyacheslav Bukharov</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

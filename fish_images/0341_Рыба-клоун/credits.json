@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-клоун",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 357632,
+      "source": "https://commons.wikimedia.org/wiki/File:Common_clownfish.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Janderk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Janderk (page does not exist)\">Janderk</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 187413,
+      "source": "https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_by_Nick_Hobgood.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Nhobgood\" title=\"User:Nhobgood\">Nick Hobgood</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 296503,
+      "source": "https://commons.wikimedia.org/wiki/File:Tassled_Angler_Fish.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Scubagirl85&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Scubagirl85 (page does not exist)\">Scubagirl85</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 127849,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%8B%D0%B1%D0%B0-%D0%BA%D0%BB%D0%BE%D1%83%D0%BD._%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%B9_%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC._%D0%9A%D1%80%D1%8B%D0%BC._%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F._%D0%9C%D0%B0%D0%B9_2015_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161101233958/http://www.panoramio.com/user/2508619?with_photo_id=126506317\">Vadim Indeikin</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

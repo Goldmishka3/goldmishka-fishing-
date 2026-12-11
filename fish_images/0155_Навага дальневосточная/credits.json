@@ -1,0 +1,33 @@
+{
+  "fish": "Навага дальневосточная",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 370425,
+      "source": "https://commons.wikimedia.org/wiki/File:Eleginus_gracilis_vertical.jpg",
+      "author": "Robin West/U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 214090,
+      "source": "https://commons.wikimedia.org/wiki/File:Saffron_Cod_Juveniles.jpg",
+      "author": "Kitty Mecklenburg",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 414792,
+      "source": "https://commons.wikimedia.org/wiki/File:Eleginus_gracilis.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:A._C._Tatarinov\" title=\"User:A. C. Tatarinov\">A. C. Tatarinov</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 60570,
+      "source": "https://commons.wikimedia.org/wiki/File:Eleginus_gracilis2.jpg",
+      "author": "Kitty Mecklenburg",
+      "license": "Public domain"
+    }
+  ]
+}

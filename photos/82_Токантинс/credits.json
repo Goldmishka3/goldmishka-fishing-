@@ -1,0 +1,26 @@
+{
+  "waterbody": "Токантинс",
+  "credits": [
+    {
+      "file": "photo_8100.jpg",
+      "bytes": 1468778,
+      "source": "https://commons.wikimedia.org/wiki/File:Rio_Tocantins_-_Lajeado_-_TO_03.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:T%C3%BAllio_F\" title=\"User:Túllio F\">Túllio F</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_8101.jpg",
+      "bytes": 1360124,
+      "source": "https://commons.wikimedia.org/wiki/File:Rio_Tocantins_-_Lajeado_-_TO_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:T%C3%BAllio_F\" title=\"User:Túllio F\">Túllio F</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_8102.jpg",
+      "bytes": 999322,
+      "source": "https://commons.wikimedia.org/wiki/File:Rio_Tocantins_-_Lajeado_-_TO_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:T%C3%BAllio_F\" title=\"User:Túllio F\">Túllio F</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

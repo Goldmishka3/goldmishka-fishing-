@@ -1,0 +1,26 @@
+{
+  "waterbody": "Молога",
+  "credits": [
+    {
+      "file": "photo_4400.jpg",
+      "bytes": 807842,
+      "source": "https://commons.wikimedia.org/wiki/File:Mologa,_Starorechye.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Daryona&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Daryona (page does not exist)\">Daryona</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4401.jpg",
+      "bytes": 859408,
+      "source": "https://commons.wikimedia.org/wiki/File:Mologa_in_the_Sludy.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Monoklon\" title=\"User:Monoklon\">Monoklon</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4402.jpg",
+      "bytes": 358975,
+      "source": "https://commons.wikimedia.org/wiki/File:Mologa_River_around_Vesyegonsk_(30854630825).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/124071215@N07\">Serge Zykov</a>",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Групер-красный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 67125,
+      "source": "https://commons.wikimedia.org/wiki/File:Epinephelus_adscensionis.jpg",
+      "author": "",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 242614,
+      "source": "https://commons.wikimedia.org/wiki/File:2017,_cuba,_jardines_aggressor,_los_indios,_nassau_grouper_maw_(36883128693).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/60477809@N03\">q phia</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_3.jpeg",
+      "bytes": 279244,
+      "source": "https://commons.wikimedia.org/wiki/File:Epinephelus_lanceolatus.jpeg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:The_Cosmonaut\" title=\"User:The Cosmonaut\">The Cosmonaut</a>",
+      "license": "CC BY-SA 2.5 ca"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 204857,
+      "source": "https://commons.wikimedia.org/wiki/File:Mero_(Epinephelus_marginatus),_Madeira,_Portugal,_2019-05-31,_DD_24.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

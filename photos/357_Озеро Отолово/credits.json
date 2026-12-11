@@ -1,0 +1,26 @@
+{
+  "waterbody": "Озеро Отолово",
+  "credits": [
+    {
+      "file": "photo_35600.jpg",
+      "bytes": 837318,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9E%D1%82%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161027072233/http://www.panoramio.com/user/2787109?with_photo_id=75054420\">Иван Бай</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_35601.jpg",
+      "bytes": 832437,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_2_-_panoramio_(1).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161024155227/http://www.panoramio.com/user/2787109?with_photo_id=75054470\">Иван Бай</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_35602.jpg",
+      "bytes": 861810,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_3_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161025100441/http://www.panoramio.com/user/2787109?with_photo_id=75054492\">Иван Бай</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Пуголовка",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 228232,
+      "source": "https://commons.wikimedia.org/wiki/File:Benthophilus_nudus.jpg",
+      "author": "<a href=\"https://uk.wikipedia.org/wiki/User:Llyn_Godionduon\" class=\"extiw\" title=\"uk:User:Llyn Godionduon\">Yuliya Kutsokon</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 175242,
+      "source": "https://commons.wikimedia.org/wiki/File:Benthophilus_granulosus.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 351573,
+      "source": "https://commons.wikimedia.org/wiki/File:Benthophilus_durelli,_Don_River.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 295201,
+      "source": "https://commons.wikimedia.org/wiki/File:Benthophilus_macrocephalus,_Caspian_Sea.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Бычок-кругляк",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 337322,
+      "source": "https://commons.wikimedia.org/wiki/File:Neogobius_melanostomus1.jpg",
+      "author": "Eric Engbretson, U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 182109,
+      "source": "https://commons.wikimedia.org/wiki/File:Neogobius_melanostomus_from_Waal.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Viridiflavus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Viridiflavus (page does not exist)\">Viridiflavus</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 117840,
+      "source": "https://commons.wikimedia.org/wiki/File:A_large_neogobius_melanostomus.jpg",
+      "author": "Peter van der Sluijs",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 434891,
+      "source": "https://commons.wikimedia.org/wiki/File:Neogobius_melanostomus,_Serhiivka.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

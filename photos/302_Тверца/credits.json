@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тверца",
+  "credits": [
+    {
+      "file": "photo_30100.jpg",
+      "bytes": 907317,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%A2%D0%B2%D0%B5%D1%80%D1%86%D0%B0.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Niklitov\" title=\"User:Niklitov\">Niklitov</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_30101.jpg",
+      "bytes": 1134074,
+      "source": "https://commons.wikimedia.org/wiki/File:Tvertsa_River_sign.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Stolbovsky\" title=\"User:Stolbovsky\">Stolbovsky</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_30102.jpg",
+      "bytes": 571322,
+      "source": "https://commons.wikimedia.org/wiki/File:Cherenkovo_and_Tvertsa_River_Tver_Oblast.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wetlan&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wetlan (page does not exist)\">User:Wetlan</a> (Vladimir Litvinov)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

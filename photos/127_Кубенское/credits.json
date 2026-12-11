@@ -1,0 +1,26 @@
+{
+  "waterbody": "Кубенское",
+  "credits": [
+    {
+      "file": "photo_12600.jpg",
+      "bytes": 404686,
+      "source": "https://commons.wikimedia.org/wiki/File:Kubenskoe_ozero.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/ru:User:%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B5%D0%B2_%D0%9F%D0%B0%D0%B2%D0%B5%D0%BB\" class=\"extiw\" title=\"w:ru:User:Сергеев Павел\">Сергеев Павел</a> at <a href=\"https://en.wikipedia.org/wiki/ru:\" class=\"extiw\" title=\"w:ru:\">Russian Wikipedia</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_12601.jpg",
+      "bytes": 182625,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%92_%D0%BD%D0%B5%D0%B2%D0%B5%D1%81%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D0%B8....jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Yury_Saygon&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Yury Saygon (page does not exist)\">Yury Saygon</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_12602.jpg",
+      "bytes": 709634,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%82%D0%B5%D1%80_%D0%BD%D0%B0_%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BA.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Yury_Saygon&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Yury Saygon (page does not exist)\">Yury Saygon</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

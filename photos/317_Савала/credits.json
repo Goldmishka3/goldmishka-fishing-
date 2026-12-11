@@ -1,0 +1,26 @@
+{
+  "waterbody": "Савала",
+  "credits": [
+    {
+      "file": "photo_31600.jpg",
+      "bytes": 174154,
+      "source": "https://commons.wikimedia.org/wiki/File:SpoonCollection.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/49503154413@N01\">THOR</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_31601.jpg",
+      "bytes": 910929,
+      "source": "https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dinapriv\" title=\"User:Dinapriv\">Dina Said </a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_31602.jpg",
+      "bytes": 1204699,
+      "source": "https://commons.wikimedia.org/wiki/File:A_Brazilian_family_in_Rio_de_Janeiro_by_Jean-Baptiste_Debret_1839.jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Jean-Baptiste_Debret\" class=\"extiw\" title=\"w:en:Jean-Baptiste Debret\"><span title=\"French painter (1768–1848)\">Jean-Baptiste Debret</span></a></bdi>",
+      "license": "Public domain"
+    }
+  ]
+}

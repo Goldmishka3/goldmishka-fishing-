@@ -1,0 +1,33 @@
+{
+  "fish": "Антарктический клыкач",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 9364,
+      "source": "https://commons.wikimedia.org/wiki/File:Dmawsoni_Head_shot.jpg",
+      "author": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:Pcziko\" title=\"User:Pcziko\">Pcziko</a> assumed (based on copyright claims).",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 301208,
+      "source": "https://commons.wikimedia.org/wiki/File:Antarctic-Toothfish.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Apcbg\" title=\"User:Apcbg\">Apcbg</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 209220,
+      "source": "https://commons.wikimedia.org/wiki/File:Dissostichus_mawsoni.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Citron\" title=\"User:Citron\">Citron</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 224544,
+      "source": "https://commons.wikimedia.org/wiki/File:Dissostichus_mawsoni_NOAA_Fish8711.jpg",
+      "author": "Valerie Loeb",
+      "license": "Public domain"
+    }
+  ]
+}

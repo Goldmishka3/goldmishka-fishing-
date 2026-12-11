@@ -1,0 +1,26 @@
+{
+  "waterbody": "Виви",
+  "credits": [
+    {
+      "file": "photo_15600.jpg",
+      "bytes": 883574,
+      "source": "https://commons.wikimedia.org/wiki/File:Grand-Vivy_Castle_Mar_2011.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:WWHenderson20&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:WWHenderson20 (page does not exist)\">WWHenderson20</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_15601.jpg",
+      "bytes": 502057,
+      "source": "https://commons.wikimedia.org/wiki/File:Vivy_(2015).JPG",
+      "author": "Florian Pépellin",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_15602.jpg",
+      "bytes": 481767,
+      "source": "https://commons.wikimedia.org/wiki/File:Vivy_(panneau,_2015).JPG",
+      "author": "Florian Pépellin",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

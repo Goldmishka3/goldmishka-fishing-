@@ -1,0 +1,26 @@
+{
+  "waterbody": "По",
+  "credits": [
+    {
+      "file": "photo_1900.jpg",
+      "bytes": 485933,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BD%D0%B8%D0%B7_%D0%BF%D0%BE_%D0%A7%D0%B5%D1%80%D0%B5%D0%BC%D0%BE%D1%88%D1%83.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Swift11\" title=\"User:Swift11\">Михайло Пецкович</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1901.jpg",
+      "bytes": 1168126,
+      "source": "https://commons.wikimedia.org/wiki/File:Fresque_-_Palais_Beaumont,_Pau,_Pyr%C3%A9n%C3%A9es-Atlantiques.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Will6475&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Will6475 (page does not exist)\">Will6475</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1902.jpg",
+      "bytes": 782871,
+      "source": "https://commons.wikimedia.org/wiki/File:Temple-protestant-Pau-int%C3%A9rieur.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Will6475&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Will6475 (page does not exist)\">Will6475</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Камчатская микижа",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 131286,
+      "source": "https://commons.wikimedia.org/wiki/File:Trout.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jonathunder\" title=\"User:Jonathunder\">Jonathunder</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 344885,
+      "source": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Hopi_Point_with_rainbow_2013.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Tuxyso\" title=\"User:Tuxyso\">Tuxyso</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 157540,
+      "source": "https://commons.wikimedia.org/wiki/File:2013_Rainbow_over_Washfold.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kreuzschnabel\" title=\"User:Kreuzschnabel\">Kreuzschnabel</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 70340,
+      "source": "https://commons.wikimedia.org/wiki/File:Ring-billed_gull_and_a_rainbow_(52910).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Rhododendrites\" title=\"User:Rhododendrites\">Rhododendrites</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

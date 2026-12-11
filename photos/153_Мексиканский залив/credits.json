@@ -1,0 +1,26 @@
+{
+  "waterbody": "Мексиканский залив",
+  "credits": [
+    {
+      "file": "photo_15200.jpg",
+      "bytes": 151989,
+      "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_gulf_of_Mexico_-_iss042e034066.jpg",
+      "author": "NASA/Terry Virts",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_15201.jpg",
+      "bytes": 237839,
+      "source": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_calvus_cloud_over_the_Gulf_of_Mexico_in_Galveston,_Texas.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://matthewtrader.com\">Matthew T Rader</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_15202.jpg",
+      "bytes": 553453,
+      "source": "https://commons.wikimedia.org/wiki/File:Galveston_March_2022_28_(Gulf_of_Mexico).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Michael_Barera\" title=\"User:Michael Barera\">Michael Barera</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

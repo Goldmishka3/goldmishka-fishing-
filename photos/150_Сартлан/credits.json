@@ -1,0 +1,19 @@
+{
+  "waterbody": "Сартлан",
+  "credits": [
+    {
+      "file": "photo_14900.jpg",
+      "bytes": 403081,
+      "source": "https://commons.wikimedia.org/wiki/File:Sartlan.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lime82\" title=\"User:Lime82\">Lime82</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_14901.jpg",
+      "bytes": 420888,
+      "source": "https://commons.wikimedia.org/wiki/File:Sartlan2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lime82\" title=\"User:Lime82\">Lime82</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

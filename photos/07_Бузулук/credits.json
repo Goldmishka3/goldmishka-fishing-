@@ -1,0 +1,26 @@
+{
+  "waterbody": "Бузулук",
+  "credits": [
+    {
+      "file": "photo_600.jpg",
+      "bytes": 760789,
+      "source": "https://commons.wikimedia.org/wiki/File:Welcome_to_Buzuluk.JPG",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"http://picasaweb.google.com/directmap\">Pugachev</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_601.jpg",
+      "bytes": 603509,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B7%D1%83%D0%BB%D1%83%D0%BA_1_%D0%BC%D0%B0%D1%8F_%D0%B4%D0%BE%D0%BC_3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B9_%D0%92%D0%BE%D0%B2%D0%BA&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Георгий Вовк (page does not exist)\">Георгий Вовк</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_602.jpg",
+      "bytes": 539967,
+      "source": "https://commons.wikimedia.org/wiki/File:Buzuluk,_Orenburg_Oblast,_Russia_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161029085755/http://www.panoramio.com/user/7993602?with_photo_id=104732043\">Iohann</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Беле",
+  "credits": [
+    {
+      "file": "photo_14700.jpg",
+      "bytes": 922412,
+      "source": "https://commons.wikimedia.org/wiki/File:B%C3%A9laye_Monument.JPG",
+      "author": "Torsade de Pointes",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_14701.jpg",
+      "bytes": 1443886,
+      "source": "https://commons.wikimedia.org/wiki/File:B%C3%A9laye_Panorama3.JPG",
+      "author": "Torsade de Pointes",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_14702.jpg",
+      "bytes": 1418054,
+      "source": "https://commons.wikimedia.org/wiki/File:B%C3%A9laye_Panorama5.JPG",
+      "author": "Torsade de Pointes",
+      "license": "Public domain"
+    }
+  ]
+}

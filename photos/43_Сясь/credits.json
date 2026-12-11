@@ -1,0 +1,26 @@
+{
+  "waterbody": "Сясь",
+  "credits": [
+    {
+      "file": "photo_4200.jpg",
+      "bytes": 483977,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%8F%D1%81%D1%8C.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Uz1awa&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Uz1awa (page does not exist)\">Uz1awa</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4201.jpg",
+      "bytes": 415453,
+      "source": "https://commons.wikimedia.org/wiki/File:Sjas.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Druschba_4\" title=\"User:Druschba 4\">Druschba 4</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_4202.jpg",
+      "bytes": 660085,
+      "source": "https://commons.wikimedia.org/wiki/File:Syas_River_Leningrad_Oblast.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Wilson44691\" title=\"User:Wilson44691\">Wilson44691</a>",
+      "license": "CC0"
+    }
+  ]
+}

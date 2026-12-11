@@ -1,0 +1,26 @@
+{
+  "waterbody": "Рыбинское",
+  "credits": [
+    {
+      "file": "photo_17100.jpg",
+      "bytes": 354923,
+      "source": "https://commons.wikimedia.org/wiki/File:Rybinsk_Reservoir_in_April_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dmottl\" title=\"User:Dmottl\">Dmitry A. Mottl</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_17101.jpg",
+      "bytes": 315969,
+      "source": "https://commons.wikimedia.org/wiki/File:Rybinsk_Reservoir_in_April_3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dmottl\" title=\"User:Dmottl\">Dmitry A. Mottl</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_17102.jpg",
+      "bytes": 329072,
+      "source": "https://commons.wikimedia.org/wiki/File:Rybinsk_Reservoir_001.jpg",
+      "author": "Василий Глаголев",
+      "license": "Public domain"
+    }
+  ]
+}

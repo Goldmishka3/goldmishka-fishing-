@@ -1,0 +1,33 @@
+{
+  "fish": "Гуаса",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 428974,
+      "source": "https://commons.wikimedia.org/wiki/File:Itajara.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Albert_kok\" title=\"User:Albert kok\">Albert kok</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 214860,
+      "source": "https://commons.wikimedia.org/wiki/File:AtlanticGoliathGrouper.jpg",
+      "author": "Brett Seymour",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 326229,
+      "source": "https://commons.wikimedia.org/wiki/File:Epinephelus_itajara.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/82907088@N00\">Greg Grimes</a>",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 387973,
+      "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Mar%C3%ADa,_Guaza_de_Campos_03.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Rodelar\" title=\"User:Rodelar\">Rodelar</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

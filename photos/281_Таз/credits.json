@@ -1,0 +1,19 @@
+{
+  "waterbody": "Таз",
+  "credits": [
+    {
+      "file": "photo_28000.jpg",
+      "bytes": 341825,
+      "source": "https://commons.wikimedia.org/wiki/File:Ko_Kai_%26_Ko_Tub_12.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kallerna\" title=\"User:Kallerna\">kallerna</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_28001.jpg",
+      "bytes": 299090,
+      "source": "https://commons.wikimedia.org/wiki/File:Taz_River.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.panoramio.com/user/5749477\">iSonnik</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

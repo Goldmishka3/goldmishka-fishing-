@@ -1,0 +1,33 @@
+{
+  "fish": "Сарган атлантический",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 138300,
+      "source": "https://commons.wikimedia.org/wiki/File:Belone_belone1.jpg",
+      "author": "Krüger",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 48078,
+      "source": "https://commons.wikimedia.org/wiki/File:Belone_belone_acus.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:B%C3%A9otien_lambda\" title=\"User:Béotien lambda\">Béotien lambda</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 322647,
+      "source": "https://commons.wikimedia.org/wiki/File:Belone_belone_-_Garfish.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Zcebeci\" title=\"User:Zcebeci\">Zeynel Cebeci</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 345321,
+      "source": "https://commons.wikimedia.org/wiki/File:Belone_belone,_Greece.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Vouliagmeni\" title=\"User:Vouliagmeni\">Vouliagmeni</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

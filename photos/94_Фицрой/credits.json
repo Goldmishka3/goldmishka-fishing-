@@ -1,0 +1,26 @@
+{
+  "waterbody": "Фицрой",
+  "credits": [
+    {
+      "file": "photo_9300.jpg",
+      "bytes": 467509,
+      "source": "https://commons.wikimedia.org/wiki/File:Fitz_Roy_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Prissantenb%C3%A4r\" title=\"User:Prissantenbär\">Prissantenbär</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_9301.jpg",
+      "bytes": 1617203,
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Fitzroy.jpg",
+      "author": "Hemus, Charles 1849?-1925",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_9302.jpg",
+      "bytes": 1529282,
+      "source": "https://commons.wikimedia.org/wiki/File:Fitz_Roy_framed_trees_(colour_balans).jpg",
+      "author": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/jennifrog/\">Jenny Mealing</a><br> </p> (colour balans adjusted by <a href=\"//commons.wikimedia.org/wiki/User:Lycaon\" title=\"User:Lycaon\">Lycaon</a>)",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Птань",
+  "credits": [
+    {
+      "file": "photo_39000.jpg",
+      "bytes": 1167691,
+      "source": "https://commons.wikimedia.org/wiki/File:Six_sonates_pour_la_harpe_avec_un_accompagnement_de_violon_ad_libitum,_ouevre_I_(1769)_(14801825923).jpg",
+      "author": "Petrini, François, 1744-1819",
+      "license": "No restrictions"
+    },
+    {
+      "file": "photo_39001.jpg",
+      "bytes": 407172,
+      "source": "https://commons.wikimedia.org/wiki/File:Dakota_men_drum_before_a_ceremony.jpg",
+      "author": "Lorie Shaull",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_39002.jpg",
+      "bytes": 453507,
+      "source": "https://commons.wikimedia.org/wiki/File:A_sign_that_displays_information_about_the_Dakota_Ceremony_at_the_Walker_Art_Center.jpg",
+      "author": "Lorie Shaull",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
+}

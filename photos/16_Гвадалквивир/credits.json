@@ -1,0 +1,26 @@
+{
+  "waterbody": "Гвадалквивир",
+  "credits": [
+    {
+      "file": "photo_1500.jpg",
+      "bytes": 578291,
+      "source": "https://commons.wikimedia.org/wiki/File:Marismas_de_Las_Cabezas_y_Lebrija_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Adam_Cli&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Adam Cli (page does not exist)\">Adam Cli</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1501.jpg",
+      "bytes": 1028599,
+      "source": "https://commons.wikimedia.org/wiki/File:Ribera_del_Guadalquivir,_Emilio_S%C3%A1nchez_Perrier.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jl_FilpoC\" title=\"User:Jl FilpoC\">Jl FilpoC</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1502.jpg",
+      "bytes": 1068269,
+      "source": "https://commons.wikimedia.org/wiki/File:Montoro_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kallerna\" title=\"User:Kallerna\">kallerna</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

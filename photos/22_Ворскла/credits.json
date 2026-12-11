@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ворскла",
+  "credits": [
+    {
+      "file": "photo_2100.jpg",
+      "bytes": 421133,
+      "source": "https://commons.wikimedia.org/wiki/File:Vorskla_Poltava.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Paffka\" title=\"User:Paffka\">Paffka</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2101.jpg",
+      "bytes": 627503,
+      "source": "https://commons.wikimedia.org/wiki/File:FC_Vorskla_Poltava_vs_Arsenal_F.C._29-11-2018_(02).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Visem\" title=\"User:Visem\">Visem</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2102.jpg",
+      "bytes": 1247500,
+      "source": "https://commons.wikimedia.org/wiki/File:FC_Vorskla_Poltava_vs_Arsenal_F.C._29-11-2018_(06).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Visem\" title=\"User:Visem\">Visem</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

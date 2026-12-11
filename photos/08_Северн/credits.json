@@ -1,0 +1,26 @@
+{
+  "waterbody": "Северн",
+  "credits": [
+    {
+      "file": "photo_700.jpg",
+      "bytes": 133280,
+      "source": "https://commons.wikimedia.org/wiki/File:Second_Severn_Crossing_pano_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Yummifruitbat\" title=\"User:Yummifruitbat\">Yummifruitbat</a>",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_701.jpg",
+      "bytes": 740819,
+      "source": "https://commons.wikimedia.org/wiki/File:SevernFromCastleCB.JPG",
+      "author": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/User:Chrisbayley\" class=\"extiw\" title=\"wikipedia:User:Chrisbayley\">Chrisbayley</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>.",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_702.jpg",
+      "bytes": 678303,
+      "source": "https://commons.wikimedia.org/wiki/File:River_Severn_in_flood_at_the_Gloucester_Lock.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Tom_Axford_1\" title=\"User:Tom Axford 1\">Tom Axford 1</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Миссури",
+  "credits": [
+    {
+      "file": "photo_6600.jpg",
+      "bytes": 548308,
+      "source": "https://commons.wikimedia.org/wiki/File:Benton_Social_History_of_Missouri_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:OlyScientist\" title=\"User:OlyScientist\">OlyScientist</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_6601.jpg",
+      "bytes": 897697,
+      "source": "https://commons.wikimedia.org/wiki/File:Missouri_Secretary_of_State_Richard_Hanson_in_1994.jpg",
+      "author": "Missouri State Archives",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_6602.jpg",
+      "bytes": 494900,
+      "source": "https://commons.wikimedia.org/wiki/File:Loyalty_oath_of_William_Williamson_of_Missouri,_County_of_St._Louis_-_DPLA_-_070d73e47c0adac1bd7482bf46b16f43_(page_2).jpg",
+      "author": "Williamson, William",
+      "license": "Public domain"
+    }
+  ]
+}

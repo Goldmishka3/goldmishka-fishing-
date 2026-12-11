@@ -1,0 +1,33 @@
+{
+  "fish": "Иглобрюх",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 211209,
+      "source": "https://commons.wikimedia.org/wiki/File:Canthigaster_valentini_prg1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 277339,
+      "source": "https://commons.wikimedia.org/wiki/File:Pez_globo_de_Valentini_(Canthigaster_valentini),_Anilao,_Filipinas,_2023-08-24,_DD_04.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 384564,
+      "source": "https://commons.wikimedia.org/wiki/File:Pez_globo_de_Valentini_(Canthigaster_valentini),_Anilao,_Filipinas,_2023-08-24,_DD_05.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 208707,
+      "source": "https://commons.wikimedia.org/wiki/File:Pez_globo_de_Valentini_(Canthigaster_valentini),_Anilao,_Filipinas,_2023-08-24,_DD_06.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

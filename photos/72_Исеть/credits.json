@@ -1,0 +1,26 @@
+{
+  "waterbody": "Исеть",
+  "credits": [
+    {
+      "file": "photo_7100.jpg",
+      "bytes": 458657,
+      "source": "https://commons.wikimedia.org/wiki/File:Iset_-_view_from_Three_Caves_(right).jpg",
+      "author": "self made",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_7101.jpg",
+      "bytes": 406050,
+      "source": "https://commons.wikimedia.org/wiki/File:Iset_-_view_from_Three_Caves_(left).jpg",
+      "author": "self made",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_7102.jpg",
+      "bytes": 779058,
+      "source": "https://commons.wikimedia.org/wiki/File:Iset_station_northbound.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ssr\" class=\"mw-redirect\" title=\"User:Ssr\">Ssr</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

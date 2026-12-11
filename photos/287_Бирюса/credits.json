@@ -1,0 +1,26 @@
+{
+  "waterbody": "Бирюса",
+  "credits": [
+    {
+      "file": "photo_28600.jpg",
+      "bytes": 999007,
+      "source": "https://commons.wikimedia.org/wiki/File:Birjusa.jpg",
+      "author": "David Castor (<a href=\"//commons.wikimedia.org/wiki/User:Dcastor\" title=\"User:Dcastor\">dcastor</a>)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_28601.jpg",
+      "bytes": 606379,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%80%D1%8E%D1%81%D0%B0,_%D0%BF%D1%80%D0%B8%D1%87%D0%B0%D0%BB.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Carryex&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Carryex (page does not exist)\">Бирюса</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_28602.jpg",
+      "bytes": 669544,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%80%D1%8E%D1%81%D0%B0_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161031130252/http://www.panoramio.com/user/5067119?with_photo_id=125855882\">Станислав Соломахин</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

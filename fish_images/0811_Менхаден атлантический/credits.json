@@ -1,0 +1,33 @@
+{
+  "fish": "Менхаден атлантический",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 500591,
+      "source": "https://commons.wikimedia.org/wiki/File:USS_Pogy;0864705.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q65512446\" class=\"extiw\" title=\"d:Q65512446\"><span title=\"American photographer\">Steven Vanderwerff</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 319669,
+      "source": "https://commons.wikimedia.org/wiki/File:USS_Pogy_(SSN-647).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/58297778@N04\">Expert Infantry</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_3.png",
+      "bytes": 4148739,
+      "source": "https://commons.wikimedia.org/wiki/File:William_Whiting_II.png",
+      "author": "Engr. by John J Cade, original photographer unknown",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 117867,
+      "source": "https://commons.wikimedia.org/wiki/File:Brevoortia_tyrannus_(S0605)_(12599879985).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/117184384@N07\">Smithsonian Environmental Research Center</a>",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

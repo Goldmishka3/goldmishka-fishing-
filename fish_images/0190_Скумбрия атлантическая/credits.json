@@ -1,0 +1,33 @@
+{
+  "fish": "Скумбрия атлантическая",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 83305,
+      "source": "https://commons.wikimedia.org/wiki/File:Scomber_scombrus.jpg",
+      "author": "<div class=\"fn value\"> Hans Hillewaert</div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.png",
+      "bytes": 35858,
+      "source": "https://commons.wikimedia.org/wiki/File:Scomber_japonicus.png",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 276078,
+      "source": "https://commons.wikimedia.org/wiki/File:Scomber_(15644527732).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/65542428@N08\">Gyik Toma (Tommy the paleobear)</a> from Romania",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 356697,
+      "source": "https://commons.wikimedia.org/wiki/File:Atlantic_mackerel_(Scomber_scombrus).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

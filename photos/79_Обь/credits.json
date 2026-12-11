@@ -1,0 +1,26 @@
+{
+  "waterbody": "Обь",
+  "credits": [
+    {
+      "file": "photo_7800.jpg",
+      "bytes": 478783,
+      "source": "https://commons.wikimedia.org/wiki/File:Ob_u_Barnaulu.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ond%C5%99ej_%C5%BDv%C3%A1%C4%8Dek\" title=\"User:Ondřej Žváček\">Ondřej Žváček</a>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_7801.png",
+      "bytes": 4285065,
+      "source": "https://commons.wikimedia.org/wiki/File:Ob_river_basin_map.png",
+      "author": "",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_7802.jpg",
+      "bytes": 1206326,
+      "source": "https://commons.wikimedia.org/wiki/File:March_evening._The_sun_fell_across_the_Ob_river.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://flickr.com/photos/bims2008/\">Dmitry Karyshev</a>",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

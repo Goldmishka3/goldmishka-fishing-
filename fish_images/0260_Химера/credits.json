@@ -1,0 +1,33 @@
+{
+  "fish": "Химера",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 341174,
+      "source": "https://commons.wikimedia.org/wiki/File:Chimera_on_vase_at_Athens%27_Archaeological_Museum.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Dagrappler&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Dagrappler (page does not exist)\">Dagrappler</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 680010,
+      "source": "https://commons.wikimedia.org/wiki/File:Pegasus_reel_Louvre_Bj1887.jpg",
+      "author": "<p><a href=\"//commons.wikimedia.org/wiki/User:Jastrow\" title=\"User:Jastrow\">Marie-Lan Nguyen</a> </p>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 461099,
+      "source": "https://commons.wikimedia.org/wiki/File:Chimera_Apulia_Louvre_K362.jpg",
+      "author": "Lampas Group",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 450857,
+      "source": "https://commons.wikimedia.org/wiki/File:Auberge_of_the_lingua_of_France_-_Gargoyle_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bgag\" title=\"User:Bgag\">Bernard Gagnon</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Вычегда",
+  "credits": [
+    {
+      "file": "photo_5200.jpg",
+      "bytes": 605051,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%AD%D0%B6%D0%B2%D0%B0.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Maria_Yushkova&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Maria Yushkova (page does not exist)\">Maria Yushkova</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_5201.jpg",
+      "bytes": 504412,
+      "source": "https://commons.wikimedia.org/wiki/File:Vychegda_River,_Koryazhma_2018_(01).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Georg_Pik\" title=\"User:Georg Pik\">Georg Pik</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_5202.jpg",
+      "bytes": 520886,
+      "source": "https://commons.wikimedia.org/wiki/File:Vychegda_River,_Koryazhma_2018_(03).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Georg_Pik\" title=\"User:Georg Pik\">Georg Pik</a>",
+      "license": "CC0"
+    }
+  ]
+}

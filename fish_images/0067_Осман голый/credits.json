@@ -1,0 +1,19 @@
+{
+  "fish": "Осман голый",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 65124,
+      "source": "https://commons.wikimedia.org/wiki/File:Stamp_of_Kyrgyzstan_046.jpg",
+      "author": "Post of Kyrgyzstan",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 209258,
+      "source": "https://commons.wikimedia.org/wiki/File:Fish_2020_stampsheet_of_Kyrgyzstan.jpg",
+      "author": "Daria Maier",
+      "license": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ай",
+  "credits": [
+    {
+      "file": "photo_6300.jpg",
+      "bytes": 1182646,
+      "source": "https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11.jpg",
+      "author": "Neil A. Armstrong",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_6301.jpg",
+      "bytes": 120700,
+      "source": "https://commons.wikimedia.org/wiki/File:Full_moon_partially_obscured_by_atmosphere.jpg",
+      "author": "NASA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_6302.jpg",
+      "bytes": 699622,
+      "source": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "author": "Gregory H. Revera",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

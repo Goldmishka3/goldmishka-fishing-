@@ -1,0 +1,33 @@
+{
+  "fish": "Химера европейская",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 135161,
+      "source": "https://commons.wikimedia.org/wiki/File:Chimaera_monstrosa_haogjydling.jpg",
+      "author": "sogning",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 31211,
+      "source": "https://commons.wikimedia.org/wiki/File:Chimaera_monstrosa_Sardinia.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Etrusko25\" title=\"User:Etrusko25\">Etrusko25</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 197162,
+      "source": "https://commons.wikimedia.org/wiki/File:Chimaera_monstrosa_head.jpg",
+      "author": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Chimaera_monstrosa_nose.jpg\" title=\"File:Chimaera monstrosa nose.jpg\">Chimaera_monstrosa_nose.jpg</a>: <a href=\"//commons.wikimedia.org/w/index.php?title=User:Hdahlmo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Hdahlmo (page does not exist)\">Hdahlmo</a></li> <li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Haplochromis\" title=\"User:Haplochromis\">Haplochromis</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Haplochromis\" title=\"User talk:Haplochromis\"><span class=\"signature-talk\">talk</span></a>)</li></ul>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 359043,
+      "source": "https://commons.wikimedia.org/wiki/File:Chimaera_monstrosa_NOAA.jpg",
+      "author": "Mandy Lindeberg, NOAA/NMFS/AKFSC/Auke Bay Lab",
+      "license": "Public domain"
+    }
+  ]
+}

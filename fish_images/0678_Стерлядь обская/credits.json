@@ -1,0 +1,33 @@
+{
+  "fish": "Стерлядь обская",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 347961,
+      "source": "https://commons.wikimedia.org/wiki/File:Acipenser_ruthenus_Prague_Vltava_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 241664,
+      "source": "https://commons.wikimedia.org/wiki/File:Acipenser_ruthenus_Prague_Vltava_4.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 229971,
+      "source": "https://commons.wikimedia.org/wiki/File:Sterlet_(Acipenser_ruthenus).JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:High_Contrast\" title=\"User:High Contrast\">High Contrast</a>",
+      "license": "CC BY 3.0 de"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 140723,
+      "source": "https://commons.wikimedia.org/wiki/File:Acipenser-ruthenus-2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:MartinThoma\" title=\"User:MartinThoma\">MartinThoma</a>",
+      "license": "CC0"
+    }
+  ]
+}

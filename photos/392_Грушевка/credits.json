@@ -1,0 +1,26 @@
+{
+  "waterbody": "Грушевка",
+  "credits": [
+    {
+      "file": "photo_39100.jpg",
+      "bytes": 415902,
+      "source": "https://commons.wikimedia.org/wiki/File:Grushevka_River_near_Molodyozhny.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%93%D0%B0%D0%B9%D0%B4%D1%83%D0%BA\" title=\"User:Гайдук\">Гайдук</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_39101.jpg",
+      "bytes": 942839,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%BD%D1%96%D0%BD%D1%81%D1%8C%D0%BA%D0%B5.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:DmitrOst\" title=\"User:DmitrOst\">DmitrOst</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_39102.jpeg",
+      "bytes": 977968,
+      "source": "https://commons.wikimedia.org/wiki/File:Hru%C5%A1a%C7%94ka_001.Jpeg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Renessaince&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Renessaince (page does not exist)\">Renessaince</a> (<a href=\"//commons.wikimedia.org/w/index.php?title=User_talk:Renessaince&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User talk:Renessaince (page does not exist)\">talk</a><span style=\"white-space:nowrap\"> <span style=\"font-weight:bold;\">·</span></span> <a href=\"//commons.wikimedia.org/wiki/Special:Contributions/Renessaince\" title=\"Special:Contributions/Renessaince\">contribs</a>)",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

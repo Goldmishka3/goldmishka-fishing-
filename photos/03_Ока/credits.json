@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ока",
+  "credits": [
+    {
+      "file": "photo_200.jpg",
+      "bytes": 670612,
+      "source": "https://commons.wikimedia.org/wiki/File:RybnoeDistrict_06-13_Konstantinovo_Oka_River_01.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_201.jpg",
+      "bytes": 698569,
+      "source": "https://commons.wikimedia.org/wiki/File:RybnoeDistrict_06-13_Konstantinovo_Oka_River_02.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_202.jpg",
+      "bytes": 734031,
+      "source": "https://commons.wikimedia.org/wiki/File:RybnoeDistrict_06-13_Konstantinovo_Oka_River_03.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

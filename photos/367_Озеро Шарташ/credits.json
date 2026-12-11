@@ -1,0 +1,26 @@
+{
+  "waterbody": "Озеро Шарташ",
+  "credits": [
+    {
+      "file": "photo_36600.jpg",
+      "bytes": 636413,
+      "source": "https://commons.wikimedia.org/wiki/File:Shartash_Lake_(August_2022)_-_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Vyacheslav_Bukharov\" title=\"User:Vyacheslav Bukharov\">Vyacheslav Bukharov</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_36601.jpg",
+      "bytes": 261475,
+      "source": "https://commons.wikimedia.org/wiki/File:Yekaterinburg_Shartash_Lake_2020-08_1598713878.JPG",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q110446558\" class=\"extiw\" title=\"d:Q110446558\">Artyom Svetlov</a></bdi>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_36602.jpg",
+      "bytes": 356992,
+      "source": "https://commons.wikimedia.org/wiki/File:Shartash_natural_complex,_Yekaterinburg_36.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:MBH\" title=\"User:MBH\">MBH</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

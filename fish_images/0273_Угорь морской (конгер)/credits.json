@@ -1,0 +1,33 @@
+{
+  "fish": "Угорь морской (конгер)",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 293714,
+      "source": "https://commons.wikimedia.org/wiki/File:European_conger.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:West_Brom_4ever\" title=\"User:West Brom 4ever\">West Brom 4ever</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 113516,
+      "source": "https://commons.wikimedia.org/wiki/File:Conger_conger_Gervais.jpg",
+      "author": "Gervais et Boulart",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 287528,
+      "source": "https://commons.wikimedia.org/wiki/File:Conger_conger_it.jpg",
+      "author": "SUBnormali Team",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 273030,
+      "source": "https://commons.wikimedia.org/wiki/File:Meeraal_Conger_conger_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Holleday\" title=\"User:Holleday\">Holger Krisp</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

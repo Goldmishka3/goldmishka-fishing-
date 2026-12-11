@@ -1,0 +1,33 @@
+{
+  "fish": "Гольян озёрный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 373335,
+      "source": "https://commons.wikimedia.org/wiki/File:Stamp_of_Ukraine_s1787_%E2%80%931794.jpg",
+      "author": "Ukrposhta",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 208406,
+      "source": "https://commons.wikimedia.org/wiki/File:Rhynchocypris_percnurus_Yamano2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 241422,
+      "source": "https://commons.wikimedia.org/wiki/File:Rhynchocypris_percnurus_Yamano1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 171260,
+      "source": "https://commons.wikimedia.org/wiki/File:Rhynchocypris_percnurus_Otaru2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

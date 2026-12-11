@@ -1,0 +1,33 @@
+{
+  "fish": "Окунь речной (обыкновенный)",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 298115,
+      "source": "https://commons.wikimedia.org/wiki/File:Perca_fluviatilis_2008_G1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 342371,
+      "source": "https://commons.wikimedia.org/wiki/File:Perca_fluviatilis_resize.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/lt:User:Algirdas\" class=\"extiw\" title=\"w:lt:User:Algirdas\">Algirdas</a> at <a href=\"https://en.wikipedia.org/wiki/lt:\" class=\"extiw\" title=\"w:lt:\">Lithuanian Wikipedia</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 104037,
+      "source": "https://commons.wikimedia.org/wiki/File:Perche_commune_perca_fluviatilis_Alfort.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 289917,
+      "source": "https://commons.wikimedia.org/wiki/File:Egli_(Perca_fluviatilis).jpg",
+      "author": "<a href=\"//www.flickr.com/people/14468852@N06\" class=\"extiw\" title=\"flickruser:14468852@N06\">Christa Rohrbach</a>",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Колыма",
+  "credits": [
+    {
+      "file": "photo_9700.jpg",
+      "bytes": 483835,
+      "source": "https://commons.wikimedia.org/wiki/File:Laika_ac_Kolyma_Highway_(6479422651).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/68240136@N02\">Laika ac</a> from USA",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_9701.jpg",
+      "bytes": 1192569,
+      "source": "https://commons.wikimedia.org/wiki/File:Autumn_snow_along_the_Kolyma_River,_Siberia_(MODIS_2017-10-12).jpg",
+      "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_9702.jpg",
+      "bytes": 1539508,
+      "source": "https://commons.wikimedia.org/wiki/File:Kolyma_Lowland_ONC_C-7_(2)_(cropped_to_Kolyma).jpg",
+      "author": "Defense Mapping Agency Aerospace Center, St. Louis Air Force Station, Mo.",
+      "license": "Public domain"
+    }
+  ]
+}

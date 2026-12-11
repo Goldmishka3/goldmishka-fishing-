@@ -1,0 +1,26 @@
+{
+  "waterbody": "Шари",
+  "credits": [
+    {
+      "file": "photo_6100.jpg",
+      "bytes": 196181,
+      "source": "https://commons.wikimedia.org/wiki/File:Heliconius_sara_sara_MHNT.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_6101.jpg",
+      "bytes": 610388,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%BE%D0%BC%D0%B0%D0%B7%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D1%96_%D1%88%D0%B0%D1%80%D0%B8._%D0%9F%D0%BE%D1%80%D0%BE%D0%B4%D0%B0,_%D0%B2%D1%96%D0%B4%D0%BA%D1%80%D0%B8%D1%82%D0%B0_%D0%B4%D0%B6%D0%B5%D1%80%D0%B5%D0%BB%D0%BE%D0%BC.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Taras_Zolotavin\" title=\"User:Taras Zolotavin\">Taras Zolotavin</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_6102.jpg",
+      "bytes": 1213421,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B0%D1%80%D0%B8_(%D0%94%D0%B0%D0%B3%D0%B5%D1%81%D1%82%D0%B0%D0%BD).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Askhab_Dargo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Askhab Dargo (page does not exist)\">Askhab Dargo</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

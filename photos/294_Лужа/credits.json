@@ -1,0 +1,26 @@
+{
+  "waterbody": "Лужа",
+  "credits": [
+    {
+      "file": "photo_29300.jpg",
+      "bytes": 1735092,
+      "source": "https://commons.wikimedia.org/wiki/File:Reflet-tour-Eiffel-Paris-Luc-Viatour.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lviatour\" title=\"User:Lviatour\">Lviatour</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_29301.jpg",
+      "bytes": 632225,
+      "source": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_in_a_puddle_(Barras).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Barras\" title=\"User:Barras\">Barras</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_29302.jpg",
+      "bytes": 642379,
+      "source": "https://commons.wikimedia.org/wiki/File:VKG_Ojamaa_kaevandus.jpg",
+      "author": "Kaupo Kikkas",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

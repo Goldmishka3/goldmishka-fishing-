@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ловозеро",
+  "credits": [
+    {
+      "file": "photo_16000.jpg",
+      "bytes": 622097,
+      "source": "https://commons.wikimedia.org/wiki/File:Lovozero_Lake.JPG",
+      "author": "Sidik iz PTU",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_16001.jpg",
+      "bytes": 446750,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B8%D1%86%D0%B0_%D0%B2_%D0%9B%D0%BE%D0%B2%D0%BE%D0%B7%D0%B5%D1%80%D0%BE.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%9F%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D0%B8%D0%BD%D0%B5%D1%86&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Полярнинец (page does not exist)\">Полярнинец</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_16002.jpg",
+      "bytes": 269622,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6_%D0%B2_%D0%9B%D0%BE%D0%B2%D0%BE%D0%B7%D0%B5%D1%80%D0%BE.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%9F%D0%BE%D0%BB%D1%8F%D1%80%D0%BD%D0%B8%D0%BD%D0%B5%D1%86&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Полярнинец (page does not exist)\">Полярнинец</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

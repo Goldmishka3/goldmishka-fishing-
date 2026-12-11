@@ -1,0 +1,33 @@
+{
+  "fish": "Каламоихт",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 105620,
+      "source": "https://commons.wikimedia.org/wiki/File:Akwa19_reedfish.jpg",
+      "author": "<a href=\"https://pl.wikipedia.org/wiki/user:Lcamtuf\" class=\"extiw\" title=\"pl:user:Lcamtuf\">Michał Zalewski</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 86641,
+      "source": "https://commons.wikimedia.org/wiki/File:Erpetoichthys_calabaricus_1923.jpg",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 155542,
+      "source": "https://commons.wikimedia.org/wiki/File:Erpetoichthys_calabaricus_-_Fl%C3%B6sselaal.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:5snake5\" title=\"User:5snake5\">5snake5</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 172283,
+      "source": "https://commons.wikimedia.org/wiki/File:Ropefish_(HPIM0551).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Trougnouf\" title=\"User:Trougnouf\">Trougnouf</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

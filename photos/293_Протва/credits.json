@@ -1,0 +1,26 @@
+{
+  "waterbody": "Протва",
+  "credits": [
+    {
+      "file": "photo_29200.jpg",
+      "bytes": 885232,
+      "source": "https://commons.wikimedia.org/wiki/File:Protva-obninsk.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_29201.jpg",
+      "bytes": 748472,
+      "source": "https://commons.wikimedia.org/wiki/File:Rusinovo_Protva_river_04.jpg",
+      "author": "Photo: <a href=\"//commons.wikimedia.org/wiki/User:NVO\" title=\"User:NVO\">User:NVO</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_29202.jpg",
+      "bytes": 835705,
+      "source": "https://commons.wikimedia.org/wiki/File:Protva_river._Borisovo_village._Mozhaysky_district.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:SLKozhin\" title=\"User:SLKozhin\">SLKozhin</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

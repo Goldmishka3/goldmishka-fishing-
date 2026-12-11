@@ -1,0 +1,26 @@
+{
+  "waterbody": "Западная Двина",
+  "credits": [
+    {
+      "file": "photo_30500.jpg",
+      "bytes": 620334,
+      "source": "https://commons.wikimedia.org/wiki/File:Zapadnaya_Dvina,_Tver_Oblast,_Russia_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161027114513/http://www.panoramio.com/user/5441114?with_photo_id=76312392\">Svetlov Artem</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_30501.jpg",
+      "bytes": 695957,
+      "source": "https://commons.wikimedia.org/wiki/File:Zapadnaya_Dvina,_Tver_Oblast,_Russia_-_panoramio_(1).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161025080107/http://www.panoramio.com/user/5441114?with_photo_id=76312376\">Svetlov Artem</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_30502.jpg",
+      "bytes": 893289,
+      "source": "https://commons.wikimedia.org/wiki/File:Zapadnaya_Dvina,_Tver_Oblast,_Russia_-_panoramio_(2).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161024165055/http://www.panoramio.com/user/5441114?with_photo_id=76312426\">Svetlov Artem</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

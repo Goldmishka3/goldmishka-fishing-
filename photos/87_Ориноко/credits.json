@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ориноко",
+  "credits": [
+    {
+      "file": "photo_8600.jpg",
+      "bytes": 213196,
+      "source": "https://commons.wikimedia.org/wiki/File:Panoramica_del_rio_orinoco_en_amazonas.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Shishoxisrax&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Shishoxisrax (page does not exist)\">Shishoxisrax</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_8601.jpg",
+      "bytes": 141722,
+      "source": "https://commons.wikimedia.org/wiki/File:JCB_Orinoco_River_Survey_1803.jpg",
+      "author": "Alexander Briarly",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_8602.jpg",
+      "bytes": 798263,
+      "source": "https://commons.wikimedia.org/wiki/File:Tierleben_am_mittleren_Orinoco,_Anton_Goering,_MuseumBurgPosterstein.jpg",
+      "author": "<div class=\"fn value\"> Anton Goering</div>",
+      "license": "CC0"
+    }
+  ]
+}

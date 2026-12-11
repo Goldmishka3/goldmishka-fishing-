@@ -1,0 +1,33 @@
+{
+  "fish": "Карась серебряный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 160379,
+      "source": "https://commons.wikimedia.org/wiki/File:Carassius_gibelio_2008_G1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 347766,
+      "source": "https://commons.wikimedia.org/wiki/File:Carassius_gibelio_Variations_G1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 305112,
+      "source": "https://commons.wikimedia.org/wiki/File:Carassius_gibelio_male_head_2009_G1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 178539,
+      "source": "https://commons.wikimedia.org/wiki/File:Carassius_wild_golden_fish_2013_G1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Волгоградское",
+  "credits": [
+    {
+      "file": "photo_17600.jpg",
+      "bytes": 442386,
+      "source": "https://commons.wikimedia.org/wiki/File:Shcherbakovskaya_Bay_001.JPG",
+      "author": "Администрация Волгоградской области",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_17601.jpg",
+      "bytes": 731074,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B5_%D0%BC%D0%BE%D1%80%D0%B5_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161027212121/http://www.panoramio.com/user/2781481?with_photo_id=97224715\">Natalia Semenova</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_17602.jpg",
+      "bytes": 860069,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B5_%D0%B2%D0%BE%D0%B4%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B8%D0%BB%D0%B8%D1%89%D0%B5_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161103145252/http://www.panoramio.com/user/6872614?with_photo_id=130498148\">Сашка Денисов</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

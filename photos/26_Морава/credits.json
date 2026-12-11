@@ -1,0 +1,26 @@
+{
+  "waterbody": "Морава",
+  "credits": [
+    {
+      "file": "photo_2500.jpg",
+      "bytes": 396549,
+      "source": "https://commons.wikimedia.org/wiki/File:Dev%C3%ADn_Castle_and_Morava-Danube_Confluence_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Uoaei1\" title=\"User:Uoaei1\">Uoaei1</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2501.jpg",
+      "bytes": 393523,
+      "source": "https://commons.wikimedia.org/wiki/File:Dev%C3%ADn_Castle_and_Morava-Danube_Confluence_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Uoaei1\" title=\"User:Uoaei1\">Uoaei1</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2502.jpg",
+      "bytes": 870433,
+      "source": "https://commons.wikimedia.org/wiki/File:Morava_Lev%C3%A1rky.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Luk%C3%A1%C4%8D_Peter&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Lukáč Peter (page does not exist)\">Lukáč Peter</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Иньва",
+  "credits": [
+    {
+      "file": "photo_34100.jpg",
+      "bytes": 638750,
+      "source": "https://commons.wikimedia.org/wiki/File:Chor%C3%A9gies_d%27Orange_2008_Inva_Mula_dans_le_r%C3%B4le_de_Marguerite_avec_Roberto_Alagna.jpg",
+      "author": "Jean-Louis Zimmermann",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_34101.jpg",
+      "bytes": 1011285,
+      "source": "https://commons.wikimedia.org/wiki/File:Chor%C3%A9gies_d%27Orange_2008_Inva_Mula_et_Roberto_Alagna_dans_Faust.jpg",
+      "author": "Jean-Louis Zimmermann",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_34102.jpg",
+      "bytes": 1112539,
+      "source": "https://commons.wikimedia.org/wiki/File:Pint._H._Vernet,_ed._M._L%C2%B4armee,_H._Inva.,_Napole%C3%A3o,_Bata._de_I%C3%A9na_1806,_Fran%C3%A7a,_Arquivo_de_Villa_M%C2%AA_A%C3%A7ores.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Luissilveira\" title=\"User:Luissilveira\">José Luís Ávila Silveira/Pedro Noronha e Costa</a> (Arquivo de Villa Maria)",
+      "license": "Public domain"
+    }
+  ]
+}

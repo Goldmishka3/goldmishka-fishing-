@@ -1,0 +1,26 @@
+{
+  "waterbody": "Эбро",
+  "credits": [
+    {
+      "file": "photo_1800.jpg",
+      "bytes": 309436,
+      "source": "https://commons.wikimedia.org/wiki/File:Ebro_FL_Sign_SR79.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:RoyalbroilAlt\" title=\"User:RoyalbroilAlt\">Royalbroil</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1801.jpg",
+      "bytes": 561805,
+      "source": "https://commons.wikimedia.org/wiki/File:Nacimiento_del_Ebro_3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Adam_Cli&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Adam Cli (page does not exist)\">Adam Cli</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1802.jpg",
+      "bytes": 870187,
+      "source": "https://commons.wikimedia.org/wiki/File:M%C3%B3ra_d%27Ebre_-_53108275811.jpg",
+      "author": "Jorge Franganillo",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Теза",
+  "credits": [
+    {
+      "file": "photo_3600.jpg",
+      "bytes": 840422,
+      "source": "https://commons.wikimedia.org/wiki/File:Theza.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Wayne77\" title=\"User:Wayne77\">Wayne77</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3601.jpg",
+      "bytes": 1075222,
+      "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A9za_-_Monument_aux_morts.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Culex\" title=\"User:Culex\">Fabricio Cardenas</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3602.jpg",
+      "bytes": 713999,
+      "source": "https://commons.wikimedia.org/wiki/File:Th%C3%A9za_-_Mairie.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Culex\" title=\"User:Culex\">Fabricio Cardenas</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

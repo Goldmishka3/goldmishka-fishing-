@@ -1,0 +1,33 @@
+{
+  "fish": "Белоглазка",
+  "credits": [
+    {
+      "file": "photo_1.png",
+      "bytes": 69617,
+      "source": "https://commons.wikimedia.org/wiki/File:Abramis_sapa.png",
+      "author": "Pallas",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 340378,
+      "source": "https://commons.wikimedia.org/wiki/File:Unsere_S%C3%BC%C3%9Fwasserfische_(Tafel_42)_(6102604885).jpg",
+      "author": "Walter, Emil",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 180081,
+      "source": "https://commons.wikimedia.org/wiki/File:Japanese_white-eye_at_Tenn%C5%8Dji_Park_in_Osaka,_January_2016_II.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Laitche\" title=\"User:Laitche\">Laitche</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 199152,
+      "source": "https://commons.wikimedia.org/wiki/File:Japanese_white-eye_at_Tenn%C5%8Dji_Park_in_Osaka,_January_2016_III.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Laitche\" title=\"User:Laitche\">Laitche</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

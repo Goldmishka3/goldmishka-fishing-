@@ -1,0 +1,33 @@
+{
+  "fish": "Пираруку",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 365401,
+      "source": "https://commons.wikimedia.org/wiki/File:Arapaima_gigas_5147.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Teacoolish\" title=\"User:Teacoolish\">T.Voekler</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 214648,
+      "source": "https://commons.wikimedia.org/wiki/File:Arapaima_(Arapaima_gigas)_5.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/28567825@N03\">Cliff</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 209824,
+      "source": "https://commons.wikimedia.org/wiki/File:Arapaima_gigas_captivity.jpg",
+      "author": "<table style=\"margin: 1.5em auto; width:60%; background-color:#CCCCCC; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td align=\"center\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Dialog-warning.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/120px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"80\" height=\"80\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/250px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"48\" data-file-height=\"48\"></a></span> </td> <td><b>This illustration</b> <b>was made by</b> <i><b><a href=\"//commons.wikimedia.org/wiki/User:Citron\" title=\"User:Citron\"><b>Citron</b></a></b></i> <p>You must credit this : <i>Citron / CC-BY-SA-3.0</i> </p> </td></tr></tbody></table>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 409385,
+      "source": "https://commons.wikimedia.org/wiki/File:Arapaima_gigas_in_aqua_park.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Gant223\" title=\"User:Gant223\">Gant223</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

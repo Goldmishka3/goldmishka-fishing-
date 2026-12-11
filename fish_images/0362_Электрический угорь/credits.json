@@ -1,0 +1,33 @@
+{
+  "fish": "Электрический угорь",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 264707,
+      "source": "https://commons.wikimedia.org/wiki/File:Electrophorus_electricus_3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Stan_Shebs\" title=\"User:Stan Shebs\">Stan Shebs</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 360350,
+      "source": "https://commons.wikimedia.org/wiki/File:Electric-eel.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Stevenj\" title=\"User:Stevenj\">Steven G. Johnson</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 390791,
+      "source": "https://commons.wikimedia.org/wiki/File:Electrophorus_electricus_01_by_Line1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lin%C3%A91\" title=\"User:Liné1\">Liné1</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 270259,
+      "source": "https://commons.wikimedia.org/wiki/File:Electrophoridae_Electrophorus_electricus_(5806481021).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/20087733@N00\">Clinton &amp; Charles Robertson</a> from RAF Lakenheath, UK &amp; San Marcos, TX, USA &amp; UK",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

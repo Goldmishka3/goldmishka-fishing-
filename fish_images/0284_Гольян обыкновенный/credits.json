@@ -1,0 +1,33 @@
+{
+  "fish": "Гольян обыкновенный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 122619,
+      "source": "https://commons.wikimedia.org/wiki/File:Phoxinus_phoxinus_Prague_Vltava.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 356152,
+      "source": "https://commons.wikimedia.org/wiki/File:Phoxinus_phoxinus_Prague_Vltava1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 166712,
+      "source": "https://commons.wikimedia.org/wiki/File:Phoxinus_phoxinus_Prague_Vltava_2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 188876,
+      "source": "https://commons.wikimedia.org/wiki/File:Phoxinus_phoxinus_Prague_Vltava_3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Karelj\" title=\"User:Karelj\">Karelj</a>",
+      "license": "Public domain"
+    }
+  ]
+}

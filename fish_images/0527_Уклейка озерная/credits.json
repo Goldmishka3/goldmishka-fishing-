@@ -1,0 +1,33 @@
+{
+  "fish": "Уклейка озерная",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 197771,
+      "source": "https://commons.wikimedia.org/wiki/File:AlburnusAlburnus1.JPG",
+      "author": "Piet Spaans",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 266434,
+      "source": "https://commons.wikimedia.org/wiki/File:Alburnus_alburnus_female.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Viridiflavus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Viridiflavus (page does not exist)\">Viridiflavus</a>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 179713,
+      "source": "https://commons.wikimedia.org/wiki/File:Alburnus_alburnus_cropped.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Viridiflavus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Viridiflavus (page does not exist)\">Viridiflavus</a>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 370140,
+      "source": "https://commons.wikimedia.org/wiki/File:Alburnus_alburnus.JPG",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/cs:Wikipedista:Reaperman\" class=\"extiw\" title=\"w:cs:Wikipedista:Reaperman\">Reaperman</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

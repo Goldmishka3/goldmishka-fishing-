@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ханка",
+  "credits": [
+    {
+      "file": "photo_16800.jpg",
+      "bytes": 575927,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A5%D0%B0%D0%BD%D0%BA%D0%B0.jpg",
+      "author": "Романвер",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_16801.jpg",
+      "bytes": 1232302,
+      "source": "https://commons.wikimedia.org/wiki/File:Dictamnus_albus_near_Khanka_Lake_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Neux-Neux&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Neux-Neux (page does not exist)\">Neux-Neux</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_16802.jpg",
+      "bytes": 624687,
+      "source": "https://commons.wikimedia.org/wiki/File:Dictamnus_albus_near_Khanka_Lake_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Neux-Neux&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Neux-Neux (page does not exist)\">Neux-Neux</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

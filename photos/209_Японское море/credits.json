@@ -1,0 +1,26 @@
+{
+  "waterbody": "Японское море",
+  "credits": [
+    {
+      "file": "photo_20800.jpg",
+      "bytes": 643397,
+      "source": "https://commons.wikimedia.org/wiki/File:Cloud_shadows_on_the_sea.jpg",
+      "author": "Joi",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_20801.jpg",
+      "bytes": 540480,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F,_%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D0%BC%D0%BE%D1%80%D0%B5,_%D0%B7%D0%B0%D0%BB%D0%B8%D0%B2_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Andshel\" title=\"User:Andshel\">Andshel</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_20802.jpg",
+      "bytes": 674605,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B5_%D0%BC%D0%BE%D1%80%D0%B5_%D1%81_%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D0%B0_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B0.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Zakatzakat&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Zakatzakat (page does not exist)\">Zakatzakat</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

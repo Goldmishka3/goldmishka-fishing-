@@ -1,0 +1,26 @@
+{
+  "waterbody": "Осётр",
+  "credits": [
+    {
+      "file": "photo_2800.jpg",
+      "bytes": 350940,
+      "source": "https://commons.wikimedia.org/wiki/File:Acipenser_baerii_Kiemen.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Haplochromis\" title=\"User:Haplochromis\">Haplochromis</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2801.jpg",
+      "bytes": 494682,
+      "source": "https://commons.wikimedia.org/wiki/File:Acipenser_baerii_Kopf.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Haplochromis\" title=\"User:Haplochromis\">Haplochromis</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2802.jpg",
+      "bytes": 589926,
+      "source": "https://commons.wikimedia.org/wiki/File:Serebryanye_Prudy_(MosOblast)_03-2014_img07-Osyotr_River.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

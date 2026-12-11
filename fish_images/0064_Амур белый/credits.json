@@ -1,0 +1,33 @@
+{
+  "fish": "Амур белый",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 20310,
+      "source": "https://commons.wikimedia.org/wiki/File:Grass-Carp1web.jpg",
+      "author": "",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 243715,
+      "source": "https://commons.wikimedia.org/wiki/File:Ctenopharyngodon_idella_01_Pengo.jpg",
+      "author": "",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 165189,
+      "source": "https://commons.wikimedia.org/wiki/File:Ctenopharyngodon_idella_in_aquarium.JPG",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/cs:Wikipedista:Reaperman\" class=\"extiw\" title=\"w:cs:Wikipedista:Reaperman\">Reaperman</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 369015,
+      "source": "https://commons.wikimedia.org/wiki/File:Ctenopharyngodon_idella.jpg",
+      "author": "<a href=\"https://cs.wikipedia.org/wiki/User:Dezidor\" class=\"extiw\" title=\"cs:User:Dezidor\">Dezidor</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

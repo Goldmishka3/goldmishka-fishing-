@@ -1,0 +1,33 @@
+{
+  "fish": "Ставрида",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 58915,
+      "source": "https://commons.wikimedia.org/wiki/File:Trachurus_trachurus_France.jpg",
+      "author": "jujurenoult",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 463078,
+      "source": "https://commons.wikimedia.org/wiki/File:Trachurus_trachurus_Russia.jpg",
+      "author": "ev_samarin",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 143791,
+      "source": "https://commons.wikimedia.org/wiki/File:Otolithes_de_Trachurus_trachurus_(Ifremer_00668-78054_-_31389).jpg",
+      "author": "Isabelle Cheret, Jean-Herve Bourdeix, Luisa Metral",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 218364,
+      "source": "https://commons.wikimedia.org/wiki/File:Otolithes_de_Trachurus_trachurus_(Ifremer_00668-78054_-_31386).jpg",
+      "author": "Isabelle Cheret, Jean-Herve Bourdeix, Luisa Metral",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

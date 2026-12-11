@@ -1,0 +1,26 @@
+{
+  "waterbody": "Онега (река)",
+  "credits": [
+    {
+      "file": "photo_5000.jpg",
+      "bytes": 567309,
+      "source": "https://commons.wikimedia.org/wiki/File:OnegaRiver_0324.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ludvig14\" title=\"User:Ludvig14\">Ludvig14</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_5001.jpg",
+      "bytes": 684782,
+      "source": "https://commons.wikimedia.org/wiki/File:OnegaRiver_0319.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ludvig14\" title=\"User:Ludvig14\">Ludvig14</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_5002.jpg",
+      "bytes": 735919,
+      "source": "https://commons.wikimedia.org/wiki/File:MaloyeSharkovo(Okulikha)_Chekuyevskoye_008_5626.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ludvig14\" title=\"User:Ludvig14\">Ludvig14</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

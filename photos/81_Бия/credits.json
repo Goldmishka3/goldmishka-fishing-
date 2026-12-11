@@ -1,0 +1,26 @@
+{
+  "waterbody": "Бия",
+  "credits": [
+    {
+      "file": "photo_8000.jpg",
+      "bytes": 269902,
+      "source": "https://commons.wikimedia.org/wiki/File:Equine_evolution.jpg",
+      "author": "H. Zell (<a href=\"//commons.wikimedia.org/wiki/User:Llez\" title=\"User:Llez\">User:Llez</a>)",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_8001.jpg",
+      "bytes": 1259449,
+      "source": "https://commons.wikimedia.org/wiki/File:Henry_Fuseli_-_Hephaestus,_Bia_and_Crato_Securing_Prometheus_on_Mount_Caucasus_-_Google_Art_Project.jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Henry_Fuseli\" class=\"extiw\" title=\"w:en:Henry Fuseli\"><span title=\"Swiss born British painter, draughtsman and writer on art (1741–1825)\">Henry Fuseli</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_8002.jpg",
+      "bytes": 584856,
+      "source": "https://commons.wikimedia.org/wiki/File:Artybash_PerluMountain_014_2040.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ludvig14\" title=\"User:Ludvig14\">Ludvig14</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

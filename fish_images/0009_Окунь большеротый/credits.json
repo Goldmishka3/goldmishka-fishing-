@@ -1,0 +1,33 @@
+{
+  "fish": "Окунь большеротый",
+  "credits": [
+    {
+      "file": "photo_1.jpeg",
+      "bytes": 97728,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_36056_Huro_Nigricans_(The_Black_Bass_of_the_Huron).jpeg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Sir_William_Jardine,_7th_Baronet\" class=\"extiw\" title=\"w:en:Sir William Jardine, 7th Baronet\"><span title=\"Scottish ornithologist and naturalist (1800–1874)\">Sir William Jardine, 7th Baronet</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpeg",
+      "bytes": 91393,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_36068_Grystes_Salmoides_(The_Salmon-Formed_Growler).jpeg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Sir_William_Jardine,_7th_Baronet\" class=\"extiw\" title=\"w:en:Sir William Jardine, 7th Baronet\"><span title=\"Scottish ornithologist and naturalist (1800–1874)\">Sir William Jardine, 7th Baronet</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpeg",
+      "bytes": 89512,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_35693_Grystes_salmoides_--_Persico-trota.jpeg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q20898614\" class=\"extiw\" title=\"d:Q20898614\"><span title=\"Italian ichthyologist\">Felice Supino</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 234840,
+      "source": "https://commons.wikimedia.org/wiki/File:Micropterus_salmoides_Lake_Biwa_Museum1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

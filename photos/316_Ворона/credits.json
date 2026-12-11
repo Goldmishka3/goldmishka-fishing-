@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ворона",
+  "credits": [
+    {
+      "file": "photo_31500.jpg",
+      "bytes": 551628,
+      "source": "https://commons.wikimedia.org/wiki/File:Corvus_caurinus_(profile).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ianare\" title=\"User:Ianare\">Ianaré Sévi</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_31501.jpg",
+      "bytes": 272373,
+      "source": "https://commons.wikimedia.org/wiki/File:Corvus_splendens_feasting_@_Kuala_Lumpur_(5s,_p2).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:GerifalteDelSabana\" title=\"User:GerifalteDelSabana\">GerifalteDelSabana</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_31502.jpg",
+      "bytes": 304737,
+      "source": "https://commons.wikimedia.org/wiki/File:Corvus_coronoides_-_Doughboy_Head.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:JJ_Harrison\" title=\"User:JJ Harrison\">JJ Harrison</a> (<a rel=\"nofollow\" class=\"external free\" href=\"https://tiny.jjharrison.com.au/t/ZoQvcc05qhmjQ9eE\">https://tiny.jjharrison.com.au/t/ZoQvcc05qhmjQ9eE</a>)",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

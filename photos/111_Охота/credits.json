@@ -1,0 +1,26 @@
+{
+  "waterbody": "Охота",
+  "credits": [
+    {
+      "file": "photo_11000.jpg",
+      "bytes": 615645,
+      "source": "https://commons.wikimedia.org/wiki/File:Equestrian_Portrait_of_Cornelis_(1639%E2%80%931680)_and_Michiel_Pompe_van_Meerdervoort_(1638%E2%80%931653)_with_Their_Tutor_and_Coachman_(%22Starting_for_the_Hunt%22)_MET_DP146442.jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Aelbert_Cuyp\" class=\"extiw\" title=\"w:en:Aelbert Cuyp\"><span title=\"Dutch landscape painter (1620-1691)\">Aelbert Cuyp</span></a></bdi>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_11001.jpg",
+      "bytes": 441482,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%85%D0%BE%D1%82%D0%B0_%D0%92%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q16631850\" class=\"extiw\" title=\"d:Q16631850\"><span title=\"Russian painter\">Sergey Seminovich Voroshiloff</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_11002.jpg",
+      "bytes": 385495,
+      "source": "https://commons.wikimedia.org/wiki/File:135_Black-backed_jackal_hunting_for_food_at_Cape_cross_Photo_by_Giles_Laurent.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Giles_Laurent\" title=\"User:Giles Laurent\">Giles Laurent</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

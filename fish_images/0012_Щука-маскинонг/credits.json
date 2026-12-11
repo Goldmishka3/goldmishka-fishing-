@@ -1,0 +1,33 @@
+{
+  "fish": "Щука-маскинонг",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 87222,
+      "source": "https://commons.wikimedia.org/wiki/File:Muskellunge_USFWS.jpg",
+      "author": "Knepp, Timothy - U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 522442,
+      "source": "https://commons.wikimedia.org/wiki/File:Esox_masquinongy.jpg",
+      "author": "Engbretson, Eric / U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 330947,
+      "source": "https://commons.wikimedia.org/wiki/File:Esox_masquinongyeditcrop.jpg",
+      "author": "Engbretson, Eric / U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 147170,
+      "source": "https://commons.wikimedia.org/wiki/File:Esox_masquinongy_(muskellunge)_1.jpg",
+      "author": "James St. John",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

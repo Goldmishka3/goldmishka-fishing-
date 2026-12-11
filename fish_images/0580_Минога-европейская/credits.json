@@ -1,0 +1,33 @@
+{
+  "fish": "Минога-европейская",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 614095,
+      "source": "https://commons.wikimedia.org/wiki/File:Lampetra_planeri_202155684.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1638987\">mnauky</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 335052,
+      "source": "https://commons.wikimedia.org/wiki/File:Lampetra_planeri_119292092.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/693281\">Valentin Moser</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 345018,
+      "source": "https://commons.wikimedia.org/wiki/File:Lampetra_planeri_76209769.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/175009\">Julien Renoult</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 234493,
+      "source": "https://commons.wikimedia.org/wiki/File:Lampetra_planeri_76209247.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/175009\">Julien Renoult</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

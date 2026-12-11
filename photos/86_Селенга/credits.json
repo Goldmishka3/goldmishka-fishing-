@@ -1,0 +1,26 @@
+{
+  "waterbody": "Селенга",
+  "credits": [
+    {
+      "file": "photo_8500.jpg",
+      "bytes": 434852,
+      "source": "https://commons.wikimedia.org/wiki/File:Selenga_River_bridge.jpg",
+      "author": "No machine-readable author provided. <a href=\"//commons.wikimedia.org/wiki/User:InvictaHOG~commonswiki\" title=\"User:InvictaHOG~commonswiki\">InvictaHOG~commonswiki</a> assumed (based on copyright claims).",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_8501.jpg",
+      "bytes": 699227,
+      "source": "https://commons.wikimedia.org/wiki/File:Selenga_von_oben.jpg",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/de:User:Aineias\" class=\"extiw\" title=\"w:de:User:Aineias\">Aineias</a> at <a href=\"https://en.wikipedia.org/wiki/de:\" class=\"extiw\" title=\"w:de:\">German Wikipedia</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_8502.jpg",
+      "bytes": 888861,
+      "source": "https://commons.wikimedia.org/wiki/File:Selenga_river_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161010200538/http://www.panoramio.com/user/655646?with_photo_id=5507121\">Alex Ang</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

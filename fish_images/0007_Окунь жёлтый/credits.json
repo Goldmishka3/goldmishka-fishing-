@@ -1,0 +1,33 @@
+{
+  "fish": "Окунь жёлтый",
+  "credits": [
+    {
+      "file": "photo_1.jpeg",
+      "bytes": 77687,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_35995_Yellow_Perch_(Perca_flavescens).jpeg",
+      "author": "C. W. Nash",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 370659,
+      "source": "https://commons.wikimedia.org/wiki/File:D3149-1._yellow_perch_(Perca_flavescens).jpg",
+      "author": "Robert Colletta",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 273804,
+      "source": "https://commons.wikimedia.org/wiki/File:Perca_flavescens_404567755.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/7067295\">qfc79</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 204511,
+      "source": "https://commons.wikimedia.org/wiki/File:Perca_flavescens_447339050.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/7067295\">Fizzishin</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

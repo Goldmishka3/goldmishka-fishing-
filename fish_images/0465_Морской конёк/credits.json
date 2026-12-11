@@ -1,0 +1,33 @@
+{
+  "fish": "Морской конёк",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 479577,
+      "source": "https://commons.wikimedia.org/wiki/File:LongSnoutedSeahorse1600ppx.jpg",
+      "author": "<b><a href=\"//commons.wikimedia.org/w/index.php?title=User:Fastily&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Fastily (page does not exist)\"><span style='font-family: \"Trebuchet MS\"; color:#4B0082'><big>F</big><small>ASTILY</small></span></a></b> <sup><small><a href=\"//commons.wikimedia.org/wiki/User_talk:Fastily\" title=\"User talk:Fastily\"><span style=\"color: #4B0082;\">(T<small>ALK</small>)</span></a></small></sup>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 233769,
+      "source": "https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_(on_Ascophyllum_nodosum).jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Biopics\" title=\"User:Biopics\">Hans Hillewaert</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 469954,
+      "source": "https://commons.wikimedia.org/wiki/File:Hippocampus_guttulatus.102_-_Aquarium_Finisterrae.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Drow_male\" title=\"User:Drow male\">Fernando Losada Rodríguez</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 246386,
+      "source": "https://commons.wikimedia.org/wiki/File:Rencontre_entre_des_plongeurs_et_un_hippocampe_mouchet%C3%A9_(Hippocampus_guttulatus)_(Ifremer_00560-67192_-_21919).jpg",
+      "author": "Olivier Dugornay (Ifremer)",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

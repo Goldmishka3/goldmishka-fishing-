@@ -1,0 +1,26 @@
+{
+  "waterbody": "Хава",
+  "credits": [
+    {
+      "file": "photo_31800.jpg",
+      "bytes": 363360,
+      "source": "https://commons.wikimedia.org/wiki/File:Eira_barbara_329052488.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/476574\">Leslie</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_31801.jpg",
+      "bytes": 703976,
+      "source": "https://commons.wikimedia.org/wiki/File:Eira_barbara_254673358.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/2353577\">Demian Hiß</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_31802.jpg",
+      "bytes": 429702,
+      "source": "https://commons.wikimedia.org/wiki/File:Eira_barbara_59905379.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1197717\">Julia Wittmann</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

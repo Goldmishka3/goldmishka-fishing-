@@ -1,0 +1,33 @@
+{
+  "fish": "Угольная рыба",
+  "credits": [
+    {
+      "file": "photo_1.png",
+      "bytes": 28484,
+      "source": "https://commons.wikimedia.org/wiki/File:Anoplopoma_fimbria.png",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 219683,
+      "source": "https://commons.wikimedia.org/wiki/File:Meal_of_prepared_sablefish.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Whoisjohngalt\" title=\"User:Whoisjohngalt\">Whoisjohngalt</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 162990,
+      "source": "https://commons.wikimedia.org/wiki/File:Sablefish_(Anoplopoma_fimbria)_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bloopityboop\" title=\"User:Bloopityboop\">Bloopityboop</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 165207,
+      "source": "https://commons.wikimedia.org/wiki/File:Sablefish_(Anoplopoma_fimbria)_03.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bloopityboop\" title=\"User:Bloopityboop\">Bloopityboop</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

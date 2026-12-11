@@ -1,0 +1,33 @@
+{
+  "fish": "Барракуда большая",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 487899,
+      "source": "https://commons.wikimedia.org/wiki/File:Great_Barracuda_off_the_Netherland_Antilles.jpg",
+      "author": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/User:Aquaimages\" class=\"extiw\" title=\"wikipedia:User:Aquaimages\">Aquaimages</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>.",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 437238,
+      "source": "https://commons.wikimedia.org/wiki/File:Sphyraena_viridensis.jpg",
+      "author": "Víctor Cebollada",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 389533,
+      "source": "https://commons.wikimedia.org/wiki/File:Sphyraena_sphyraena_(Barracudas)_(22471310912).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/125940412@N06\">Lars Behnke</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 168929,
+      "source": "https://commons.wikimedia.org/wiki/File:Banco_de_gran_barracudas_(Sphyraena_barracuda),_parque_nacional_Ras_Muhammad,_Egipto,_2022-03-27,_DD_115.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

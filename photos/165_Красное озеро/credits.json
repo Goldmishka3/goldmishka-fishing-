@@ -1,0 +1,26 @@
+{
+  "waterbody": "Красное озеро",
+  "credits": [
+    {
+      "file": "photo_16400.jpg",
+      "bytes": 1030456,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B5_(%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B5)_1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ovlidas\" title=\"User:Ovlidas\">Ovlidas</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_16401.jpg",
+      "bytes": 1038006,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B5_(%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B5)_-_%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D0%BA.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ovlidas\" title=\"User:Ovlidas\">Ovlidas</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_16402.jpg",
+      "bytes": 145238,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B7%D0%B5%D1%80%D0%BE_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B5_(%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B5)_-_%D0%BF%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ovlidas\" title=\"User:Ovlidas\">Ovlidas</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

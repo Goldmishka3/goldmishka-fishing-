@@ -1,0 +1,33 @@
+{
+  "fish": "Горбуша",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 127589,
+      "source": "https://commons.wikimedia.org/wiki/File:Pink_salmon_FWS.jpg",
+      "author": "Timothy Knepp",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 227763,
+      "source": "https://commons.wikimedia.org/wiki/File:Humpback_Salmon_Adult_Male.jpg",
+      "author": "A. Hoen and Co.",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpeg",
+      "bytes": 218403,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_39953_Oncorhynchus_gorbuscha_(Walbaum)_Humpback_Salmon_Drawn_from_a_specimen_collected_in_Cook%27s_Inlet,_Alaska.jpeg",
+      "author": "Livingston Stone",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 301416,
+      "source": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_gorbuscha_karafutomasu.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Totti\" title=\"User:Totti\">Totti</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

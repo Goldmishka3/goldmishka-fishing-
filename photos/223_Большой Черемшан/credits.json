@@ -1,0 +1,26 @@
+{
+  "waterbody": "Большой Черемшан",
+  "credits": [
+    {
+      "file": "photo_22200.jpg",
+      "bytes": 522848,
+      "source": "https://commons.wikimedia.org/wiki/File:Bolcherem.jpg",
+      "author": "Сибгатуллин Рашит",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_22201.jpg",
+      "bytes": 165855,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%A7%D0%B5%D1%80%D0%B5%D0%BC%D1%88%D0%B0%D0%BD_(%D0%9C%D1%83%D0%BB%D0%BB%D0%BE%D0%B2%D0%BA%D0%B0).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Chelya&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Chelya (page does not exist)\">Chelya</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_22202.jpg",
+      "bytes": 338194,
+      "source": "https://commons.wikimedia.org/wiki/File:Bolshoy_Cheremshan_-_8834.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:ShinePhantom\" title=\"User:ShinePhantom\">ShinePhantom</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

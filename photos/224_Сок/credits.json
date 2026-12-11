@@ -1,0 +1,26 @@
+{
+  "waterbody": "Сок",
+  "credits": [
+    {
+      "file": "photo_22300.jpg",
+      "bytes": 675860,
+      "source": "https://commons.wikimedia.org/wiki/File:Sauk_County_Courthouse.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jeff_the_quiet\" title=\"User:Jeff the quiet\">Jeff the quiet</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_22301.jpg",
+      "bytes": 1109324,
+      "source": "https://commons.wikimedia.org/wiki/File:Sauk_County_Government_Building_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161029151112/http://www.panoramio.com/user/2184098?with_photo_id=107651105\">Corey Coyle</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_22302.jpg",
+      "bytes": 551847,
+      "source": "https://commons.wikimedia.org/wiki/File:Juice_bar_selling_oranges,_red_apples_and_other_fruits,_Clarke_Quay_MRT_station,_Singapore.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Basile_Morin\" title=\"User:Basile Morin\">Basile Morin</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

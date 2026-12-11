@@ -1,0 +1,26 @@
+{
+  "waterbody": "Томь",
+  "credits": [
+    {
+      "file": "photo_8200.jpg",
+      "bytes": 421761,
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_bei_Tomsk.jpg",
+      "author": "Jens Schäperclaus",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_8201.jpg",
+      "bytes": 308373,
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_Tomsk_flag_fan.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Afonin&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Afonin (page does not exist)\">Afonin</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_8202.jpg",
+      "bytes": 437968,
+      "source": "https://commons.wikimedia.org/wiki/File:Ikarus_256_Tom_Tomsk.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Afonin&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Afonin (page does not exist)\">Afonin</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

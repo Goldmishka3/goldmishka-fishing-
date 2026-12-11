@@ -1,0 +1,26 @@
+{
+  "waterbody": "Чжэцзян",
+  "credits": [
+    {
+      "file": "photo_4600.jpg",
+      "bytes": 558384,
+      "source": "https://commons.wikimedia.org/wiki/File:City_of_Wuyi,_Zhejiang_in_1968_by_CORONA_satellite.jpg",
+      "author": "CIA/NRO/USGS",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4601.jpg",
+      "bytes": 448220,
+      "source": "https://commons.wikimedia.org/wiki/File:Address_to_the_throne_-_Zhejiang_Province_preparing_for_local_railway.jpg",
+      "author": "黄绍箕",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4602.jpg",
+      "bytes": 1351688,
+      "source": "https://commons.wikimedia.org/wiki/File:Jar_(guan)_ceramic_stoneware_Warring_States_period_(475-221_BCE_Zhou_Dynasty_(1046-256_BCE)_Zhejiang_Province_China.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Mharrsch\" title=\"User:Mharrsch\">Mary Harrsch</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

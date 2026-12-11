@@ -1,0 +1,33 @@
+{
+  "fish": "Тунец большеглазый",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 283190,
+      "source": "https://commons.wikimedia.org/wiki/File:Thunnus_obesus_(bigeye_tuna).jpg",
+      "author": "Allen Shimada, NOAA NMFS OST",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 341224,
+      "source": "https://commons.wikimedia.org/wiki/File:Bigeye_tuna_close_up.jpg",
+      "author": "Allen Shimada, NOAA NMFS OST",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 480521,
+      "source": "https://commons.wikimedia.org/wiki/File:Thunnus_obesus_on_sampling_table.jpg",
+      "author": "Allen Shimada, NOAA NMFS OST",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 175631,
+      "source": "https://commons.wikimedia.org/wiki/File:Fishermen_with_bigeye_tuna.jpg",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Ван",
+  "credits": [
+    {
+      "file": "photo_11900.jpg",
+      "bytes": 605776,
+      "source": "https://commons.wikimedia.org/wiki/File:Port_de_Vannes_quai_Eric_Tabarly.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Myrabella\" title=\"User:Myrabella\">Myrabella</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_11901.jpg",
+      "bytes": 269646,
+      "source": "https://commons.wikimedia.org/wiki/File:Polistes_May_2013-2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Alvesgaspar\" title=\"User:Alvesgaspar\">Alvesgaspar</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_11902.jpg",
+      "bytes": 483665,
+      "source": "https://commons.wikimedia.org/wiki/File:Bou%C3%A9e,_proues_b%C3%A2teaux_scouts_marins,_la_Rabine,_Vannes,_Morbihan.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\">Jebulon</a>",
+      "license": "CC0"
+    }
+  ]
+}

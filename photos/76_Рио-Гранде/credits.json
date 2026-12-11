@@ -1,0 +1,26 @@
+{
+  "waterbody": "Рио-Гранде",
+  "credits": [
+    {
+      "file": "photo_7500.jpg",
+      "bytes": 859507,
+      "source": "https://commons.wikimedia.org/wiki/File:Rio_Grande_White_Rock_Overlook_Park_View_2006_09_05.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:AFBorchert\" title=\"User:AFBorchert\">Andreas F. Borchert</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_7501.jpg",
+      "bytes": 660542,
+      "source": "https://commons.wikimedia.org/wiki/File:Rio_Grande_Gorge_pano.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dschwen\" title=\"User:Dschwen\">Daniel Schwen</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_7502.jpg",
+      "bytes": 195926,
+      "source": "https://commons.wikimedia.org/wiki/File:Rio_Grande,_Las_Cruces,_New_Mexico.jpg",
+      "author": "Ken Lund",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
+}

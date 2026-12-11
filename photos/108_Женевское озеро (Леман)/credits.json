@@ -1,0 +1,26 @@
+{
+  "waterbody": "Женевское озеро (Леман)",
+  "credits": [
+    {
+      "file": "photo_10700.jpg",
+      "bytes": 385633,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Geneva_from_Chillon_Castle.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dmottl\" title=\"User:Dmottl\">Dmitry A. Mottl</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_10701.jpg",
+      "bytes": 241898,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake-Geneva.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:SimonWaldherr\" title=\"User:SimonWaldherr\">SimonWaldherr</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_10702.jpg",
+      "bytes": 560095,
+      "source": "https://commons.wikimedia.org/wiki/File:001_Chateau_de_Chillon_and_Dents_du_Midi_Photo_by_Giles_Laurent.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Giles_Laurent\" title=\"User:Giles Laurent\">Giles Laurent</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

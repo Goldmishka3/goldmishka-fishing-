@@ -1,0 +1,26 @@
+{
+  "waterbody": "Упа",
+  "credits": [
+    {
+      "file": "photo_2300.jpg",
+      "bytes": 452067,
+      "source": "https://commons.wikimedia.org/wiki/File:Upa-river.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2301.jpg",
+      "bytes": 882824,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%A3%D0%BF%D0%B0_23.06.2012.jpg",
+      "author": "Art (RUS) Potosi",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_2302.jpg",
+      "bytes": 1217479,
+      "source": "https://commons.wikimedia.org/wiki/File:Upa_River_near_Sergievsky_(Tula_Oblast)_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Celest\" title=\"User:Celest\">Celest</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

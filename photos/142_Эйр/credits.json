@@ -1,0 +1,26 @@
+{
+  "waterbody": "Эйр",
+  "credits": [
+    {
+      "file": "photo_14100.jpg",
+      "bytes": 1040840,
+      "source": "https://commons.wikimedia.org/wiki/File:Alan_T_Kati_Thanda_03.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:MisterT42&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:MisterT42 (page does not exist)\">MisterT42</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_14101.jpg",
+      "bytes": 1137345,
+      "source": "https://commons.wikimedia.org/wiki/File:Alan_T_Kati_Thanda_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:MisterT42&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:MisterT42 (page does not exist)\">MisterT42</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_14102.jpg",
+      "bytes": 463800,
+      "source": "https://commons.wikimedia.org/wiki/File:Central_Australia_Railway_(route_of_the_%22old_Ghan%22)_--_trackbed_near_Lake_Eyre_South,_South_Australia_(cropped).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:GoldenRing\" title=\"User:GoldenRing\">GoldenRing</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

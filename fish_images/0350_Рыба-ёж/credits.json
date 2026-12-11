@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-ёж",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 314618,
+      "source": "https://commons.wikimedia.org/wiki/File:Diodon_hystrix_smiling.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Di_(they-them)\" title=\"User:Di (they-them)\">Di (they-them)</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 428357,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BB%D0%B8%D0%BD%D0%BD%D0%BE%D1%88%D0%B8%D0%BF%D0%B0%D1%8F_%D1%80%D1%8B%D0%B1%D0%B0-%D1%91%D0%B6_(%D0%BB%D0%B0%D1%82._Diodon_hystrix)_DSCF1853WI.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kora27\" title=\"User:Kora27\">Kora27</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 369476,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BB%D0%B8%D0%BD%D0%BD%D0%BE%D1%88%D0%B8%D0%BF%D0%B0%D1%8F_%D1%80%D1%8B%D0%B1%D0%B0-%D1%91%D0%B6_(%D0%BB%D0%B0%D1%82._Diodon_hystrix)_.DSCF1852WI.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kora27\" title=\"User:Kora27\">Kora27</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 79629,
+      "source": "https://commons.wikimedia.org/wiki/File:Pez_erizo_moteado_(Diodon_hystrix),_Zanz%C3%ADbar,_Tanzania,_2024-05-31,_DD_74.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

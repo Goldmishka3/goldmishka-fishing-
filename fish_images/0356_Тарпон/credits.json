@@ -1,0 +1,33 @@
+{
+  "fish": "Тарпон",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 103410,
+      "source": "https://commons.wikimedia.org/wiki/File:Atlantic_tarpon.jpg",
+      "author": "",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 83584,
+      "source": "https://commons.wikimedia.org/wiki/File:Megalops_cyprinoides2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Melanochromis\" title=\"User:Melanochromis\">Melanochromis</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 194532,
+      "source": "https://commons.wikimedia.org/wiki/File:Megalops_atlanticus_by_DaijuAzuma.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Daiju_Azuma\" title=\"User:Daiju Azuma\">Daiju Azuma</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpeg",
+      "bytes": 164297,
+      "source": "https://commons.wikimedia.org/wiki/File:Atlantic_Tarpon_Megalops_Atlanticus_(251803267).jpeg",
+      "author": "<div class=\"fn value\"> <a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/krismikael\">Kris Mikael Krister</a></div>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

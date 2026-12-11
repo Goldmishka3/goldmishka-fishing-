@@ -1,0 +1,19 @@
+{
+  "waterbody": "Сассекс",
+  "credits": [
+    {
+      "file": "photo_7600.jpg",
+      "bytes": 392877,
+      "source": "https://commons.wikimedia.org/wiki/File:Flowers_of_Sussex_County,_Delaware_2020.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Antony-22\" title=\"User:Antony-22\">Antony-22</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_7601.jpg",
+      "bytes": 137504,
+      "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Sussex_County,_Rehoboth_Beach.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:TresForBe\" title=\"User:TresForBe\">TresForBe</a>",
+      "license": "CC0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "waterbody": "Чад",
+  "credits": [
+    {
+      "file": "photo_12800.jpg",
+      "bytes": 469096,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Chad_from_Apollo_7.jpg",
+      "author": "NASA",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_12801.jpg",
+      "bytes": 1134445,
+      "source": "https://commons.wikimedia.org/wiki/File:Moscow_GUM_Middle_Line_view_from_2nd_floor.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_12802.jpg",
+      "bytes": 1050300,
+      "source": "https://commons.wikimedia.org/wiki/File:S66-38444_Lake_Chad.jpg",
+      "author": "NASA",
+      "license": "Public domain"
+    }
+  ]
+}

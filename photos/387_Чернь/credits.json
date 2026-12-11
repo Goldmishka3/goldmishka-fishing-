@@ -1,0 +1,26 @@
+{
+  "waterbody": "Чернь",
+  "credits": [
+    {
+      "file": "photo_38600.jpg",
+      "bytes": 3515535,
+      "source": "https://commons.wikimedia.org/wiki/File:Sable-sur-Sarthe_-_ND_sgw_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Selbymay\" title=\"User:Selbymay\">Selbymay</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_38601.jpg",
+      "bytes": 3242894,
+      "source": "https://commons.wikimedia.org/wiki/File:Sable-sur-Sarthe_-_ND_sgw_03.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Selbymay\" title=\"User:Selbymay\">Selbymay</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_38602.jpg",
+      "bytes": 3707284,
+      "source": "https://commons.wikimedia.org/wiki/File:Sable-sur-Sarthe_-_ND_sgw_05.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Selbymay\" title=\"User:Selbymay\">Selbymay</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

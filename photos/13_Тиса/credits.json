@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тиса",
+  "credits": [
+    {
+      "file": "photo_1200.jpg",
+      "bytes": 808344,
+      "source": "https://commons.wikimedia.org/wiki/File:Taxus_baccata_MHNT.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1201.jpg",
+      "bytes": 570253,
+      "source": "https://commons.wikimedia.org/wiki/File:Taxus_baccata_MHNT_flowers_male.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_1202.jpg",
+      "bytes": 330321,
+      "source": "https://commons.wikimedia.org/wiki/File:Taxus_baccata_MHNT_seed.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Archaeodontosaurus\" title=\"User:Archaeodontosaurus\">Didier Descouens</a></div>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

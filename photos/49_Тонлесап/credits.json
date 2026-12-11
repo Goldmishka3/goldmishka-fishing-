@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тонлесап",
+  "credits": [
+    {
+      "file": "photo_4800.jpg",
+      "bytes": 612751,
+      "source": "https://commons.wikimedia.org/wiki/File:Tonle_Sap_Siem_Reap_Cambodia_Girl-begging-for-money-with-snake-01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Cccefalon\" title=\"User:Cccefalon\">CEphoto, Uwe Aranas</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4801.jpg",
+      "bytes": 599041,
+      "source": "https://commons.wikimedia.org/wiki/File:20171129_Tonle_Sap_Lake_Cambodia_6200_DxO.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Jakubhal\" title=\"User:Jakubhal\">Jakub Hałun</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4802.png",
+      "bytes": 920072,
+      "source": "https://commons.wikimedia.org/wiki/File:Tonle_Sap_banner.png",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dmottl\" title=\"User:Dmottl\">Dmitry A. Mottl</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

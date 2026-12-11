@@ -1,0 +1,26 @@
+{
+  "waterbody": "Танганьика",
+  "credits": [
+    {
+      "file": "photo_12600.jpg",
+      "bytes": 532384,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Tanganyika.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Orrling&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Orrling (page does not exist)\">Orrling</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_12601.jpg",
+      "bytes": 426579,
+      "source": "https://commons.wikimedia.org/wiki/File:Oldest_ship_in_lake_Tanganyika.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Erasmus_Kamugisha\" title=\"User:Erasmus Kamugisha\">Erasmus Kamugisha</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_12602.jpg",
+      "bytes": 560557,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Tanganyika_sun_set.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ellyswema&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ellyswema (page does not exist)\">Ellyswema</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

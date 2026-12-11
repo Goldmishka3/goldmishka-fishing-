@@ -1,0 +1,33 @@
+{
+  "fish": "Путассу",
+  "credits": [
+    {
+      "file": "photo_1.gif",
+      "bytes": 56245,
+      "source": "https://commons.wikimedia.org/wiki/File:Micromesistius_australis_(southern_blue_whiting).gif",
+      "author": "Dr Tony Ayling",
+      "license": "CC BY-SA 1.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 102103,
+      "source": "https://commons.wikimedia.org/wiki/File:Micromesistius_poutassou_Gervais.jpg",
+      "author": "Gervais et Boulart",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 149335,
+      "source": "https://commons.wikimedia.org/wiki/File:Micromesistius_poutassou_01.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Jo_Langeneck&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Jo Langeneck (page does not exist)\">Jo Langeneck</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 299254,
+      "source": "https://commons.wikimedia.org/wiki/File:Micromesistius_poutassou_Gervais_2.jpg",
+      "author": "Gervais et Boulart",
+      "license": "Public domain"
+    }
+  ]
+}

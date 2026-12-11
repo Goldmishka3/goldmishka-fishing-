@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-хирург голубой",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 91102,
+      "source": "https://commons.wikimedia.org/wiki/File:Paracanthurus_hepatus_1.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/dad_and_clint/\">Charles &amp; Clint</a>",
+      "license": "CC BY-SA 2.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 289508,
+      "source": "https://commons.wikimedia.org/wiki/File:Blue_tang_(Paracanthurus_hepatus)_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Tewy\" title=\"User:Tewy\">Tewy</a>",
+      "license": "CC BY 2.5"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 224303,
+      "source": "https://commons.wikimedia.org/wiki/File:Paracanthurus-hepatus-paletten-doktorfisch.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Holleday\" title=\"User:Holleday\">Holger Krisp</a>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 321089,
+      "source": "https://commons.wikimedia.org/wiki/File:Paracanthurus_hepatus_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ad_Meskens\" title=\"User:Ad Meskens\">Ad Meskens</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

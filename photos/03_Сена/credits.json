@@ -1,0 +1,26 @@
+{
+  "waterbody": "Сена",
+  "credits": [
+    {
+      "file": "photo_200.jpg",
+      "bytes": 173967,
+      "source": "https://commons.wikimedia.org/wiki/File:Seine_wide.jpg",
+      "author": "Jean-Pierre Lavoie",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_201.jpg",
+      "bytes": 743534,
+      "source": "https://commons.wikimedia.org/wiki/File:Samois_Bords_de_Seine.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Myrabella\" title=\"User:Myrabella\">Myrabella</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_202.jpg",
+      "bytes": 393437,
+      "source": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/39731845@N03\">Getfunky Paris</a>",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

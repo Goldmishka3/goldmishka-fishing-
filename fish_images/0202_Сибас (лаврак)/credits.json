@@ -1,0 +1,33 @@
+{
+  "fish": "Сибас (лаврак)",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 139343,
+      "source": "https://commons.wikimedia.org/wiki/File:Dicentrarchus_labrax_(Belgium).jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Biopics\" title=\"User:Biopics\">Hans Hillewaert</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 250214,
+      "source": "https://commons.wikimedia.org/wiki/File:Dicentrarchus_labrax_LoroParqueTenerife_seabass_IMG_4959.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Bjoertvedt\" title=\"User:Bjoertvedt\">Bjoertvedt</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 258346,
+      "source": "https://commons.wikimedia.org/wiki/File:Bar_Dicentrarchus_labrax_t%C3%AAte_a_02.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lamiot\" title=\"User:Lamiot\">Lamiot</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 168757,
+      "source": "https://commons.wikimedia.org/wiki/File:Bar_Dicentrarchus_labrax_t%C3%AAte_a_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Lamiot\" title=\"User:Lamiot\">Lamiot</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

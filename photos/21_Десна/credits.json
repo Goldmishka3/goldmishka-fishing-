@@ -1,0 +1,26 @@
+{
+  "waterbody": "Десна",
+  "credits": [
+    {
+      "file": "photo_2000.jpg",
+      "bytes": 633981,
+      "source": "https://commons.wikimedia.org/wiki/File:Desna_river_Vinn_meadow_2016_G2.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2001.jpg",
+      "bytes": 198090,
+      "source": "https://commons.wikimedia.org/wiki/File:Desna_river_Vinn_meadow_2016_G7.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2002.jpg",
+      "bytes": 337089,
+      "source": "https://commons.wikimedia.org/wiki/File:Desna_river_Vinn_meadow_2016_G9.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    }
+  ]
+}

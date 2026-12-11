@@ -1,0 +1,26 @@
+{
+  "waterbody": "Рижский залив",
+  "credits": [
+    {
+      "file": "photo_20400.jpg",
+      "bytes": 511667,
+      "source": "https://commons.wikimedia.org/wiki/File:Gulf_of_Riga-Beach.JPG",
+      "author": "Christopher Voitus",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_20401.jpg",
+      "bytes": 414569,
+      "source": "https://commons.wikimedia.org/wiki/File:Gulf_of_Riga-Waterview.JPG",
+      "author": "Christopher Voitus",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_20402.jpg",
+      "bytes": 467457,
+      "source": "https://commons.wikimedia.org/wiki/File:Gulf_of_Riga_(14874427652).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/101181388@N07\">YuJeen</a> from Riga, Latvia",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

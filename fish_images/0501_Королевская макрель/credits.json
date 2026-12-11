@@ -1,0 +1,33 @@
+{
+  "fish": "Королевская макрель",
+  "credits": [
+    {
+      "file": "photo_1.png",
+      "bytes": 53210,
+      "source": "https://commons.wikimedia.org/wiki/File:Scomberomorus_regalis_range.png",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Melissanda&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Melissanda (page does not exist)\">Melissanda</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 176322,
+      "source": "https://commons.wikimedia.org/wiki/File:Cero_-_Scomberomorus_regalis.jpg",
+      "author": "Andy Blackledge",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 306770,
+      "source": "https://commons.wikimedia.org/wiki/File:Scomberomorus_regalis_32966217.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1262239\">marique</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 232000,
+      "source": "https://commons.wikimedia.org/wiki/File:Scomberomorus_regalis_255286323.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/1410705\">Addshore</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

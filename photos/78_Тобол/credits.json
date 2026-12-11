@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тобол",
+  "credits": [
+    {
+      "file": "photo_7700.jpg",
+      "bytes": 612932,
+      "source": "https://commons.wikimedia.org/wiki/File:Gorskii_04668u.jpg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Sergey_Prokudin-Gorsky\" class=\"extiw\" title=\"w:en:Sergey Prokudin-Gorsky\"><span title=\"Russian chemist and photographer (1863–1944)\">Sergei Prokudin-Gorskii</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_7701.jpg",
+      "bytes": 394655,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%BE%D0%B1%D0%BE%D0%BB-%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%8C_%D0%94.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Dariauzh&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Dariauzh (page does not exist)\">Dariauzh</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_7702.jpg",
+      "bytes": 433729,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%A2%D0%BE%D0%B1%D0%BE%D0%BB_-_panoramio.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161014092456/http://www.panoramio.com/user/3888831?with_photo_id=29188653\">Косарев Олег</a>",
+      "license": "CC BY 3.0"
+    }
+  ]
+}

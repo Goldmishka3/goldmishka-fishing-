@@ -1,0 +1,26 @@
+{
+  "fish": "Путассу южная",
+  "credits": [
+    {
+      "file": "photo_1.gif",
+      "bytes": 56245,
+      "source": "https://commons.wikimedia.org/wiki/File:Micromesistius_australis_(southern_blue_whiting).gif",
+      "author": "Dr Tony Ayling",
+      "license": "CC BY-SA 1.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 332193,
+      "source": "https://commons.wikimedia.org/wiki/File:Southern_blue_whiting_fillet.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Gryllida\" title=\"User:Gryllida\">Svetlana Tkachenko</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 284610,
+      "source": "https://commons.wikimedia.org/wiki/File:Phytoplankton_blooms_off_Argentina_(MODIS_2015-01-30).jpg",
+      "author": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+      "license": "Public domain"
+    }
+  ]
+}

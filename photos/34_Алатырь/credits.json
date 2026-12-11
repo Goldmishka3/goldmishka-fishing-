@@ -1,0 +1,26 @@
+{
+  "waterbody": "Алатырь",
+  "credits": [
+    {
+      "file": "photo_3300.jpg",
+      "bytes": 416222,
+      "source": "https://commons.wikimedia.org/wiki/File:Alatyr_river.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Yaroslav_Blanter&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Yaroslav Blanter (page does not exist)\">Yaroslav Blanter</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3301.jpg",
+      "bytes": 463053,
+      "source": "https://commons.wikimedia.org/wiki/File:Alatyr_railway_station.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Ymblanter\" title=\"User:Ymblanter\">Ymblanter</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3302.jpg",
+      "bytes": 566087,
+      "source": "https://commons.wikimedia.org/wiki/File:Alatyr._Chuvashia._2021_(2)_03.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Inga_Tomane&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Inga Tomane (page does not exist)\">Inga Tomane</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

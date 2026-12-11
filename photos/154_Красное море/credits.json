@@ -1,0 +1,26 @@
+{
+  "waterbody": "Красное море",
+  "credits": [
+    {
+      "file": "photo_15300.jpg",
+      "bytes": 476541,
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Sea_Sunrise_BWP.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Atsme\" title=\"User:Atsme\">Betty Wills (Atsme)</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_15301.jpg",
+      "bytes": 591745,
+      "source": "https://commons.wikimedia.org/wiki/File:Nuweiba,_Mountains_by_Red_Sea,_Sinai,_Egypt.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Argenberg\" title=\"User:Argenberg\">Vyacheslav Argenberg</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_15302.jpg",
+      "bytes": 787743,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%B3%D0%B8%D0%BF%D0%B5%D1%82,_%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B5_%D0%BC%D0%BE%D1%80%D0%B5_DSCF3646WI.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kora27\" title=\"User:Kora27\">Kora27</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

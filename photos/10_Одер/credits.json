@@ -1,0 +1,19 @@
+{
+  "waterbody": "Одер",
+  "credits": [
+    {
+      "file": "photo_900.jpg",
+      "bytes": 834889,
+      "source": "https://commons.wikimedia.org/wiki/File:01_Luftbild_Frankfurt_oder_Slubice_09072011.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Willi_Wallroth\" title=\"User:Willi Wallroth\">Willi Wallroth</a>",
+      "license": "CC0"
+    },
+    {
+      "file": "photo_901.jpg",
+      "bytes": 839705,
+      "source": "https://commons.wikimedia.org/wiki/File:FrankfurtOder_asv2022-07_img37_Oderbr%C3%BCcke_railway_point.jpg",
+      "author": "<b><span class=\"plainlinks\"><a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/User:A.Savin\">A.Savin</a></span></b>",
+      "license": "FAL"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fish": "Лещ обыкновенный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 118220,
+      "source": "https://commons.wikimedia.org/wiki/File:Braxen,_Iduns_kokbok.jpg",
+      "author": "from <a href=\"//commons.wikimedia.org/wiki/Iduns_kokbok\" title=\"Iduns kokbok\">Iduns kokbok</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 280764,
+      "source": "https://commons.wikimedia.org/wiki/File:Bronze_coloured_Abramis_brama.jpg",
+      "author": "Piet Spaans (viridiflavus)",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 429165,
+      "source": "https://commons.wikimedia.org/wiki/File:Abramis_brama_by_RpM.JPG",
+      "author": "<a href=\"https://en.wikipedia.org/wiki/cs:Wikipedista:Reaperman\" class=\"extiw\" title=\"w:cs:Wikipedista:Reaperman\">Reaperman</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 319619,
+      "source": "https://commons.wikimedia.org/wiki/File:K%C3%A4rp%C3%A4nen_kalalla.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Kallerna\" title=\"User:Kallerna\">kallerna</a>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

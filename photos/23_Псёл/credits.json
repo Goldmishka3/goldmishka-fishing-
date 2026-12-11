@@ -1,0 +1,26 @@
+{
+  "waterbody": "Псёл",
+  "credits": [
+    {
+      "file": "photo_2200.jpg",
+      "bytes": 422140,
+      "source": "https://commons.wikimedia.org/wiki/File:Psel.jpg",
+      "author": "Луц Фишер-Лампрехт",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2201.jpg",
+      "bytes": 718793,
+      "source": "https://commons.wikimedia.org/wiki/File:The_Hotel_%22Psel%22,_Shishaki.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Vfedirko&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Vfedirko (page does not exist)\">Vfedirko</a>",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_2202.jpg",
+      "bytes": 1317234,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%81%D0%B5%D0%BB_%D0%BB%D1%96%D1%82%D0%BD%D1%8C%D0%BE%D0%B3%D0%BE_%D0%B4%D0%BD%D1%8F.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D1%8A\" title=\"User:Константинъ\">Константинъ</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

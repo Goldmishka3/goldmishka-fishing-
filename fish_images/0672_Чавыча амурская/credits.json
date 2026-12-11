@@ -1,0 +1,33 @@
+{
+  "fish": "Чавыча амурская",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 144682,
+      "source": "https://commons.wikimedia.org/wiki/File:OncorhynchusTschawytscha2.jpg",
+      "author": "U.S. Geological Survey",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.png",
+      "bytes": 39921,
+      "source": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_tshawytscha.png",
+      "author": "Unknown author<span style=\"display: none;\">Unknown author</span>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 119934,
+      "source": "https://commons.wikimedia.org/wiki/File:King_salmon_chinook_salmon_tail_oncorhynchus_tshawytscha.jpg",
+      "author": "Young Chuck, U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 285349,
+      "source": "https://commons.wikimedia.org/wiki/File:King_salmon_draying_on_roacks_oncorhynchus_tshawytscha.jpg",
+      "author": "Hanley Donna, U.S. Fish and Wildlife Service",
+      "license": "Public domain"
+    }
+  ]
+}

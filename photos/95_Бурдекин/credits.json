@@ -1,0 +1,26 @@
+{
+  "waterbody": "Бурдекин",
+  "credits": [
+    {
+      "file": "photo_9400.jpg",
+      "bytes": 707883,
+      "source": "https://commons.wikimedia.org/wiki/File:BurdekinRiver1.jpg",
+      "author": "Gsolsen",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_9401.jpg",
+      "bytes": 737151,
+      "source": "https://commons.wikimedia.org/wiki/File:Burdekin_River,_Charters_Towers,_1887.jpg",
+      "author": "Allom and Bailey",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_9402.jpg",
+      "bytes": 1019193,
+      "source": "https://commons.wikimedia.org/wiki/File:Burdekin_River_aerial.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Dicklyon\" class=\"mw-redirect\" title=\"User:Dicklyon\">Dicklyon</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

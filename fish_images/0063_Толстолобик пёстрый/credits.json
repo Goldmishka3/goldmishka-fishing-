@@ -1,0 +1,33 @@
+{
+  "fish": "Толстолобик пёстрый",
+  "credits": [
+    {
+      "file": "photo_1.gif",
+      "bytes": 19504,
+      "source": "https://commons.wikimedia.org/wiki/File:Bighead_carp.gif",
+      "author": "",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_2.gif",
+      "bytes": 25925,
+      "source": "https://commons.wikimedia.org/wiki/File:Bighead_carp_b.gif",
+      "author": "Original uploader was <a href=\"https://en.wikipedia.org/wiki/User:Carptracker\" class=\"extiw\" title=\"en:User:Carptracker\">Carptracker</a> at <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 314410,
+      "source": "https://commons.wikimedia.org/wiki/File:0414jfRiverside_Hypophthalmichthys_nobilis_Masantol_Roads_Pampanga_River_Districts_Villagesfvf_01.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Judgefloro\" title=\"User:Judgefloro\">Judgefloro</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 324706,
+      "source": "https://commons.wikimedia.org/wiki/File:0414jfRiverside_Hypophthalmichthys_nobilis_Masantol_Roads_Pampanga_River_Districts_Villagesfvf_02.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Judgefloro\" title=\"User:Judgefloro\">Judgefloro</a>",
+      "license": "Public domain"
+    }
+  ]
+}

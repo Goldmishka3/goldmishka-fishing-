@@ -1,0 +1,26 @@
+{
+  "waterbody": "Западный Маныч",
+  "credits": [
+    {
+      "file": "photo_24100.jpg",
+      "bytes": 499917,
+      "source": "https://commons.wikimedia.org/wiki/File:Manych.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Rartat\" title=\"User:Rartat\">Rartat</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_24101.jpg",
+      "bytes": 777648,
+      "source": "https://commons.wikimedia.org/wiki/File:Manych_river.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Olga_Butorina&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Olga Butorina (page does not exist)\">Olga Butorina</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_24102.jpg",
+      "bytes": 176847,
+      "source": "https://commons.wikimedia.org/wiki/File:Manych-Gudilo_coastline_(normal_colours).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%9E%D1%82%D1%87%D0%B8%D0%B5%D0%B2_%D0%9E%D0%BB%D0%B5%D0%B3&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Отчиев Олег (page does not exist)\">Отчиев Олег</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

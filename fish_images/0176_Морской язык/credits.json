@@ -1,0 +1,33 @@
+{
+  "fish": "Морской язык",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 166231,
+      "source": "https://commons.wikimedia.org/wiki/File:Solea_solea_1.jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Biopics\" title=\"User:Biopics\">Hans Hillewaert</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 93052,
+      "source": "https://commons.wikimedia.org/wiki/File:Solea_solea_(leucistic).jpg",
+      "author": "<div class=\"fn value\"> <a href=\"//commons.wikimedia.org/wiki/User:Biopics\" title=\"User:Biopics\">Hans Hillewaert</a></div>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 246069,
+      "source": "https://commons.wikimedia.org/wiki/File:Solea_solea_face_aveugle.jpg",
+      "author": "Julien Renoult",
+      "license": "CC BY 4.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 896428,
+      "source": "https://commons.wikimedia.org/wiki/File:Lenguado_com%C3%BAn_(Solea_solea),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_96.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

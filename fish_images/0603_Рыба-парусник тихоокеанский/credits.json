@@ -1,0 +1,33 @@
+{
+  "fish": "Рыба-парусник тихоокеанский",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 305769,
+      "source": "https://commons.wikimedia.org/wiki/File:Istiophorus_platypterus_juveniles.jpg",
+      "author": "Ed Bowlby, NOAA/Olympic Coast NMS; NOAA/OAR/Office of Ocean Exploration",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 149562,
+      "source": "https://commons.wikimedia.org/wiki/File:Istiophorus_platypterus.jpg",
+      "author": "<table style=\"margin: 1.5em auto; width:60%; background-color:#CCCCCC; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td align=\"center\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Dialog-warning.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/120px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"80\" height=\"80\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Dialog-warning.svg/250px-Dialog-warning.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"48\" data-file-height=\"48\"></a></span> </td> <td><b>This illustration</b> <b>was made by</b> <i><b><a href=\"//commons.wikimedia.org/wiki/User:Citron\" title=\"User:Citron\"><b>Citron</b></a></b></i> <p>You must credit this : <i>Citron / CC-BY-SA-3.0</i> </p> </td></tr></tbody></table>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.png",
+      "bytes": 41558,
+      "source": "https://commons.wikimedia.org/wiki/File:Fisheries_capture_of_Istiophorus_platypterus.png",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Epipelagic\" title=\"User:Epipelagic\">Epipelagic</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpeg",
+      "bytes": 99110,
+      "source": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.ART.194_-_Istiophorus_platypterus_(Shaw_and_Nodder)_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_new_version.jpeg",
+      "author": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Kawahara_Keiga\" class=\"extiw\" title=\"w:en:Kawahara Keiga\"><span title=\"Japanese painter\">Kawahara Keiga</span></a></bdi>",
+      "license": "Public domain"
+    }
+  ]
+}

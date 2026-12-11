@@ -1,0 +1,26 @@
+{
+  "waterbody": "Гурон",
+  "credits": [
+    {
+      "file": "photo_13500.jpg",
+      "bytes": 906689,
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Huron_in_winter.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/NASA\" title=\"NASA\">NASA</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_13501.jpg",
+      "bytes": 555546,
+      "source": "https://commons.wikimedia.org/wiki/File:Pinery_Provincial_Parl_View_of_Lake_Huron_from_the_end_of_Cedar_trail_2.jpg",
+      "author": "Ymblanter",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_13502.jpg",
+      "bytes": 499554,
+      "source": "https://commons.wikimedia.org/wiki/File:Pinery_Provincial_Parl_View_of_Lake_Huron_from_the_end_of_Cedar_trail_3.jpg",
+      "author": "Ymblanter",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

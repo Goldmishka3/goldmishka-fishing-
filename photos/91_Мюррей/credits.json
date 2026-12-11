@@ -1,0 +1,19 @@
+{
+  "waterbody": "Мюррей",
+  "credits": [
+    {
+      "file": "photo_9000.jpg",
+      "bytes": 1183367,
+      "source": "https://commons.wikimedia.org/wiki/File:Bill_Murray-8882.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Harald_Krichel\" title=\"User:Harald Krichel\">Harald Krichel</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_9001.jpg",
+      "bytes": 649370,
+      "source": "https://commons.wikimedia.org/wiki/File:Bill_Murray_2019_(cropped).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/46117775@N04\">Greg2600</a>",
+      "license": "CC BY-SA 2.0"
+    }
+  ]
+}

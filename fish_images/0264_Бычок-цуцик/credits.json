@@ -1,0 +1,33 @@
+{
+  "fish": "Бычок-цуцик",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 108343,
+      "source": "https://commons.wikimedia.org/wiki/File:Proterorhinus_semilunaris,_the_Netherlands_-_20051030.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Piet_Spaans&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Piet Spaans (page does not exist)\">Piet Spaans</a>.",
+      "license": "CC BY-SA 2.5"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 199068,
+      "source": "https://commons.wikimedia.org/wiki/File:Proterorhinus_marmoratus_2.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 178359,
+      "source": "https://commons.wikimedia.org/wiki/File:Tubenose_goby_Baraboy_River.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 252837,
+      "source": "https://commons.wikimedia.org/wiki/File:Proterorhinus_Volga_delta.jpg",
+      "author": "<table style=\"margin: 1.5em; background-color:#90EE90; border:2px solid #aaaaaa; padding:1px;\" cellspacing=\"10\"> <tbody><tr> <td><b><a href=\"//commons.wikimedia.org/wiki/User:Ykvach\" title=\"User:Ykvach\">Yuriy Kvach</a></b> </td></tr></tbody></table> <p><br> </p>",
+      "license": "CC BY-SA 3.0"
+    }
+  ]
+}

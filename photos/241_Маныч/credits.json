@@ -1,0 +1,26 @@
+{
+  "waterbody": "Маныч",
+  "credits": [
+    {
+      "file": "photo_24000.jpg",
+      "bytes": 499917,
+      "source": "https://commons.wikimedia.org/wiki/File:Manych.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Rartat\" title=\"User:Rartat\">Rartat</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_24001.jpg",
+      "bytes": 389402,
+      "source": "https://commons.wikimedia.org/wiki/File:Manych-Gudilo_coastline_(excessive_colours).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%9E%D1%82%D1%87%D0%B8%D0%B5%D0%B2_%D0%9E%D0%BB%D0%B5%D0%B3&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Отчиев Олег (page does not exist)\">Отчиев Олег</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_24002.jpg",
+      "bytes": 176847,
+      "source": "https://commons.wikimedia.org/wiki/File:Manych-Gudilo_coastline_(normal_colours).jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:%D0%9E%D1%82%D1%87%D0%B8%D0%B5%D0%B2_%D0%9E%D0%BB%D0%B5%D0%B3&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Отчиев Олег (page does not exist)\">Отчиев Олег</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

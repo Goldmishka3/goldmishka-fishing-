@@ -1,0 +1,26 @@
+{
+  "waterbody": "Окаванго",
+  "credits": [
+    {
+      "file": "photo_6200.jpg",
+      "bytes": 1009258,
+      "source": "https://commons.wikimedia.org/wiki/File:Tented_Lodge_in_the_Okavango_Delta.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Hp.Baumeler\" title=\"User:Hp.Baumeler\">Hp.Baumeler</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_6201.jpg",
+      "bytes": 757184,
+      "source": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_44.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_6202.jpg",
+      "bytes": 1038385,
+      "source": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q28147777\" class=\"extiw\" title=\"d:Q28147777\"><span title=\"Spanish photographer\">Diego Delso</span></a></bdi>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

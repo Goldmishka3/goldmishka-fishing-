@@ -1,0 +1,33 @@
+{
+  "fish": "Хек серебристый",
+  "credits": [
+    {
+      "file": "photo_1.jpeg",
+      "bytes": 171452,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_50910_Silver_Hake_or_New_England_Whiting.jpeg",
+      "author": "<bdi><a href=\"https://www.wikidata.org/wiki/Q20890047\" class=\"extiw\" title=\"d:Q20890047\"><span title=\"American artist\">H. L. Todd</span></a></bdi>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_2.jpeg",
+      "bytes": 114390,
+      "source": "https://commons.wikimedia.org/wiki/File:FMIB_41969_Whiting_(Merluccius_bilinearis_(Mitchill)).jpeg",
+      "author": "State of New York Forest, Fish, and Game Commission",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 79383,
+      "source": "https://commons.wikimedia.org/wiki/File:Merluccius_bilinearis_(S0735)_(12658772043).jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/117184384@N07\">Smithsonian Environmental Research Center</a>",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 489680,
+      "source": "https://commons.wikimedia.org/wiki/File:Merluccius_bilinearis_58716301.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.inaturalist.org/users/482457\">Ian Manning</a>",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

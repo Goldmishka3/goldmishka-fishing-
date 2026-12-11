@@ -1,0 +1,26 @@
+{
+  "waterbody": "Тапажос",
+  "credits": [
+    {
+      "file": "photo_8300.jpg",
+      "bytes": 363666,
+      "source": "https://commons.wikimedia.org/wiki/File:Santarem,_Tapajos.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:M%C3%A9l%C3%A9t%C3%A9\" title=\"User:Mélété\">Mélété</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_8301.jpg",
+      "bytes": 249773,
+      "source": "https://commons.wikimedia.org/wiki/File:Tapajos_Livre.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/33002606@N03\">Greenpeace Brasil</a> from Brasil",
+      "license": "CC BY 2.0"
+    },
+    {
+      "file": "photo_8302.jpg",
+      "bytes": 304051,
+      "source": "https://commons.wikimedia.org/wiki/File:Tapajos_Livre_3.jpg",
+      "author": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/33002606@N03\">Greenpeace Brasil</a> from Brasil",
+      "license": "CC BY 2.0"
+    }
+  ]
+}

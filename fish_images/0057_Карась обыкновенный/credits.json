@@ -1,0 +1,33 @@
+{
+  "fish": "Карась обыкновенный",
+  "credits": [
+    {
+      "file": "photo_1.jpg",
+      "bytes": 401377,
+      "source": "https://commons.wikimedia.org/wiki/File:Crucian_carp-scale_microscope_prPNr%C2%B019.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:D-Kuru\" title=\"User:D-Kuru\">D-Kuru</a>",
+      "license": "CC BY-SA 3.0 at"
+    },
+    {
+      "file": "photo_2.jpg",
+      "bytes": 364549,
+      "source": "https://commons.wikimedia.org/wiki/File:CarassiusCarassius8.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Viridiflavus&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Viridiflavus (page does not exist)\">Viridiflavus</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_3.jpg",
+      "bytes": 305112,
+      "source": "https://commons.wikimedia.org/wiki/File:Carassius_gibelio_male_head_2009_G1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_4.jpg",
+      "bytes": 178539,
+      "source": "https://commons.wikimedia.org/wiki/File:Carassius_wild_golden_fish_2013_G1.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:George_Chernilevsky\" title=\"User:George Chernilevsky\">George Chernilevsky</a>",
+      "license": "Public domain"
+    }
+  ]
+}

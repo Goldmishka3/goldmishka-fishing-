@@ -1,0 +1,26 @@
+{
+  "waterbody": "Зея",
+  "credits": [
+    {
+      "file": "photo_10500.jpg",
+      "bytes": 427322,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B5%D0%BA%D0%B0_%D0%97%D0%B5%D1%8F_%D0%B2_%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D1%81%D0%BA%D0%B5.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:LxAndrew\" title=\"User:LxAndrew\">LxAndrew</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_10501.jpg",
+      "bytes": 697681,
+      "source": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%B1%CF%81%CE%AF%CE%BD%CE%B1_%CE%96%CE%AD%CE%B1%CF%82_8021.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:C_messier\" title=\"User:C messier\">C messier</a>",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "file": "photo_10502.jpg",
+      "bytes": 573693,
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%B9%D0%BC%D0%B0_%D1%80._%D0%97%D0%B5%D1%8F,_2011_%D0%B3.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Alvarets&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Alvarets (page does not exist)\">Alvarets</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

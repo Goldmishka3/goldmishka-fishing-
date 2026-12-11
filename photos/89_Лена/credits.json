@@ -1,0 +1,26 @@
+{
+  "waterbody": "Лена",
+  "credits": [
+    {
+      "file": "photo_8800.jpg",
+      "bytes": 1970967,
+      "source": "https://commons.wikimedia.org/wiki/File:Lena_River_Delta_-_Landsat_2000.jpg",
+      "author": "none (Landsat)",
+      "license": "Public domain"
+    },
+    {
+      "file": "photo_8801.jpg",
+      "bytes": 1093519,
+      "source": "https://commons.wikimedia.org/wiki/File:Fleuve_Lena_(Sib%C3%A9rie)_depuis_avion.JPG",
+      "author": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kangoolapin&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kangoolapin (page does not exist)\">Kangoolapin</a>",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "file": "photo_8802.jpg",
+      "bytes": 750110,
+      "source": "https://commons.wikimedia.org/wiki/File:Camino_de_San_Salvador,_Vega_del_Ciego,_r%C3%ADo_Lena_01.jpg",
+      "author": "<a href=\"//commons.wikimedia.org/wiki/User:Mongolo1984\" title=\"User:Mongolo1984\">Mongolo1984</a>",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}
