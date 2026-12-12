@@ -37,10 +37,10 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
   #scales{flex:none;padding:2px 8px;display:flex;gap:12px}
   #scales .scale{flex:1;margin:0}
   #scales .scale .lbl{width:auto;font-size:11px;text-align:center}
-  #fishing{flex:1;min-height:0;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;padding:6px 8px}
+  #fishing{flex:1;min-height:0;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;padding:6px 8px;align-self:center;max-width:520px;width:100%}
   #castBtn,#strikeBtn{flex:1 1 38%;max-width:280px;padding:12px;font-size:16px}
   .reelRow{flex:1 1 100%;justify-content:center;gap:10px;max-width:560px}
-  #castBtn.reelOff,#strikeBtn.hidden,{display:none}
+  #castBtn.reelOff,#strikeBtn.hidden{display:none}
   .holdBtn{max-width:220px;padding:10px 2px;font-size:12px}
   #log{flex:none;max-height:44px;padding:0 8px 2px;font-size:11px}
   #actions{padding:4px 6px;gap:6px;flex:none}
@@ -107,6 +107,9 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 #expBar{height:8px;background:#122a44;border-radius:4px;overflow:hidden}
 #expBar .fill{height:100%;background:linear-gradient(90deg,#7a5ce0,#a682ff)}
 /* HUD-панели локации / удилища / наживок (как в РР3 ПК) */
+#hudPanels{display:flex;position:absolute;right:8px;top:46px;flex-direction:column;gap:8px;width:200px;z-index:5;pointer-events:none}
+#hudPanels .hudPanel{pointer-events:auto}
+#hudPanels #rodPanel,#hudPanels #baitPanel{display:none}
 .hudPanels{display:none}
 .hudPanel{background:linear-gradient(180deg,rgba(64,44,26,.92),rgba(34,22,12,.92));border:1px solid #7a5a38;border-radius:8px;padding:8px 10px;box-shadow:inset 0 1px 0 rgba(255,220,160,.12),0 2px 5px rgba(0,0,0,.4)}
 .hudPanel .rpHead{font-weight:800;color:#ffd76a;font-size:13px;margin-bottom:6px;text-align:center}
@@ -324,7 +327,6 @@ td,th{padding:6px;text-align:left;border-bottom:1px solid #1c3d62}
     </div>
     <span id="baitTop" class="val topHiddenBait">0</span>
   </div>
-  </div>
   <div id="phase">Забрось</div>
   <div id="hudPanels">
     <!-- Эхолот -->
@@ -371,11 +373,11 @@ td,th{padding:6px;text-align:left;border-bottom:1px solid #1c3d62}
   </div>
   <div class="methodTabs" id="methodTabs"></div>
   <div id="expWrap"><div id="expBar"><div class="fill" id="expFill"></div></div></div>
-  <div class="scales">
+  <div class="scales" id="scales">
     <div class="scale"><span class="lbl">Леска</span><div class="bar tension"><div class="red"></div><div class="fill" id="tenFill"></div></div></div>
     <div class="scale"><span class="lbl">Удочка</span><div class="bar fish"><div class="red"></div><div class="fill" id="fishFill"></div></div></div>
   </div>
-  <div class="fishing">
+  <div class="fishing" id="fishing">
     <div id="castTip" class="castTip">👆 Коснись воды, чтобы забросить</div>
     <button class="bigBtn" id="castBtn">🎣 Забросить</button>
     <button class="bigBtn" id="strikeBtn" disabled>⚡ Подсечка</button>
@@ -422,7 +424,7 @@ td,th{padding:6px;text-align:left;border-bottom:1px solid #1c3d62}
     </div>
   </div>
   <div id="log"></div>
-  <div class="actions">
+  <div class="actions" id="actions">
     <button class="smallBtn" id="mapBtn">🗺 Карта</button>
     <button class="smallBtn" id="depthBtn">📡 Глубины</button>
     <button class="smallBtn" id="shopBtn">🛒 Магазин</button>
