@@ -19,6 +19,11 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 /* АЛЬБОМНАЯ ОРИЕНТАЦИЯ + ВЕСЬ ЭКРАН: компактная колонка, влезающая в высоту экрана */
 @media (orientation:landscape){
   #app{flex-direction:column;justify-content:center;padding:4px 10px;gap:2px}
+  /* Сцена-фото в центре (как на скрине РР3), края закрыты тёмным фоном */
+  #app{background:#0a1420}
+  #app>#bgLayer,#app>#waterLayer{inset:auto;left:180px;right:240px;top:46px;bottom:60px;width:auto;height:auto}
+  #app>#rodRig{left:180px;right:240px;top:auto;bottom:10px;height:240px}
+  #app>#hoverFish,#app #splash{left:auto}
   #app .top{position:absolute;top:0;left:0;right:0;z-index:6;padding:3px 12px}
   #app .top{flex:none;padding:3px 8px}
   #app .top .stat{font-size:11px}
